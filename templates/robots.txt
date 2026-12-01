@@ -1,0 +1,59 @@
+# robots.txt template
+# From the Website Growth Playbook by TekShove (https://tekshove.com)
+# Docs: https://developers.google.com/search/docs/crawling-indexing/robots/intro
+#
+# IMPORTANT
+# - robots.txt controls CRAWLING, not INDEXING. Use "noindex" to keep a page out of search results.
+# - Never block CSS, JS or image files your pages need to render.
+# - Replace example.com with your domain. Delete the sections you don't need.
+
+# ---------------------------------------------------------------
+# 1. All crawlers: default rules
+# ---------------------------------------------------------------
+User-agent: *
+Allow: /
+
+# Private or low-value areas (adjust for your site)
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+Disallow: /search/
+Disallow: /*?s=
+Disallow: /*?add-to-cart=
+
+# WordPress: block the admin area but keep admin-ajax.php reachable
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+# ---------------------------------------------------------------
+# 2. AI crawlers: make a deliberate choice
+# ---------------------------------------------------------------
+# Blocking an AI crawler can stop that company's tools from using
+# or citing your content. Allowing them lets those tools access it.
+# Check each company's documentation, as user agent names change.
+#
+# Google AI Overviews and AI Mode use normal Googlebot crawling.
+# "Google-Extended" controls use of your content for Gemini model
+# training and grounding. It does NOT affect Google Search ranking.
+#
+# To BLOCK a crawler, remove the "#" in front of its two lines:
+
+# User-agent: GPTBot
+# Disallow: /
+
+# User-agent: Google-Extended
+# Disallow: /
+
+# User-agent: ClaudeBot
+# Disallow: /
+
+# User-agent: PerplexityBot
+# Disallow: /
+
+# User-agent: CCBot
+# Disallow: /
+
+# ---------------------------------------------------------------
+# 3. Sitemap (use the full absolute URL)
+# ---------------------------------------------------------------
+Sitemap: https://example.com/sitemap.xml
