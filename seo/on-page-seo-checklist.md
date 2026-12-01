@@ -28,9 +28,9 @@ Use this for every page you publish or update: service pages, product pages, blo
 
 - [ ] Unique, specific summary of the page with a reason to click
 - [ ] Includes the main topic naturally
-- [ ] Roughly 140 to 160 characters so it is less likely to be cut off
+- [ ] Long enough to fully summarize the page. Google sets no length limit; about 140 to 160 characters is a practical guide to reduce truncation
 
-> Meta descriptions are not a ranking factor, but they can improve click-through rate. Google often uses page text instead when it matches the query better.
+> Google can show your meta description when it describes the page better than on-page text, but it may also generate its own snippet. Source: [Control your snippets](https://developers.google.com/search/docs/appearance/snippet)
 
 ## 4. Headings and structure
 
