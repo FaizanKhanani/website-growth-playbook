@@ -143,7 +143,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: FaizanKhanani/website-growth-playbook@v1
+      - uses: FaizanKhanani/website-growth-playbook@v1.1.0
         with:
           urls: |
             https://yoursite.com/
