@@ -12,7 +12,7 @@ No search engine or platform "endorses" third-party checklists, and this repo ne
 
 - [ ] PR merged into `main`, CI green (CI, Action self-test)
 - [ ] Repo **About**: description, website `https://tekshove.com`, topics (already set; also add `github-action`, `claude-code-plugin`)
-- [ ] **Social preview image** (Settings → General → Social preview): 1280 × 640 PNG with the playbook name and "SEO · AI search · Launch checks"
+- [ ] **Social preview image** (Settings → General → Social preview): upload [`assets/social-preview.png`](../assets/social-preview.png) (1280 × 640)
 - [ ] Community profile at 100% (Insights → Community standards)
 - [ ] Settings → Code security: secret scanning and push protection on (already on); turn on **Dependabot alerts** and **CodeQL default setup** for Python
 - [ ] Settings → Rules: add a tag ruleset that protects `v*` tags (`gh skill publish` checks for tag protection)

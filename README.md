@@ -23,6 +23,8 @@ Built and maintained by [Faizan Saleem Khanani](https://github.com/FaizanKhanani
 
 ---
 
+<p align="center"><img src="assets/demo.gif" alt="site_check.py finding leaked API keys, a public .env file, noindex and blocked AI search crawlers on a demo site" width="760"></p>
+
 ## What you get
 
 | | |
