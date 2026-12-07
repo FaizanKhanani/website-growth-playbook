@@ -1,0 +1,45 @@
+# REPLACE Business Name
+
+> REPLACE one or two sentences: what you do, for whom, and where. Example: "Acme Plumbing is a licensed emergency plumber serving Springfield and Shelbyville, open 24/7, with upfront pricing."
+
+<!--
+  llms.txt template, from the Website Growth Playbook by TekShove (https://tekshove.com)
+  Format: https://llmstxt.org  (H1 name, blockquote summary, H2 sections of links)
+  Save as https://yourdomain.com/llms.txt  (plain text, UTF-8, served with 200)
+
+  HONEST STATUS (December 2026)
+  - Google says llms.txt is NOT needed for AI Overviews or AI Mode:
+    https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+  - It is a community proposal. Some AI tools and coding agents read it; there is
+    no confirmed ranking or citation benefit anywhere. Treat it as optional,
+    low effort, low priority, and never instead of crawlable HTML pages.
+  - Keep it in sync with the site. Wrong facts here are worse than no file.
+  - Delete this comment block before publishing.
+-->
+
+Key facts:
+- Service area: REPLACE cities, regions or countries
+- Hours: REPLACE
+- Phone: REPLACE  Email: REPLACE
+- Founded: REPLACE  Licensed/Certified: REPLACE (only if true and verifiable)
+
+## Services
+
+- [REPLACE Service One](https://REPLACE.com/services/service-one/): REPLACE one line on what is included and who it is for
+- [REPLACE Service Two](https://REPLACE.com/services/service-two/): REPLACE
+- [Pricing](https://REPLACE.com/pricing/): REPLACE what the page covers
+
+## Company
+
+- [About](https://REPLACE.com/about/): team, experience and credentials
+- [Case studies](https://REPLACE.com/work/): REPLACE real, verifiable results only
+- [Contact](https://REPLACE.com/contact/): how to book or request a quote
+
+## Help
+
+- [FAQ](https://REPLACE.com/faq/): REPLACE the questions customers ask most
+- [Shipping and returns](https://REPLACE.com/returns/): stores only
+
+## Optional
+
+- [Blog](https://REPLACE.com/blog/): guides and updates

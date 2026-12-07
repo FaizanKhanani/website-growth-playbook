@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests (site_check.py, gsc_compare.py)
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate links, code blocks, JSON, skills and review dates
+        run: python scripts/validate.py
+
+      - name: Skill references are in sync with the guides
+        run: python scripts/sync_skills.py --check
+
+      - name: data/checklist.json is up to date
+        run: python scripts/build_checklist.py --check
+
+      - name: Scripts run on the oldest supported Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - run: |
+          python -m py_compile skills/website-audit/scripts/site_check.py
+          python -m py_compile skills/search-console-tracking/scripts/gsc_compare.py

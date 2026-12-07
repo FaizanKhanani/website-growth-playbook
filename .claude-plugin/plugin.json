@@ -1,0 +1,13 @@
+{
+  "name": "website-growth-playbook",
+  "version": "1.1.0",
+  "description": "Source-backed website audits for SEO, AI search (AEO/GEO), Core Web Vitals, accessibility, security and launch readiness. Six skills plus zero-dependency check scripts: website-audit, launch-check, ai-search-readiness, page-speed-debug, schema-generator, search-console-tracking.",
+  "author": {
+    "name": "Faizan Saleem Khanani (TekShove)",
+    "url": "https://tekshove.com"
+  },
+  "homepage": "https://github.com/FaizanKhanani/website-growth-playbook",
+  "repository": "https://github.com/FaizanKhanani/website-growth-playbook",
+  "license": "MIT",
+  "keywords": ["seo", "technical-seo", "ai-search", "aeo", "geo", "core-web-vitals", "accessibility", "wcag", "security-headers", "schema-markup", "website-launch", "search-console", "llms-txt"]
+}

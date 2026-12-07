@@ -1,0 +1,59 @@
+name: Action self-test
+
+# Runs the published "Website Growth Check" action (action.yml) against two
+# local demo pages: a clean one that must pass and a broken one that must fail.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  self-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Serve demo pages
+        run: |
+          mkdir -p /tmp/site/broken
+          cat > /tmp/site/index.html <<'HTML'
+          <!doctype html><html lang="en"><head><meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>Clean demo</title><meta name="description" content="Clean demo page.">
+          <link rel="canonical" href="http://127.0.0.1:8080/"></head>
+          <body><h1>Clean demo</h1></body></html>
+          HTML
+          cat > /tmp/site/broken/index.html <<'HTML'
+          <!doctype html><html><head><title>Broken</title><meta name="robots" content="noindex"></head><body></body></html>
+          HTML
+          printf 'User-agent: *\nDisallow:\n\nSitemap: http://127.0.0.1:8080/sitemap.xml\n' > /tmp/site/robots.txt
+          printf '<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>http://127.0.0.1:8080/</loc></url></urlset>\n' > /tmp/site/sitemap.xml
+          (cd /tmp/site && python3 -m http.server 8080 >/dev/null 2>&1 &)
+          sleep 2
+
+      - name: Broken page fails on critical
+        id: broken
+        continue-on-error: true
+        uses: ./
+        with:
+          urls: http://127.0.0.1:8080/broken/
+          fail-on: critical
+
+      - name: Clean page passes with fail-on none
+        id: clean
+        uses: ./
+        with:
+          urls: http://127.0.0.1:8080/
+          fail-on: none
+
+      - name: Assert results
+        run: |
+          echo "broken outcome=${{ steps.broken.outcome }} critical=${{ steps.broken.outputs.critical }}"
+          echo "clean critical=${{ steps.clean.outputs.critical }}"
+          test "${{ steps.broken.outcome }}" = "failure"
+          test "${{ steps.broken.outputs.critical }}" -ge 1
+          test -f "${{ steps.clean.outputs.report }}"

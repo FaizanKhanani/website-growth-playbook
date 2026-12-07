@@ -24,7 +24,7 @@ Technical SEO makes sure search engines can **find, crawl, render and index** yo
 - [ ] XML sitemap is submitted in Google Search Console and Bing Webmaster Tools
 - [ ] Sitemap only lists canonical, indexable URLs that return 200 (no redirects, 404s or `noindex` pages)
 - [ ] Each sitemap file stays under 50,000 URLs and 50 MB uncompressed ([source](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap))
-- [ ] Thank you pages, internal search results, cart and account pages use `noindex`
+- [ ] Thank you pages, internal search results, cart and account pages are kept out of search. Use **one** method per URL: `noindex` (the page must stay crawlable so Google can see it) **or** a `robots.txt` Disallow for URL spaces that were never indexed. Never both on the same URL
 - [ ] The Search Console **Pages** report has no unexpected "Excluded" spikes
 - [ ] Important pages are not orphaned. Every page is reachable through at least one internal link
 

@@ -1,0 +1,4566 @@
+{
+  "name": "Website Growth Playbook checklist",
+  "source": "https://github.com/FaizanKhanani/website-growth-playbook",
+  "license": "MIT",
+  "generated_by": "scripts/build_checklist.py",
+  "quick_wins": [
+    {
+      "rank": 1,
+      "priority": "Critical",
+      "fix": "Site is not blocked from search (noindex or \"Discourage search engines\" left on)",
+      "how_to_check": "Search Console → URL Inspection on the homepage",
+      "guide": "launch/website-launch-checklist.md#4-seo-full-technical-checklist"
+    },
+    {
+      "rank": 2,
+      "priority": "Critical",
+      "fix": "robots.txt isn't blocking important pages, CSS or JS",
+      "how_to_check": "Open yoursite.com/robots.txt",
+      "guide": "seo/technical-seo-checklist.md#1-crawling"
+    },
+    {
+      "rank": 3,
+      "priority": "Critical",
+      "fix": "HTTPS works everywhere and HTTP redirects to it",
+      "how_to_check": "Visit http:// and www versions",
+      "guide": "seo/technical-seo-checklist.md#8-security-and-https"
+    },
+    {
+      "rank": 4,
+      "priority": "Critical",
+      "fix": "Every form actually delivers leads",
+      "how_to_check": "Submit each form yourself",
+      "guide": "launch/website-launch-checklist.md#2-functionality"
+    },
+    {
+      "rank": 5,
+      "priority": "Critical",
+      "fix": "Site is verified in Google Search Console with a sitemap submitted",
+      "how_to_check": "Search Console → Sitemaps",
+      "guide": "seo/technical-seo-checklist.md#2-indexing"
+    },
+    {
+      "rank": 6,
+      "priority": "Critical",
+      "fix": "CMS, plugins and theme are updated, with backups running",
+      "how_to_check": "Your CMS dashboard",
+      "guide": "security/security-headers.md#1-basics-first"
+    },
+    {
+      "rank": 7,
+      "priority": "Critical",
+      "fix": "Old URLs redirect after a redesign or migration",
+      "how_to_check": "Crawl old URLs from a backup or analytics",
+      "guide": "seo/technical-seo-checklist.md#5-status-codes-and-redirects"
+    },
+    {
+      "rank": 8,
+      "priority": "Critical",
+      "fix": "No API keys or secrets in front-end code, and .env / .git files are not public",
+      "how_to_check": "Run site_check.py, or open yoursite.com/.env (must 404)",
+      "guide": "launch/website-launch-checklist.md#7-security"
+    },
+    {
+      "rank": 9,
+      "priority": "High",
+      "fix": "Hero image is not lazy loaded and is compressed (LCP)",
+      "how_to_check": "PageSpeed Insights → LCP element",
+      "guide": "performance/core-web-vitals.md#fixing-lcp-slow-loading"
+    },
+    {
+      "rank": 10,
+      "priority": "High",
+      "fix": "Images have width and height set (CLS)",
+      "how_to_check": "PageSpeed Insights → layout shifts",
+      "guide": "performance/core-web-vitals.md#fixing-cls-layout-jumps"
+    },
+    {
+      "rank": 11,
+      "priority": "High",
+      "fix": "Unused plugins, apps and third-party scripts removed (INP)",
+      "how_to_check": "List every script on the page",
+      "guide": "performance/core-web-vitals.md#fixing-inp-slow-interactions"
+    },
+    {
+      "rank": 12,
+      "priority": "High",
+      "fix": "Unique title tag and meta description on every page",
+      "how_to_check": "Crawl the site, filter duplicates",
+      "guide": "seo/on-page-seo-checklist.md#2-title-tag"
+    },
+    {
+      "rank": 13,
+      "priority": "High",
+      "fix": "One clear H1 and a direct answer near the top of key pages",
+      "how_to_check": "View each key page",
+      "guide": "seo/on-page-seo-checklist.md#4-headings-and-structure"
+    },
+    {
+      "rank": 14,
+      "priority": "High",
+      "fix": "Google Business Profile claimed, verified and complete",
+      "how_to_check": "Google Business Profile dashboard",
+      "guide": "seo/local-seo-google-business-profile.md"
+    },
+    {
+      "rank": 15,
+      "priority": "High",
+      "fix": "Name, address and phone identical on the site and all listings",
+      "how_to_check": "Compare your top 5 listings",
+      "guide": "seo/local-seo-google-business-profile.md#4-nap-consistency"
+    },
+    {
+      "rank": 16,
+      "priority": "High",
+      "fix": "Hero headline states the outcome, with one clear CTA",
+      "how_to_check": "5-second test with someone new",
+      "guide": "conversion/landing-page-checklist.md#1-above-the-fold"
+    },
+    {
+      "rank": 17,
+      "priority": "High",
+      "fix": "Click-to-call or WhatsApp button on mobile",
+      "how_to_check": "Open the site on your phone",
+      "guide": "conversion/landing-page-checklist.md#4-calls-to-action"
+    },
+    {
+      "rank": 18,
+      "priority": "High",
+      "fix": "Conversion tracking set up for forms, calls and purchases",
+      "how_to_check": "Analytics real-time report",
+      "guide": "launch/website-launch-checklist.md#8-analytics-and-tracking"
+    },
+    {
+      "rank": 19,
+      "priority": "High",
+      "fix": "Site verified in Bing Webmaster Tools",
+      "how_to_check": "Bing Webmaster Tools",
+      "guide": "seo/ai-search-aeo-geo.md"
+    },
+    {
+      "rank": 20,
+      "priority": "Medium",
+      "fix": "Organization or LocalBusiness schema added and validated",
+      "how_to_check": "Rich Results Test",
+      "guide": "schema/json-ld-templates.md"
+    },
+    {
+      "rank": 21,
+      "priority": "Medium",
+      "fix": "Text contrast at least 4.5:1, and the site works by keyboard",
+      "how_to_check": "WebAIM Contrast Checker, Tab key",
+      "guide": "design/accessibility-checklist.md"
+    },
+    {
+      "rank": 22,
+      "priority": "Medium",
+      "fix": "Security headers added",
+      "how_to_check": "securityheaders.com",
+      "guide": "security/security-headers.md"
+    },
+    {
+      "rank": 23,
+      "priority": "Medium",
+      "fix": "Open Graph tags and a 1200 × 630 share image set",
+      "how_to_check": "Share the link in WhatsApp or LinkedIn",
+      "guide": "templates/meta-tags.html"
+    },
+    {
+      "rank": 24,
+      "priority": "Medium",
+      "fix": "Internal links point to your most important pages",
+      "how_to_check": "Count links to each money page",
+      "guide": "seo/on-page-seo-checklist.md#7-internal-links"
+    },
+    {
+      "rank": 25,
+      "priority": "Medium",
+      "fix": "AI search crawlers (OAI-SearchBot, Claude-SearchBot, PerplexityBot) are not blocked, and training bots are a deliberate choice",
+      "how_to_check": "Open robots.txt",
+      "guide": "seo/ai-search-aeo-geo.md#ai-crawlers-by-purpose"
+    },
+    {
+      "rank": 26,
+      "priority": "Medium",
+      "fix": "Faceted filter URLs controlled on stores",
+      "how_to_check": "Search Console → Pages → crawled URLs",
+      "guide": "seo/ecommerce-seo.md#2-faceted-navigation-filters-and-sorting"
+    },
+    {
+      "rank": 27,
+      "priority": "Medium",
+      "fix": "Missing pages return a real 404 with a helpful custom page (not 200, not a homepage redirect)",
+      "how_to_check": "Open yoursite.com/no-such-page",
+      "guide": "launch/website-launch-checklist.md#2-functionality"
+    }
+  ],
+  "item_count": 481,
+  "items": [
+    {
+      "id": "launch-61e6013e",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "1. Content",
+      "anchor": "launch/website-launch-checklist.md#1-content",
+      "text": "All placeholder text (\"Lorem ipsum\") and placeholder images are removed",
+      "links": []
+    },
+    {
+      "id": "launch-3ff4e75d",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "1. Content",
+      "anchor": "launch/website-launch-checklist.md#1-content",
+      "text": "Spelling and grammar checked on every page",
+      "links": []
+    },
+    {
+      "id": "launch-c64aed72",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "1. Content",
+      "anchor": "launch/website-launch-checklist.md#1-content",
+      "text": "Phone numbers, emails and addresses are correct and consistent",
+      "links": []
+    },
+    {
+      "id": "launch-5a1a90a6",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "1. Content",
+      "anchor": "launch/website-launch-checklist.md#1-content",
+      "text": "Prices, offers and dates are correct",
+      "links": []
+    },
+    {
+      "id": "launch-38550715",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "1. Content",
+      "anchor": "launch/website-launch-checklist.md#1-content",
+      "text": "Legal pages exist: Privacy Policy, Terms, Cookie Policy (where required), Refund Policy (for stores)",
+      "links": []
+    },
+    {
+      "id": "launch-1191b499",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "1. Content",
+      "anchor": "launch/website-launch-checklist.md#1-content",
+      "text": "Copyright year in the footer is current, or set automatically",
+      "links": []
+    },
+    {
+      "id": "launch-3bc02d90",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "2. Functionality",
+      "anchor": "launch/website-launch-checklist.md#2-functionality",
+      "text": "Every form submits and reaches the correct inbox or CRM. Test each one",
+      "links": []
+    },
+    {
+      "id": "launch-3e739b25",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "2. Functionality",
+      "anchor": "launch/website-launch-checklist.md#2-functionality",
+      "text": "Forms are validated on the server as well as in the browser. Browser checks (required, type=\"email\") are for convenience; anyone can bypass them. Test with empty, very long and malformed input",
+      "links": []
+    },
+    {
+      "id": "launch-a1bfe7eb",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "2. Functionality",
+      "anchor": "launch/website-launch-checklist.md#2-functionality",
+      "text": "Clear error messages appear next to the field that needs fixing, and the user's input is kept",
+      "links": []
+    },
+    {
+      "id": "launch-82864994",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "2. Functionality",
+      "anchor": "launch/website-launch-checklist.md#2-functionality",
+      "text": "Auto-reply emails work and don't go to spam",
+      "links": []
+    },
+    {
+      "id": "launch-a578897e",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "2. Functionality",
+      "anchor": "launch/website-launch-checklist.md#2-functionality",
+      "text": "All links work. No 404s (run a crawler)",
+      "links": []
+    },
+    {
+      "id": "launch-c239f828",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "2. Functionality",
+      "anchor": "launch/website-launch-checklist.md#2-functionality",
+      "text": "Custom 404 page exists, returns a real 404 status (not 200, not a redirect to the homepage) and offers navigation, search and contact links",
+      "links": []
+    },
+    {
+      "id": "launch-74203a2d",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "2. Functionality",
+      "anchor": "launch/website-launch-checklist.md#2-functionality",
+      "text": "Click-to-call (tel:), email (mailto:) and WhatsApp links work on mobile",
+      "links": []
+    },
+    {
+      "id": "launch-a583bb30",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "2. Functionality",
+      "anchor": "launch/website-launch-checklist.md#2-functionality",
+      "text": "Search, filters and sorting work",
+      "links": []
+    },
+    {
+      "id": "launch-9bd28252",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "2. Functionality",
+      "anchor": "launch/website-launch-checklist.md#2-functionality",
+      "text": "eCommerce: test a full purchase with a real or test payment, including shipping, taxes, coupons, confirmation emails and refunds",
+      "links": []
+    },
+    {
+      "id": "launch-7a8b2058",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "2. Functionality",
+      "anchor": "launch/website-launch-checklist.md#2-functionality",
+      "text": "Logged-in areas, registration and password reset work",
+      "links": []
+    },
+    {
+      "id": "launch-fb1a7299",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "3. Cross-device and browser",
+      "anchor": "launch/website-launch-checklist.md#3-cross-device-and-browser",
+      "text": "Tested on Chrome, Safari, Firefox and Edge",
+      "links": []
+    },
+    {
+      "id": "launch-41b8a95f",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "3. Cross-device and browser",
+      "anchor": "launch/website-launch-checklist.md#3-cross-device-and-browser",
+      "text": "Tested on a real iPhone and a real Android phone, not only browser resizing",
+      "links": []
+    },
+    {
+      "id": "launch-9054b00f",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "3. Cross-device and browser",
+      "anchor": "launch/website-launch-checklist.md#3-cross-device-and-browser",
+      "text": "Tested on tablet",
+      "links": []
+    },
+    {
+      "id": "launch-151184e7",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "3. Cross-device and browser",
+      "anchor": "launch/website-launch-checklist.md#3-cross-device-and-browser",
+      "text": "No horizontal scrolling on mobile",
+      "links": []
+    },
+    {
+      "id": "launch-aecec343",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "4. SEO (full technical checklist)",
+      "anchor": "launch/website-launch-checklist.md#4-seo-full-technical-checklist",
+      "text": "\"Discourage search engines\" / noindex removed from the live site (a common launch mistake on WordPress)",
+      "links": []
+    },
+    {
+      "id": "launch-7f3b857f",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "4. SEO (full technical checklist)",
+      "anchor": "launch/website-launch-checklist.md#4-seo-full-technical-checklist",
+      "text": "robots.txt allows crawling of the live site. See the template",
+      "links": []
+    },
+    {
+      "id": "launch-68cc89d7",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "4. SEO (full technical checklist)",
+      "anchor": "launch/website-launch-checklist.md#4-seo-full-technical-checklist",
+      "text": "XML sitemap generated and submitted to Google Search Console and Bing Webmaster Tools",
+      "links": []
+    },
+    {
+      "id": "launch-ad2394e2",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "4. SEO (full technical checklist)",
+      "anchor": "launch/website-launch-checklist.md#4-seo-full-technical-checklist",
+      "text": "Every page has a unique title tag and meta description (on-page checklist)",
+      "links": []
+    },
+    {
+      "id": "launch-f42d8cfc",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "4. SEO (full technical checklist)",
+      "anchor": "launch/website-launch-checklist.md#4-seo-full-technical-checklist",
+      "text": "One <h1> per page",
+      "links": []
+    },
+    {
+      "id": "launch-0565bfea",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "4. SEO (full technical checklist)",
+      "anchor": "launch/website-launch-checklist.md#4-seo-full-technical-checklist",
+      "text": "Canonical tags point to the live domain, not staging",
+      "links": []
+    },
+    {
+      "id": "launch-b8278cbd",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "4. SEO (full technical checklist)",
+      "anchor": "launch/website-launch-checklist.md#4-seo-full-technical-checklist",
+      "text": "Redesign or migration: every old URL is 301 redirected to its new equivalent (redirect template). For a domain change, follow Google's site move guide and use the Change of Address tool in Search Console",
+      "links": [
+        "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+      ]
+    },
+    {
+      "id": "launch-7deda2ba",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "4. SEO (full technical checklist)",
+      "anchor": "launch/website-launch-checklist.md#4-seo-full-technical-checklist",
+      "text": "Structured data added and validated (templates)",
+      "links": []
+    },
+    {
+      "id": "launch-d3fe833a",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "4. SEO (full technical checklist)",
+      "anchor": "launch/website-launch-checklist.md#4-seo-full-technical-checklist",
+      "text": "Open Graph tags and share image set (meta tags template)",
+      "links": []
+    },
+    {
+      "id": "launch-73135b61",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "4. SEO (full technical checklist)",
+      "anchor": "launch/website-launch-checklist.md#4-seo-full-technical-checklist",
+      "text": "Favicon and app icons set",
+      "links": []
+    },
+    {
+      "id": "launch-abe96e03",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "5. Performance (Core Web Vitals playbook)",
+      "anchor": "launch/website-launch-checklist.md#5-performance-core-web-vitals-playbook",
+      "text": "Images compressed, in WebP or AVIF, and correctly sized",
+      "links": []
+    },
+    {
+      "id": "launch-0861b64d",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "5. Performance (Core Web Vitals playbook)",
+      "anchor": "launch/website-launch-checklist.md#5-performance-core-web-vitals-playbook",
+      "text": "Caching and CDN enabled",
+      "links": []
+    },
+    {
+      "id": "launch-2311c4a4",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "5. Performance (Core Web Vitals playbook)",
+      "anchor": "launch/website-launch-checklist.md#5-performance-core-web-vitals-playbook",
+      "text": "PageSpeed Insights checked on mobile for key pages",
+      "links": []
+    },
+    {
+      "id": "launch-e543731c",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "5. Performance (Core Web Vitals playbook)",
+      "anchor": "launch/website-launch-checklist.md#5-performance-core-web-vitals-playbook",
+      "text": "Unused plugins, apps and scripts removed",
+      "links": []
+    },
+    {
+      "id": "launch-28458579",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "6. Accessibility (full checklist)",
+      "anchor": "launch/website-launch-checklist.md#6-accessibility-full-checklist",
+      "text": "Keyboard navigation works on every page",
+      "links": []
+    },
+    {
+      "id": "launch-fde481c6",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "6. Accessibility (full checklist)",
+      "anchor": "launch/website-launch-checklist.md#6-accessibility-full-checklist",
+      "text": "Color contrast passes",
+      "links": []
+    },
+    {
+      "id": "launch-963c5f27",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "6. Accessibility (full checklist)",
+      "anchor": "launch/website-launch-checklist.md#6-accessibility-full-checklist",
+      "text": "Images have appropriate alt text",
+      "links": []
+    },
+    {
+      "id": "launch-b2d26837",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "6. Accessibility (full checklist)",
+      "anchor": "launch/website-launch-checklist.md#6-accessibility-full-checklist",
+      "text": "Forms have labels",
+      "links": []
+    },
+    {
+      "id": "launch-5de844d2",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "6. Accessibility (full checklist)",
+      "anchor": "launch/website-launch-checklist.md#6-accessibility-full-checklist",
+      "text": "WAVE or Lighthouse accessibility audit shows no errors",
+      "links": []
+    },
+    {
+      "id": "launch-0a98560a",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "7. Security",
+      "anchor": "launch/website-launch-checklist.md#7-security",
+      "text": "SSL certificate active. HTTP redirects to HTTPS",
+      "links": []
+    },
+    {
+      "id": "launch-c0441824",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "7. Security",
+      "anchor": "launch/website-launch-checklist.md#7-security",
+      "text": "Admin username is not admin. Strong passwords and two-factor authentication on all admin accounts",
+      "links": []
+    },
+    {
+      "id": "launch-f2e1b8e5",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "7. Security",
+      "anchor": "launch/website-launch-checklist.md#7-security",
+      "text": "CMS, theme and plugins updated",
+      "links": []
+    },
+    {
+      "id": "launch-380d789a",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "7. Security",
+      "anchor": "launch/website-launch-checklist.md#7-security",
+      "text": "Staging or dev sites are password protected or taken down",
+      "links": []
+    },
+    {
+      "id": "launch-71d9e26f",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "7. Security",
+      "anchor": "launch/website-launch-checklist.md#7-security",
+      "text": "Automatic off-site backups are scheduled. Test a restore at least once",
+      "links": []
+    },
+    {
+      "id": "launch-eecb9a80",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "7. Security",
+      "anchor": "launch/website-launch-checklist.md#7-security",
+      "text": "Debug mode is off in production, and error pages don't show stack traces",
+      "links": []
+    },
+    {
+      "id": "launch-a63b9bbc",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "7. Security",
+      "anchor": "launch/website-launch-checklist.md#7-security",
+      "text": "No secrets in front-end code. API keys for OpenAI, Anthropic, Stripe (sk_live_), AWS, email services, database service roles and admin tokens live only on the server. Anything in browser JavaScript, NEXT_PUBLIC_ / VITE_ / REACT_APP_ variables or the page source is public. If a secret ever shipped, rotate it, then move the call to a server route (OWASP Secrets Management)",
+      "links": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "launch-0f1e8862",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "7. Security",
+      "anchor": "launch/website-launch-checklist.md#7-security",
+      "text": ".env, .git/, database dumps and backup files are not reachable from the web",
+      "links": []
+    },
+    {
+      "id": "launch-cace388b",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "7. Security",
+      "anchor": "launch/website-launch-checklist.md#7-security",
+      "text": "Database access rules are on for client-side databases (for example Supabase Row Level Security, Firebase Security Rules)",
+      "links": []
+    },
+    {
+      "id": "launch-bfa6b24c",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "7. Security",
+      "anchor": "launch/website-launch-checklist.md#7-security",
+      "text": "Spam protection on forms: a honeypot field, Cloudflare Turnstile or reCAPTCHA, plus server-side rate limiting",
+      "links": []
+    },
+    {
+      "id": "launch-5f7c81c2",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "7. Security",
+      "anchor": "launch/website-launch-checklist.md#7-security",
+      "text": "security.txt published so researchers can report problems to you",
+      "links": []
+    },
+    {
+      "id": "launch-29ada983",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "8. Analytics and tracking",
+      "anchor": "launch/website-launch-checklist.md#8-analytics-and-tracking",
+      "text": "Analytics installed and receiving data (check real-time reports)",
+      "links": []
+    },
+    {
+      "id": "launch-e9fffd2c",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "8. Analytics and tracking",
+      "anchor": "launch/website-launch-checklist.md#8-analytics-and-tracking",
+      "text": "Conversion events tracked: form submits, calls, purchases, bookings",
+      "links": []
+    },
+    {
+      "id": "launch-c23c5c2f",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "8. Analytics and tracking",
+      "anchor": "launch/website-launch-checklist.md#8-analytics-and-tracking",
+      "text": "Google Search Console and Bing Webmaster Tools verified",
+      "links": []
+    },
+    {
+      "id": "launch-cd01107b",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "8. Analytics and tracking",
+      "anchor": "launch/website-launch-checklist.md#8-analytics-and-tracking",
+      "text": "Consent banner works and respects user choices where required. For EEA and UK visitors with Google tags, Consent Mode v2 is set up (analytics and consent guide)",
+      "links": []
+    },
+    {
+      "id": "launch-1a1ffe08",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "8. Analytics and tracking",
+      "anchor": "launch/website-launch-checklist.md#8-analytics-and-tracking",
+      "text": "Domain email authenticated (SPF, DKIM, DMARC) so form notifications and replies reach the inbox (email deliverability guide)",
+      "links": []
+    },
+    {
+      "id": "launch-a33251fd",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "8. Analytics and tracking",
+      "anchor": "launch/website-launch-checklist.md#8-analytics-and-tracking",
+      "text": "Uptime monitoring set up (many free options exist)",
+      "links": []
+    },
+    {
+      "id": "launch-bd14ffdc",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "9. Business listings",
+      "anchor": "launch/website-launch-checklist.md#9-business-listings",
+      "text": "Google Business Profile links to the new site (local SEO guide)",
+      "links": []
+    },
+    {
+      "id": "launch-532e4b74",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "9. Business listings",
+      "anchor": "launch/website-launch-checklist.md#9-business-listings",
+      "text": "Social profiles link to the new site",
+      "links": []
+    },
+    {
+      "id": "launch-78dceb0a",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "9. Business listings",
+      "anchor": "launch/website-launch-checklist.md#9-business-listings",
+      "text": "Email signatures updated",
+      "links": []
+    },
+    {
+      "id": "launch-661b1db2",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "10. After launch (first 2 weeks)",
+      "anchor": "launch/website-launch-checklist.md#10-after-launch-first-2-weeks",
+      "text": "Check Search Console daily for crawl errors and indexing issues",
+      "links": []
+    },
+    {
+      "id": "launch-0c228a2c",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "10. After launch (first 2 weeks)",
+      "anchor": "launch/website-launch-checklist.md#10-after-launch-first-2-weeks",
+      "text": "Export a Search Console baseline on launch day so you can measure changes later (tracking guide)",
+      "links": []
+    },
+    {
+      "id": "launch-3cf50766",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "10. After launch (first 2 weeks)",
+      "anchor": "launch/website-launch-checklist.md#10-after-launch-first-2-weeks",
+      "text": "Monitor 404 errors and add redirects for any missed URLs",
+      "links": []
+    },
+    {
+      "id": "launch-4223deff",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "10. After launch (first 2 weeks)",
+      "anchor": "launch/website-launch-checklist.md#10-after-launch-first-2-weeks",
+      "text": "Watch analytics for unusual drops in traffic or conversions",
+      "links": []
+    },
+    {
+      "id": "launch-92657cd9",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "10. After launch (first 2 weeks)",
+      "anchor": "launch/website-launch-checklist.md#10-after-launch-first-2-weeks",
+      "text": "Collect feedback from real users and the client",
+      "links": []
+    },
+    {
+      "id": "launch-8b52ce5b",
+      "area": "launch",
+      "guide": "launch/website-launch-checklist.md",
+      "section": "10. After launch (first 2 weeks)",
+      "anchor": "launch/website-launch-checklist.md#10-after-launch-first-2-weeks",
+      "text": "Hand over logins, documentation and a maintenance plan",
+      "links": []
+    },
+    {
+      "id": "technical-seo-bd2dcb3f",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "1. Crawling",
+      "anchor": "seo/technical-seo-checklist.md#1-crawling",
+      "text": "robots.txt exists at the root (https://example.com/robots.txt) and returns HTTP 200",
+      "links": []
+    },
+    {
+      "id": "technical-seo-16f4f8b1",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "1. Crawling",
+      "anchor": "seo/technical-seo-checklist.md#1-crawling",
+      "text": "robots.txt does not block CSS, JS or image folders that pages need to render",
+      "links": []
+    },
+    {
+      "id": "technical-seo-d3bacaef",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "1. Crawling",
+      "anchor": "seo/technical-seo-checklist.md#1-crawling",
+      "text": "robots.txt references your XML sitemap (Sitemap: https://example.com/sitemap.xml)",
+      "links": []
+    },
+    {
+      "id": "technical-seo-6128f99e",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "1. Crawling",
+      "anchor": "seo/technical-seo-checklist.md#1-crawling",
+      "text": "Staging or dev sites are blocked with password protection, not only robots.txt",
+      "links": []
+    },
+    {
+      "id": "technical-seo-a286c6d7",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "1. Crawling",
+      "anchor": "seo/technical-seo-checklist.md#1-crawling",
+      "text": "No important pages are blocked by mistake. Test URLs with the URL Inspection tool in Search Console",
+      "links": []
+    },
+    {
+      "id": "technical-seo-589283c4",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "2. Indexing",
+      "anchor": "seo/technical-seo-checklist.md#2-indexing",
+      "text": "XML sitemap is submitted in Google Search Console and Bing Webmaster Tools",
+      "links": []
+    },
+    {
+      "id": "technical-seo-0a5f6ee6",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "2. Indexing",
+      "anchor": "seo/technical-seo-checklist.md#2-indexing",
+      "text": "Sitemap only lists canonical, indexable URLs that return 200 (no redirects, 404s or noindex pages)",
+      "links": []
+    },
+    {
+      "id": "technical-seo-71a214e1",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "2. Indexing",
+      "anchor": "seo/technical-seo-checklist.md#2-indexing",
+      "text": "Each sitemap file stays under 50,000 URLs and 50 MB uncompressed (source)",
+      "links": [
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+      ]
+    },
+    {
+      "id": "technical-seo-f898c2d4",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "2. Indexing",
+      "anchor": "seo/technical-seo-checklist.md#2-indexing",
+      "text": "Thank you pages, internal search results, cart and account pages are kept out of search. Use one method per URL: noindex (the page must stay crawlable so Google can see it) or a robots.txt Disallow for URL spaces that were never indexed. Never both on the same URL",
+      "links": []
+    },
+    {
+      "id": "technical-seo-bfbbe851",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "2. Indexing",
+      "anchor": "seo/technical-seo-checklist.md#2-indexing",
+      "text": "The Search Console Pages report has no unexpected \"Excluded\" spikes",
+      "links": []
+    },
+    {
+      "id": "technical-seo-7dccc4cc",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "2. Indexing",
+      "anchor": "seo/technical-seo-checklist.md#2-indexing",
+      "text": "Important pages are not orphaned. Every page is reachable through at least one internal link",
+      "links": []
+    },
+    {
+      "id": "technical-seo-0713eb6d",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "3. Canonicals and duplicates",
+      "anchor": "seo/technical-seo-checklist.md#3-canonicals-and-duplicates",
+      "text": "Every indexable page has a self-referencing <link rel=\"canonical\">",
+      "links": []
+    },
+    {
+      "id": "technical-seo-820b26f3",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "3. Canonicals and duplicates",
+      "anchor": "seo/technical-seo-checklist.md#3-canonicals-and-duplicates",
+      "text": "Canonicals use absolute URLs (https://example.com/page/)",
+      "links": []
+    },
+    {
+      "id": "technical-seo-1d2a32f2",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "3. Canonicals and duplicates",
+      "anchor": "seo/technical-seo-checklist.md#3-canonicals-and-duplicates",
+      "text": "Only one version of the site resolves: pick https:// plus www or non-www, then 301 redirect the rest",
+      "links": []
+    },
+    {
+      "id": "technical-seo-4b4bf3a1",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "3. Canonicals and duplicates",
+      "anchor": "seo/technical-seo-checklist.md#3-canonicals-and-duplicates",
+      "text": "Trailing slash is consistent across the site",
+      "links": []
+    },
+    {
+      "id": "technical-seo-8afbf84c",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "3. Canonicals and duplicates",
+      "anchor": "seo/technical-seo-checklist.md#3-canonicals-and-duplicates",
+      "text": "URL parameters (?utm_, ?sort=, ?sessionid=) do not create indexable duplicates",
+      "links": []
+    },
+    {
+      "id": "technical-seo-04c1699e",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "3. Canonicals and duplicates",
+      "anchor": "seo/technical-seo-checklist.md#3-canonicals-and-duplicates",
+      "text": "Paginated pages (/page/2/) canonicalize to themselves, not to page 1",
+      "links": []
+    },
+    {
+      "id": "technical-seo-29190883",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "4. Site architecture",
+      "anchor": "seo/technical-seo-checklist.md#4-site-architecture",
+      "text": "Important pages are within 3 clicks of the homepage",
+      "links": []
+    },
+    {
+      "id": "technical-seo-d5dea5e4",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "4. Site architecture",
+      "anchor": "seo/technical-seo-checklist.md#4-site-architecture",
+      "text": "URLs are short, lowercase, readable and use hyphens: /services/web-development/",
+      "links": []
+    },
+    {
+      "id": "technical-seo-4efe8142",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "4. Site architecture",
+      "anchor": "seo/technical-seo-checklist.md#4-site-architecture",
+      "text": "Breadcrumbs are visible on deeper pages (add BreadcrumbList schema)",
+      "links": []
+    },
+    {
+      "id": "technical-seo-0ead9cc2",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "4. Site architecture",
+      "anchor": "seo/technical-seo-checklist.md#4-site-architecture",
+      "text": "Navigation uses real <a href> links that crawlers can follow, not JavaScript-only click handlers",
+      "links": []
+    },
+    {
+      "id": "technical-seo-1af669d2",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "5. Status codes and redirects",
+      "anchor": "seo/technical-seo-checklist.md#5-status-codes-and-redirects",
+      "text": "Removed pages either 301 redirect to the closest relevant page or return 404/410",
+      "links": []
+    },
+    {
+      "id": "technical-seo-e2e92649",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "5. Status codes and redirects",
+      "anchor": "seo/technical-seo-checklist.md#5-status-codes-and-redirects",
+      "text": "No redirect chains (A → B → C). Point A straight to C",
+      "links": []
+    },
+    {
+      "id": "technical-seo-6361deb3",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "5. Status codes and redirects",
+      "anchor": "seo/technical-seo-checklist.md#5-status-codes-and-redirects",
+      "text": "No redirect loops",
+      "links": []
+    },
+    {
+      "id": "technical-seo-56d98c99",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "5. Status codes and redirects",
+      "anchor": "seo/technical-seo-checklist.md#5-status-codes-and-redirects",
+      "text": "Custom 404 page returns a real 404 status, not 200 (a \"soft 404\")",
+      "links": []
+    },
+    {
+      "id": "technical-seo-e04ed36e",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "5. Status codes and redirects",
+      "anchor": "seo/technical-seo-checklist.md#5-status-codes-and-redirects",
+      "text": "After a redesign or migration, every old URL is mapped to a new one. See the redirect template",
+      "links": []
+    },
+    {
+      "id": "technical-seo-2433c904",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "6. JavaScript rendering",
+      "anchor": "seo/technical-seo-checklist.md#6-javascript-rendering",
+      "text": "Main content, links and meta tags are present in the rendered HTML. Check with URL Inspection → View crawled page",
+      "links": []
+    },
+    {
+      "id": "technical-seo-b421375f",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "6. JavaScript rendering",
+      "anchor": "seo/technical-seo-checklist.md#6-javascript-rendering",
+      "text": "Critical content does not depend on user interaction (click, scroll, hover) to load",
+      "links": []
+    },
+    {
+      "id": "technical-seo-569b916d",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "6. JavaScript rendering",
+      "anchor": "seo/technical-seo-checklist.md#6-javascript-rendering",
+      "text": "Single page apps use real URLs per view (History API), not # fragments",
+      "links": []
+    },
+    {
+      "id": "technical-seo-a8be0af6",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "6. JavaScript rendering",
+      "anchor": "seo/technical-seo-checklist.md#6-javascript-rendering",
+      "text": "For React, Next.js, Vue or Nuxt, prefer server-side rendering or static generation for pages that must rank",
+      "links": []
+    },
+    {
+      "id": "technical-seo-8df84add",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "7. Mobile",
+      "anchor": "seo/technical-seo-checklist.md#7-mobile",
+      "text": "Site is responsive and has <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "links": []
+    },
+    {
+      "id": "technical-seo-000b9fb8",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "7. Mobile",
+      "anchor": "seo/technical-seo-checklist.md#7-mobile",
+      "text": "Mobile and desktop show the same main content. Google uses mobile-first indexing",
+      "links": []
+    },
+    {
+      "id": "technical-seo-a86794a4",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "7. Mobile",
+      "anchor": "seo/technical-seo-checklist.md#7-mobile",
+      "text": "Tap targets are large enough and text is readable without zooming",
+      "links": []
+    },
+    {
+      "id": "technical-seo-0b6ea429",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "8. Security and HTTPS",
+      "anchor": "seo/technical-seo-checklist.md#8-security-and-https",
+      "text": "Valid SSL certificate on every subdomain in use",
+      "links": []
+    },
+    {
+      "id": "technical-seo-8b1862f7",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "8. Security and HTTPS",
+      "anchor": "seo/technical-seo-checklist.md#8-security-and-https",
+      "text": "All HTTP URLs 301 redirect to HTTPS",
+      "links": []
+    },
+    {
+      "id": "technical-seo-fffb584d",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "8. Security and HTTPS",
+      "anchor": "seo/technical-seo-checklist.md#8-security-and-https",
+      "text": "No mixed content (HTTP images, scripts or fonts on HTTPS pages)",
+      "links": []
+    },
+    {
+      "id": "technical-seo-97c987e2",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "8. Security and HTTPS",
+      "anchor": "seo/technical-seo-checklist.md#8-security-and-https",
+      "text": "CMS, theme and plugins are updated. Unused plugins are deleted",
+      "links": []
+    },
+    {
+      "id": "technical-seo-93637b7c",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "8. Security and HTTPS",
+      "anchor": "seo/technical-seo-checklist.md#8-security-and-https",
+      "text": "Search Console Security issues report is clean",
+      "links": []
+    },
+    {
+      "id": "technical-seo-670c92ca",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "9. International (if you target multiple countries or languages)",
+      "anchor": "seo/technical-seo-checklist.md#9-international-if-you-target-multiple-countries-or-languages",
+      "text": "hreflang tags are used for each language or region version, with return links on every version",
+      "links": []
+    },
+    {
+      "id": "technical-seo-32133292",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "9. International (if you target multiple countries or languages)",
+      "anchor": "seo/technical-seo-checklist.md#9-international-if-you-target-multiple-countries-or-languages",
+      "text": "Include x-default for the fallback page",
+      "links": []
+    },
+    {
+      "id": "technical-seo-a75ba01d",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "9. International (if you target multiple countries or languages)",
+      "anchor": "seo/technical-seo-checklist.md#9-international-if-you-target-multiple-countries-or-languages",
+      "text": "Do not auto-redirect users by IP without offering a way to switch",
+      "links": []
+    },
+    {
+      "id": "technical-seo-c9ac84ca",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "10. Monitoring (monthly)",
+      "anchor": "seo/technical-seo-checklist.md#10-monitoring-monthly",
+      "text": "Search Console: Pages, Core Web Vitals, Manual actions, Security issues",
+      "links": []
+    },
+    {
+      "id": "technical-seo-97550e47",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "10. Monitoring (monthly)",
+      "anchor": "seo/technical-seo-checklist.md#10-monitoring-monthly",
+      "text": "Crawl the site with a crawler (Screaming Frog free tier covers 500 URLs) for broken links and redirects",
+      "links": []
+    },
+    {
+      "id": "technical-seo-2d5f6739",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "10. Monitoring (monthly)",
+      "anchor": "seo/technical-seo-checklist.md#10-monitoring-monthly",
+      "text": "Check that the sitemap URL count roughly matches indexed page count",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-3d35f7d3",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "1. Before you write",
+      "anchor": "seo/on-page-seo-checklist.md#1-before-you-write",
+      "text": "One clear primary topic per page. Do not target the same topic on two pages (keyword cannibalization)",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-4c4869bc",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "1. Before you write",
+      "anchor": "seo/on-page-seo-checklist.md#1-before-you-write",
+      "text": "You know the search intent: is the searcher trying to learn, compare, buy or find a location?",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-b7709489",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "1. Before you write",
+      "anchor": "seo/on-page-seo-checklist.md#1-before-you-write",
+      "text": "You looked at what currently ranks and can offer something better: more depth, first-hand experience, original data, clearer steps",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-4993a71c",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "1. Before you write",
+      "anchor": "seo/on-page-seo-checklist.md#1-before-you-write",
+      "text": "The page is written for people first. Ask yourself: would someone bookmark this or share it?",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-767be16c",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "2. Title tag",
+      "anchor": "seo/on-page-seo-checklist.md#2-title-tag",
+      "text": "Unique on every page",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-89c74e19",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "2. Title tag",
+      "anchor": "seo/on-page-seo-checklist.md#2-title-tag",
+      "text": "Describes the page accurately and leads with the main topic",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-6d18a91e",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "2. Title tag",
+      "anchor": "seo/on-page-seo-checklist.md#2-title-tag",
+      "text": "Includes the brand where it fits: Web Development Services in Austin | BrandName",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-01308cbe",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "2. Title tag",
+      "anchor": "seo/on-page-seo-checklist.md#2-title-tag",
+      "text": "Short enough to read in full on mobile. Around 50 to 60 characters is a practical guide, not a Google rule",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-5553e5a7",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "3. Meta description",
+      "anchor": "seo/on-page-seo-checklist.md#3-meta-description",
+      "text": "Unique, specific summary of the page with a reason to click",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-92a91fe7",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "3. Meta description",
+      "anchor": "seo/on-page-seo-checklist.md#3-meta-description",
+      "text": "Includes the main topic naturally",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-51d201f7",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "3. Meta description",
+      "anchor": "seo/on-page-seo-checklist.md#3-meta-description",
+      "text": "Long enough to fully summarize the page. Google sets no length limit; about 140 to 160 characters is a practical guide to reduce truncation",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-7a4d4d1b",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "4. Headings and structure",
+      "anchor": "seo/on-page-seo-checklist.md#4-headings-and-structure",
+      "text": "Exactly one <h1> that states what the page is about",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-235d1373",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "4. Headings and structure",
+      "anchor": "seo/on-page-seo-checklist.md#4-headings-and-structure",
+      "text": "<h2> and <h3> follow a logical outline. Do not skip levels for styling",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-0c0ffad1",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "4. Headings and structure",
+      "anchor": "seo/on-page-seo-checklist.md#4-headings-and-structure",
+      "text": "The direct answer or main value appears near the top, not after a long intro",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-63be04d9",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "4. Headings and structure",
+      "anchor": "seo/on-page-seo-checklist.md#4-headings-and-structure",
+      "text": "Short paragraphs, lists and tables where they help scanning",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-ac2a5be7",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "5. Content quality (E-E-A-T)",
+      "anchor": "seo/on-page-seo-checklist.md#5-content-quality-e-e-a-t",
+      "text": "Shows Experience: real examples, photos, screenshots, results you actually achieved",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-f02a36af",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "5. Content quality (E-E-A-T)",
+      "anchor": "seo/on-page-seo-checklist.md#5-content-quality-e-e-a-t",
+      "text": "Shows Expertise: accurate, specific, up to date",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-04eea757",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "5. Content quality (E-E-A-T)",
+      "anchor": "seo/on-page-seo-checklist.md#5-content-quality-e-e-a-t",
+      "text": "Shows Authoritativeness and Trust: author name and bio, company details, contact info, sources cited",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-2305a94e",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "5. Content quality (E-E-A-T)",
+      "anchor": "seo/on-page-seo-checklist.md#5-content-quality-e-e-a-t",
+      "text": "Dates are shown on time-sensitive content, and \"last updated\" changes only when content truly changes",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-9e9ee3b3",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "5. Content quality (E-E-A-T)",
+      "anchor": "seo/on-page-seo-checklist.md#5-content-quality-e-e-a-t",
+      "text": "No AI-generated filler published at scale without review. Google's spam policies target scaled content made mainly to rank (source)",
+      "links": [
+        "https://developers.google.com/search/docs/essentials/spam-policies#scaled-content"
+      ]
+    },
+    {
+      "id": "on-page-seo-da57fdbe",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "6. URL",
+      "anchor": "seo/on-page-seo-checklist.md#6-url",
+      "text": "Short, descriptive, lowercase, hyphens: /blog/core-web-vitals-guide/",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-39885e77",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "6. URL",
+      "anchor": "seo/on-page-seo-checklist.md#6-url",
+      "text": "No dates or IDs in URLs for evergreen content",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-5f3a4ede",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "6. URL",
+      "anchor": "seo/on-page-seo-checklist.md#6-url",
+      "text": "Don't change a URL that already ranks unless you add a 301 redirect",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-74d271a8",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "7. Internal links",
+      "anchor": "seo/on-page-seo-checklist.md#7-internal-links",
+      "text": "3 or more relevant internal links from other pages to this page",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-b2932b1c",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "7. Internal links",
+      "anchor": "seo/on-page-seo-checklist.md#7-internal-links",
+      "text": "Links from this page to related services, products or guides",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-07dd6751",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "7. Internal links",
+      "anchor": "seo/on-page-seo-checklist.md#7-internal-links",
+      "text": "Descriptive anchor text (\"our WooCommerce development service\"), not \"click here\"",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-58ef01d9",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "7. Internal links",
+      "anchor": "seo/on-page-seo-checklist.md#7-internal-links",
+      "text": "No broken internal links",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-6a4ad208",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "8. Images and media",
+      "anchor": "seo/on-page-seo-checklist.md#8-images-and-media",
+      "text": "Descriptive file names: blue-running-shoes.webp, not IMG_0234.jpg",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-665463d8",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "8. Images and media",
+      "anchor": "seo/on-page-seo-checklist.md#8-images-and-media",
+      "text": "Meaningful alt text on informative images. Empty alt=\"\" on decorative ones",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-8f0cfb0c",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "8. Images and media",
+      "anchor": "seo/on-page-seo-checklist.md#8-images-and-media",
+      "text": "Modern formats (WebP or AVIF) and correctly sized for their display size",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-877a6b6f",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "8. Images and media",
+      "anchor": "seo/on-page-seo-checklist.md#8-images-and-media",
+      "text": "width and height attributes set to prevent layout shift",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-0819eed2",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "8. Images and media",
+      "anchor": "seo/on-page-seo-checklist.md#8-images-and-media",
+      "text": "loading=\"lazy\" on images below the fold. Never on the main hero image",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-a3a462b5",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "9. Structured data",
+      "anchor": "seo/on-page-seo-checklist.md#9-structured-data",
+      "text": "Relevant schema added: Organization, LocalBusiness, Product, Article, BreadcrumbList. See templates",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-27f3abfe",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "9. Structured data",
+      "anchor": "seo/on-page-seo-checklist.md#9-structured-data",
+      "text": "Every value in the markup is visible on the page",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-f867a74c",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "9. Structured data",
+      "anchor": "seo/on-page-seo-checklist.md#9-structured-data",
+      "text": "Validated with the Rich Results Test",
+      "links": [
+        "https://search.google.com/test/rich-results"
+      ]
+    },
+    {
+      "id": "on-page-seo-016a7c37",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "10. Social sharing",
+      "anchor": "seo/on-page-seo-checklist.md#10-social-sharing",
+      "text": "Open Graph tags (og:title, og:description, og:image, og:url) set",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-ef8d8e40",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "10. Social sharing",
+      "anchor": "seo/on-page-seo-checklist.md#10-social-sharing",
+      "text": "Share image is at least 1200 × 630 px",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-eba33564",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "10. Social sharing",
+      "anchor": "seo/on-page-seo-checklist.md#10-social-sharing",
+      "text": "See the meta tags template",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-2e3b057a",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "11. After publishing",
+      "anchor": "seo/on-page-seo-checklist.md#11-after-publishing",
+      "text": "Request indexing via URL Inspection in Search Console for important new pages",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-be794e30",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "11. After publishing",
+      "anchor": "seo/on-page-seo-checklist.md#11-after-publishing",
+      "text": "Share it on your channels and link to it from relevant existing pages",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-14d57dbb",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "11. After publishing",
+      "anchor": "seo/on-page-seo-checklist.md#11-after-publishing",
+      "text": "Check Search Console after 4 to 8 weeks: which queries show it, and what is the click-through rate?",
+      "links": []
+    },
+    {
+      "id": "on-page-seo-53bceee4",
+      "area": "on-page-seo",
+      "guide": "seo/on-page-seo-checklist.md",
+      "section": "11. After publishing",
+      "anchor": "seo/on-page-seo-checklist.md#11-after-publishing",
+      "text": "Refresh pages whose rankings or traffic drop",
+      "links": []
+    },
+    {
+      "id": "local-seo-41ced9f2",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "1. Google Business Profile setup",
+      "anchor": "seo/local-seo-google-business-profile.md#1-google-business-profile-setup",
+      "text": "Profile is claimed and verified",
+      "links": []
+    },
+    {
+      "id": "local-seo-2a2e0ff1",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "1. Google Business Profile setup",
+      "anchor": "seo/local-seo-google-business-profile.md#1-google-business-profile-setup",
+      "text": "Business name matches your real-world name exactly. Adding keywords to the name breaks Google's guidelines and can get the profile suspended (guidelines)",
+      "links": [
+        "https://support.google.com/business/answer/3038177"
+      ]
+    },
+    {
+      "id": "local-seo-7b868152",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "1. Google Business Profile setup",
+      "anchor": "seo/local-seo-google-business-profile.md#1-google-business-profile-setup",
+      "text": "Primary category is the most specific one that fits (for example \"Plumber\", not \"Contractor\")",
+      "links": []
+    },
+    {
+      "id": "local-seo-3c6fc7df",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "1. Google Business Profile setup",
+      "anchor": "seo/local-seo-google-business-profile.md#1-google-business-profile-setup",
+      "text": "Relevant secondary categories added",
+      "links": []
+    },
+    {
+      "id": "local-seo-b888444b",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "1. Google Business Profile setup",
+      "anchor": "seo/local-seo-google-business-profile.md#1-google-business-profile-setup",
+      "text": "Address is accurate. Service-area businesses hide the address and list service areas instead",
+      "links": []
+    },
+    {
+      "id": "local-seo-43401a08",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "1. Google Business Profile setup",
+      "anchor": "seo/local-seo-google-business-profile.md#1-google-business-profile-setup",
+      "text": "Phone number is local and answered",
+      "links": []
+    },
+    {
+      "id": "local-seo-eff9985b",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "1. Google Business Profile setup",
+      "anchor": "seo/local-seo-google-business-profile.md#1-google-business-profile-setup",
+      "text": "Website links to the most relevant page (homepage or location page), with UTM tags so you can track it in analytics",
+      "links": []
+    },
+    {
+      "id": "local-seo-a69f9d89",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "1. Google Business Profile setup",
+      "anchor": "seo/local-seo-google-business-profile.md#1-google-business-profile-setup",
+      "text": "Regular hours, holiday hours and special hours are kept up to date",
+      "links": []
+    },
+    {
+      "id": "local-seo-4429d62b",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "1. Google Business Profile setup",
+      "anchor": "seo/local-seo-google-business-profile.md#1-google-business-profile-setup",
+      "text": "Business description (750 characters max) explains what you do, who you serve and where, in plain language",
+      "links": []
+    },
+    {
+      "id": "local-seo-b2ab98dd",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "1. Google Business Profile setup",
+      "anchor": "seo/local-seo-google-business-profile.md#1-google-business-profile-setup",
+      "text": "Services and products are listed with descriptions and prices where possible",
+      "links": []
+    },
+    {
+      "id": "local-seo-153ccb3c",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "1. Google Business Profile setup",
+      "anchor": "seo/local-seo-google-business-profile.md#1-google-business-profile-setup",
+      "text": "Attributes filled in (accessibility, payment methods, online appointments and so on)",
+      "links": []
+    },
+    {
+      "id": "local-seo-191a8477",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "2. Photos and posts",
+      "anchor": "seo/local-seo-google-business-profile.md#2-photos-and-posts",
+      "text": "Logo and cover photo uploaded",
+      "links": []
+    },
+    {
+      "id": "local-seo-6babb4aa",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "2. Photos and posts",
+      "anchor": "seo/local-seo-google-business-profile.md#2-photos-and-posts",
+      "text": "Real photos of the team, premises, work and products. Avoid stock images",
+      "links": []
+    },
+    {
+      "id": "local-seo-ed9d2a6c",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "2. Photos and posts",
+      "anchor": "seo/local-seo-google-business-profile.md#2-photos-and-posts",
+      "text": "New photos added regularly",
+      "links": []
+    },
+    {
+      "id": "local-seo-f2d5e1cf",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "2. Photos and posts",
+      "anchor": "seo/local-seo-google-business-profile.md#2-photos-and-posts",
+      "text": "Google posts used for offers, updates and events",
+      "links": []
+    },
+    {
+      "id": "local-seo-aa1cd380",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "3. Reviews",
+      "anchor": "seo/local-seo-google-business-profile.md#3-reviews",
+      "text": "Ask every happy customer for a review. Share your direct review link",
+      "links": []
+    },
+    {
+      "id": "local-seo-230d7147",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "3. Reviews",
+      "anchor": "seo/local-seo-google-business-profile.md#3-reviews",
+      "text": "Reply to every review, positive and negative, within a few days",
+      "links": []
+    },
+    {
+      "id": "local-seo-97197dc5",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "3. Reviews",
+      "anchor": "seo/local-seo-google-business-profile.md#3-reviews",
+      "text": "Negative reviews get a calm, factual reply that offers to resolve the issue offline",
+      "links": []
+    },
+    {
+      "id": "local-seo-4fceaeb9",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "3. Reviews",
+      "anchor": "seo/local-seo-google-business-profile.md#3-reviews",
+      "text": "Never buy reviews, offer incentives for reviews, or post fake reviews. This breaks Google's policies (source)",
+      "links": [
+        "https://support.google.com/contributionpolicy/answer/7400114"
+      ]
+    },
+    {
+      "id": "local-seo-8d740c36",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "3. Reviews",
+      "anchor": "seo/local-seo-google-business-profile.md#3-reviews",
+      "text": "Never ask only happy customers through a filter (review gating)",
+      "links": []
+    },
+    {
+      "id": "local-seo-fa201052",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "4. NAP consistency",
+      "anchor": "seo/local-seo-google-business-profile.md#4-nap-consistency",
+      "text": "NAP is identical everywhere: website footer, contact page, Google, Bing Places, Apple Business Connect, Facebook, Yelp and industry directories",
+      "links": []
+    },
+    {
+      "id": "local-seo-33777243",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "4. NAP consistency",
+      "anchor": "seo/local-seo-google-business-profile.md#4-nap-consistency",
+      "text": "Use one format and stick to it (for example \"Suite 200\" vs \"Ste 200\")",
+      "links": []
+    },
+    {
+      "id": "local-seo-4cc2dabe",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "4. NAP consistency",
+      "anchor": "seo/local-seo-google-business-profile.md#4-nap-consistency",
+      "text": "Old addresses and phone numbers are updated or removed from directories",
+      "links": []
+    },
+    {
+      "id": "local-seo-3c703084",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "5. Website signals",
+      "anchor": "seo/local-seo-google-business-profile.md#5-website-signals",
+      "text": "NAP is in the footer or on the contact page as real text, not an image",
+      "links": []
+    },
+    {
+      "id": "local-seo-ee204c46",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "5. Website signals",
+      "anchor": "seo/local-seo-google-business-profile.md#5-website-signals",
+      "text": "An embedded Google Map is on the contact page",
+      "links": []
+    },
+    {
+      "id": "local-seo-c588eb5e",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "5. Website signals",
+      "anchor": "seo/local-seo-google-business-profile.md#5-website-signals",
+      "text": "LocalBusiness schema is added and matches the profile",
+      "links": []
+    },
+    {
+      "id": "local-seo-04ab5156",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "5. Website signals",
+      "anchor": "seo/local-seo-google-business-profile.md#5-website-signals",
+      "text": "Each city you truly serve has a unique location page with real local details. Don't make copy-paste \"city pages\" with only the city name swapped. That is doorway page spam (source)",
+      "links": [
+        "https://developers.google.com/search/docs/essentials/spam-policies#doorways"
+      ]
+    },
+    {
+      "id": "local-seo-326d667a",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "5. Website signals",
+      "anchor": "seo/local-seo-google-business-profile.md#5-website-signals",
+      "text": "Title tags mention the city where relevant: Emergency Plumber in Leeds | BrandName",
+      "links": []
+    },
+    {
+      "id": "local-seo-bc96b39b",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "6. Other listings",
+      "anchor": "seo/local-seo-google-business-profile.md#6-other-listings",
+      "text": "Bing Places for Business claimed (it can import from Google)",
+      "links": [
+        "https://www.bingplaces.com/"
+      ]
+    },
+    {
+      "id": "local-seo-87e59fb1",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "6. Other listings",
+      "anchor": "seo/local-seo-google-business-profile.md#6-other-listings",
+      "text": "Apple Business Connect claimed for Apple Maps and Siri",
+      "links": [
+        "https://businessconnect.apple.com/"
+      ]
+    },
+    {
+      "id": "local-seo-6badaa90",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "6. Other listings",
+      "anchor": "seo/local-seo-google-business-profile.md#6-other-listings",
+      "text": "Facebook page with matching NAP and hours",
+      "links": []
+    },
+    {
+      "id": "local-seo-395f8a2c",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "6. Other listings",
+      "anchor": "seo/local-seo-google-business-profile.md#6-other-listings",
+      "text": "5 to 10 relevant, trusted directories for your industry and country. Skip spammy bulk directory submissions",
+      "links": []
+    },
+    {
+      "id": "local-seo-6f2be027",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "7. Track it monthly",
+      "anchor": "seo/local-seo-google-business-profile.md#7-track-it-monthly",
+      "text": "Google Business Profile Performance: calls, website clicks, direction requests",
+      "links": []
+    },
+    {
+      "id": "local-seo-aa03d269",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "7. Track it monthly",
+      "anchor": "seo/local-seo-google-business-profile.md#7-track-it-monthly",
+      "text": "Search Console filtered to your location pages",
+      "links": []
+    },
+    {
+      "id": "local-seo-55bdaa8f",
+      "area": "local-seo",
+      "guide": "seo/local-seo-google-business-profile.md",
+      "section": "7. Track it monthly",
+      "anchor": "seo/local-seo-google-business-profile.md#7-track-it-monthly",
+      "text": "Review count and average rating over time",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-360e1063",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "1. Site structure",
+      "anchor": "seo/ecommerce-seo.md#1-site-structure",
+      "text": "Every product is reachable through normal <a href> links from category pages, not only through internal search",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-d5bbfba5",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "1. Site structure",
+      "anchor": "seo/ecommerce-seo.md#1-site-structure",
+      "text": "Category hierarchy is logical and shallow: Home → Category → Subcategory → Product",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-7d8d5c99",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "1. Site structure",
+      "anchor": "seo/ecommerce-seo.md#1-site-structure",
+      "text": "Breadcrumbs on category and product pages, with BreadcrumbList schema",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-9d84f17c",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "1. Site structure",
+      "anchor": "seo/ecommerce-seo.md#1-site-structure",
+      "text": "Each product has one canonical URL, even if it appears in several categories",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-93eec091",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "1. Site structure",
+      "anchor": "seo/ecommerce-seo.md#1-site-structure",
+      "text": "XML sitemap includes all indexable products and categories",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-47005f82",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "2. Faceted navigation (filters and sorting)",
+      "anchor": "seo/ecommerce-seo.md#2-faceted-navigation-filters-and-sorting",
+      "text": "Sort-order parameters (?sort=price) are not indexable",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-8782847a",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "2. Faceted navigation (filters and sorting)",
+      "anchor": "seo/ecommerce-seo.md#2-faceted-navigation-filters-and-sorting",
+      "text": "Filter combinations with no products don't return a 200 page",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-cfe7e070",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "2. Faceted navigation (filters and sorting)",
+      "anchor": "seo/ecommerce-seo.md#2-faceted-navigation-filters-and-sorting",
+      "text": "Only filter pages with real search demand and unique value are indexable",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-a6dee609",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "3. Product pages",
+      "anchor": "seo/ecommerce-seo.md#3-product-pages",
+      "text": "Unique product title and description. Don't copy the manufacturer's text word for word across every store",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-ff94e6ec",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "3. Product pages",
+      "anchor": "seo/ecommerce-seo.md#3-product-pages",
+      "text": "Include the details buyers ask about: size, materials, dimensions, compatibility, care, shipping, returns",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-ee72a9f4",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "3. Product pages",
+      "anchor": "seo/ecommerce-seo.md#3-product-pages",
+      "text": "Original, high-quality images from several angles, with descriptive alt text",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-f8c7e3d0",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "3. Product pages",
+      "anchor": "seo/ecommerce-seo.md#3-product-pages",
+      "text": "Price, availability and shipping are visible on the page",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-c054a518",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "3. Product pages",
+      "anchor": "seo/ecommerce-seo.md#3-product-pages",
+      "text": "Genuine customer reviews shown on the page",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-4e88bef9",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "3. Product pages",
+      "anchor": "seo/ecommerce-seo.md#3-product-pages",
+      "text": "Product structured data with offers, matching what's visible",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-13b26f62",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "3. Product pages",
+      "anchor": "seo/ecommerce-seo.md#3-product-pages",
+      "text": "Product variants (size, color) follow Google's product variant guidance",
+      "links": [
+        "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+      ]
+    },
+    {
+      "id": "ecommerce-seo-85fbcc1d",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "4. Category pages",
+      "anchor": "seo/ecommerce-seo.md#4-category-pages",
+      "text": "A short, helpful intro that explains the range. Place it where it doesn't push products down too far",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-1a6f4c5d",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "4. Category pages",
+      "anchor": "seo/ecommerce-seo.md#4-category-pages",
+      "text": "Unique title tag and H1 per category",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-90df6475",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "4. Category pages",
+      "anchor": "seo/ecommerce-seo.md#4-category-pages",
+      "text": "Paginated pages have their own URLs (?page=2) with self-referencing canonicals, and are linked so crawlers can reach every product (source)",
+      "links": [
+        "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading"
+      ]
+    },
+    {
+      "id": "ecommerce-seo-e96b1bd0",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "4. Category pages",
+      "anchor": "seo/ecommerce-seo.md#4-category-pages",
+      "text": "\"Load more\" or infinite scroll also has crawlable paginated links",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-63fe91d2",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "5. Out-of-stock and discontinued products",
+      "anchor": "seo/ecommerce-seo.md#5-out-of-stock-and-discontinued-products",
+      "text": "Temporarily out of stock: keep the page live, update the availability shown on the page and in structured data (https://schema.org/OutOfStock), and suggest alternatives",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-d2150463",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "5. Out-of-stock and discontinued products",
+      "anchor": "seo/ecommerce-seo.md#5-out-of-stock-and-discontinued-products",
+      "text": "Permanently discontinued with a close replacement: 301 redirect to the replacement or the most relevant category",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-3ed59309",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "5. Out-of-stock and discontinued products",
+      "anchor": "seo/ecommerce-seo.md#5-out-of-stock-and-discontinued-products",
+      "text": "Permanently discontinued with no replacement: return 404 or 410",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-7bb4653c",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "6. Google Merchant Center",
+      "anchor": "seo/ecommerce-seo.md#6-google-merchant-center",
+      "text": "Merchant Center account set up and the website verified",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-fdb2d7ff",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "6. Google Merchant Center",
+      "anchor": "seo/ecommerce-seo.md#6-google-merchant-center",
+      "text": "Product feed submitted (Shopify and WooCommerce have official Google integrations)",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-095647c0",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "6. Google Merchant Center",
+      "anchor": "seo/ecommerce-seo.md#6-google-merchant-center",
+      "text": "Free listings enabled",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-57472b46",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "6. Google Merchant Center",
+      "anchor": "seo/ecommerce-seo.md#6-google-merchant-center",
+      "text": "Shipping and return policies configured",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-b737fb52",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "6. Google Merchant Center",
+      "anchor": "seo/ecommerce-seo.md#6-google-merchant-center",
+      "text": "Feed prices and availability match the website. Mismatches can get products disapproved",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-a89abc66",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "6. Google Merchant Center",
+      "anchor": "seo/ecommerce-seo.md#6-google-merchant-center",
+      "text": "Diagnostics tab checked weekly for errors",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-3e905ef1",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "7. Performance",
+      "anchor": "seo/ecommerce-seo.md#7-performance",
+      "text": "Product images are compressed and served at their display size",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-e12c382a",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "7. Performance",
+      "anchor": "seo/ecommerce-seo.md#7-performance",
+      "text": "Apps and plugins are audited regularly. Remove the ones you don't use",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-163bdbbc",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "7. Performance",
+      "anchor": "seo/ecommerce-seo.md#7-performance",
+      "text": "Review widgets, chat and upsell apps load after the main content",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-0c0f937f",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "8. Trust and conversion",
+      "anchor": "seo/ecommerce-seo.md#8-trust-and-conversion",
+      "text": "Clear shipping costs and delivery times before checkout",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-8254fcae",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "8. Trust and conversion",
+      "anchor": "seo/ecommerce-seo.md#8-trust-and-conversion",
+      "text": "Easy-to-find return policy, contact details and business information",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-145c564a",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "8. Trust and conversion",
+      "anchor": "seo/ecommerce-seo.md#8-trust-and-conversion",
+      "text": "Secure checkout with familiar payment methods",
+      "links": []
+    },
+    {
+      "id": "ecommerce-seo-851d3245",
+      "area": "ecommerce-seo",
+      "guide": "seo/ecommerce-seo.md",
+      "section": "8. Trust and conversion",
+      "anchor": "seo/ecommerce-seo.md#8-trust-and-conversion",
+      "text": "See the Landing Page Conversion Checklist",
+      "links": []
+    },
+    {
+      "id": "ai-search-e719894a",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "1. Let AI and search crawlers access your content",
+      "anchor": "seo/ai-search-aeo-geo.md#1-let-ai-and-search-crawlers-access-your-content",
+      "text": "Your pages are indexable in Google. AI Overviews and AI Mode draw from Google's index, and Googlebot rules in robots.txt control this (source)",
+      "links": [
+        "https://developers.google.com/search/docs/appearance/ai-features"
+      ]
+    },
+    {
+      "id": "ai-search-f3caf68b",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "1. Let AI and search crawlers access your content",
+      "anchor": "seo/ai-search-aeo-geo.md#1-let-ai-and-search-crawlers-access-your-content",
+      "text": "You made a deliberate, per-purpose decision about AI crawlers in robots.txt (table below). Blocking a training crawler does not remove you from AI answers. Blocking a search crawler can. See the robots.txt template",
+      "links": []
+    },
+    {
+      "id": "ai-search-0edc0720",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "1. Let AI and search crawlers access your content",
+      "anchor": "seo/ai-search-aeo-geo.md#1-let-ai-and-search-crawlers-access-your-content",
+      "text": "Your site is verified in Bing Webmaster Tools with a sitemap submitted and IndexNow on. Bing's index also powers Microsoft Copilot and other partners (setup guide)",
+      "links": []
+    },
+    {
+      "id": "ai-search-30781897",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "1. Let AI and search crawlers access your content",
+      "anchor": "seo/ai-search-aeo-geo.md#1-let-ai-and-search-crawlers-access-your-content",
+      "text": "Important content is in HTML text, not only in images, PDFs or behind logins",
+      "links": []
+    },
+    {
+      "id": "ai-search-2e24d1e1",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "2. Publish content worth citing",
+      "anchor": "seo/ai-search-aeo-geo.md#2-publish-content-worth-citing",
+      "text": "Original information: your own data, prices, case results, process, photos, expert opinion",
+      "links": []
+    },
+    {
+      "id": "ai-search-8bbada24",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "2. Publish content worth citing",
+      "anchor": "seo/ai-search-aeo-geo.md#2-publish-content-worth-citing",
+      "text": "Clear, direct answers to the real questions your customers ask",
+      "links": []
+    },
+    {
+      "id": "ai-search-27dd1a03",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "2. Publish content worth citing",
+      "anchor": "seo/ai-search-aeo-geo.md#2-publish-content-worth-citing",
+      "text": "Author and company credentials are visible",
+      "links": []
+    },
+    {
+      "id": "ai-search-773b6d3d",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "2. Publish content worth citing",
+      "anchor": "seo/ai-search-aeo-geo.md#2-publish-content-worth-citing",
+      "text": "Facts are accurate and kept up to date",
+      "links": []
+    },
+    {
+      "id": "ai-search-7ff159be",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "3. Keep your business facts consistent everywhere",
+      "anchor": "seo/ai-search-aeo-geo.md#3-keep-your-business-facts-consistent-everywhere",
+      "text": "Name, services, location, prices and contact details match on your website, Google Business Profile, social profiles and directories",
+      "links": []
+    },
+    {
+      "id": "ai-search-7947edc6",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "3. Keep your business facts consistent everywhere",
+      "anchor": "seo/ai-search-aeo-geo.md#3-keep-your-business-facts-consistent-everywhere",
+      "text": "Google Business Profile and Merchant Center (for products) are complete and accurate, since Google's AI features use them for local and shopping answers",
+      "links": []
+    },
+    {
+      "id": "ai-search-d1304200",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "4. Use structured data correctly",
+      "anchor": "seo/ai-search-aeo-geo.md#4-use-structured-data-correctly",
+      "text": "Use schema where it fits (Organization, LocalBusiness, Product, Article). See templates",
+      "links": []
+    },
+    {
+      "id": "ai-search-a472bf74",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "4. Use structured data correctly",
+      "anchor": "seo/ai-search-aeo-geo.md#4-use-structured-data-correctly",
+      "text": "Structured data matches the visible page content. Google states this directly in its AI features guidance",
+      "links": []
+    },
+    {
+      "id": "ai-search-40f48f27",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "5. Good page experience",
+      "anchor": "seo/ai-search-aeo-geo.md#5-good-page-experience",
+      "text": "Fast, mobile friendly, no intrusive pop-ups. See Core Web Vitals",
+      "links": []
+    },
+    {
+      "id": "ai-search-db908471",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "6. Use preview controls if you need to limit use",
+      "anchor": "seo/ai-search-aeo-geo.md#6-use-preview-controls-if-you-need-to-limit-use",
+      "text": "nosnippet, data-nosnippet, max-snippet and noindex control what Google can show, including in AI features. More restrictive settings limit how you appear (source)",
+      "links": [
+        "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
+      ]
+    },
+    {
+      "id": "ai-search-223174e9",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "7. Bing and Microsoft Copilot",
+      "anchor": "seo/ai-search-aeo-geo.md#7-bing-and-microsoft-copilot",
+      "text": "Each URL focuses on one topic, with the essential information near the top of the page. Bing says single-topic pages are more likely to be selected for grounding",
+      "links": []
+    },
+    {
+      "id": "ai-search-fef40ace",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "7. Bing and Microsoft Copilot",
+      "anchor": "seo/ai-search-aeo-geo.md#7-bing-and-microsoft-copilot",
+      "text": "data-nosnippet used on sections you don't want quoted in snippets or AI summaries (Bing supports it, as does Google)",
+      "links": []
+    },
+    {
+      "id": "ai-search-3c9223c5",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "7. Bing and Microsoft Copilot",
+      "anchor": "seo/ai-search-aeo-geo.md#7-bing-and-microsoft-copilot",
+      "text": "Bing Webmaster Tools AI Performance report checked monthly: it shows which of your URLs are cited in Microsoft's AI answers and how that changes (Bing announcement)",
+      "links": [
+        "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
+      ]
+    },
+    {
+      "id": "ai-search-11e1f1aa",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "7. Bing and Microsoft Copilot",
+      "anchor": "seo/ai-search-aeo-geo.md#7-bing-and-microsoft-copilot",
+      "text": "Sitemap submitted and IndexNow on, so new pages reach Bing fast (setup)",
+      "links": []
+    },
+    {
+      "id": "ai-search-e0b5a212",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "How to measure AI search visibility",
+      "anchor": "seo/ai-search-aeo-geo.md#how-to-measure-ai-search-visibility",
+      "text": "Google Search Console: AI Overviews and AI Mode traffic is included in the overall Performance report",
+      "links": []
+    },
+    {
+      "id": "ai-search-bd80c13d",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "How to measure AI search visibility",
+      "anchor": "seo/ai-search-aeo-geo.md#how-to-measure-ai-search-visibility",
+      "text": "Bing Webmaster Tools: the AI Performance report shows which URLs Microsoft Copilot cites",
+      "links": []
+    },
+    {
+      "id": "ai-search-c2908518",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "How to measure AI search visibility",
+      "anchor": "seo/ai-search-aeo-geo.md#how-to-measure-ai-search-visibility",
+      "text": "Analytics: set up referral tracking for AI assistants (for example chatgpt.com, perplexity.ai, copilot.microsoft.com, gemini.google.com)",
+      "links": []
+    },
+    {
+      "id": "ai-search-4b24ee8a",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "How to measure AI search visibility",
+      "anchor": "seo/ai-search-aeo-geo.md#how-to-measure-ai-search-visibility",
+      "text": "Manual checks: ask the top 10 to 20 questions your buyers ask in each assistant every month and record whether you are cited",
+      "links": []
+    },
+    {
+      "id": "ai-search-bac41a0b",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "How to measure AI search visibility",
+      "anchor": "seo/ai-search-aeo-geo.md#how-to-measure-ai-search-visibility",
+      "text": "Leads: add \"How did you hear about us?\" to forms with an \"AI assistant\" option",
+      "links": []
+    },
+    {
+      "id": "search-console-53ab626f",
+      "area": "search-console",
+      "guide": "seo/search-console-and-bing.md",
+      "section": "1. Google Search Console setup",
+      "anchor": "seo/search-console-and-bing.md#1-google-search-console-setup",
+      "text": "Add a Domain property (verified by DNS TXT record). It covers http, https, www, non-www and every subdomain in one view",
+      "links": []
+    },
+    {
+      "id": "search-console-07bfc811",
+      "area": "search-console",
+      "guide": "seo/search-console-and-bing.md",
+      "section": "1. Google Search Console setup",
+      "anchor": "seo/search-console-and-bing.md#1-google-search-console-setup",
+      "text": "Add owners and users by role. Never share your Google password with an agency or freelancer",
+      "links": []
+    },
+    {
+      "id": "search-console-fa53f80e",
+      "area": "search-console",
+      "guide": "seo/search-console-and-bing.md",
+      "section": "1. Google Search Console setup",
+      "anchor": "seo/search-console-and-bing.md#1-google-search-console-setup",
+      "text": "Submit the XML sitemap in Indexing → Sitemaps and confirm status \"Success\"",
+      "links": []
+    },
+    {
+      "id": "search-console-73752694",
+      "area": "search-console",
+      "guide": "seo/search-console-and-bing.md",
+      "section": "1. Google Search Console setup",
+      "anchor": "seo/search-console-and-bing.md#1-google-search-console-setup",
+      "text": "Link Search Console to GA4",
+      "links": []
+    },
+    {
+      "id": "search-console-e169302a",
+      "area": "search-console",
+      "guide": "seo/search-console-and-bing.md",
+      "section": "1. Google Search Console setup",
+      "anchor": "seo/search-console-and-bing.md#1-google-search-console-setup",
+      "text": "Turn on email notifications for the property",
+      "links": []
+    },
+    {
+      "id": "search-console-14e38d0b",
+      "area": "search-console",
+      "guide": "seo/search-console-and-bing.md",
+      "section": "2. Bing Webmaster Tools setup",
+      "anchor": "seo/search-console-and-bing.md#2-bing-webmaster-tools-setup",
+      "text": "Sign in at bing.com/webmasters and import your sites from Google Search Console (fastest), or verify with DNS",
+      "links": [
+        "https://www.bing.com/webmasters"
+      ]
+    },
+    {
+      "id": "search-console-3aa2542a",
+      "area": "search-console",
+      "guide": "seo/search-console-and-bing.md",
+      "section": "2. Bing Webmaster Tools setup",
+      "anchor": "seo/search-console-and-bing.md#2-bing-webmaster-tools-setup",
+      "text": "Submit the same XML sitemap",
+      "links": []
+    },
+    {
+      "id": "search-console-4b0d1c94",
+      "area": "search-console",
+      "guide": "seo/search-console-and-bing.md",
+      "section": "2. Bing Webmaster Tools setup",
+      "anchor": "seo/search-console-and-bing.md#2-bing-webmaster-tools-setup",
+      "text": "Turn on IndexNow so new and updated URLs are pinged instantly. Options:",
+      "links": []
+    },
+    {
+      "id": "search-console-98021c4c",
+      "area": "search-console",
+      "guide": "seo/search-console-and-bing.md",
+      "section": "4. Track whether a fix worked",
+      "anchor": "seo/search-console-and-bing.md#4-track-whether-a-fix-worked",
+      "text": "Compare equal-length periods covering the same weekdays",
+      "links": []
+    },
+    {
+      "id": "search-console-b4def68d",
+      "area": "search-console",
+      "guide": "seo/search-console-and-bing.md",
+      "section": "4. Track whether a fix worked",
+      "anchor": "seo/search-console-and-bing.md#4-track-whether-a-fix-worked",
+      "text": "Note seasonality, campaigns and Google updates next to the result",
+      "links": []
+    },
+    {
+      "id": "search-console-dab3cf50",
+      "area": "search-console",
+      "guide": "seo/search-console-and-bing.md",
+      "section": "4. Track whether a fix worked",
+      "anchor": "seo/search-console-and-bing.md#4-track-whether-a-fix-worked",
+      "text": "Clicks up with flat impressions = better title or snippet (CTR). Impressions up = better rankings or coverage",
+      "links": []
+    },
+    {
+      "id": "performance-ba443223",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "Time to First Byte (TTFB) is under about 0.8 s. Use good hosting, server caching and a CDN",
+      "links": []
+    },
+    {
+      "id": "performance-a5d4348a",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "Page caching is enabled (WordPress: a caching plugin or host-level cache)",
+      "links": []
+    },
+    {
+      "id": "performance-885f775e",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "HTTP/2 or HTTP/3 enabled",
+      "links": []
+    },
+    {
+      "id": "performance-359826da",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "Served in WebP or AVIF, sized for its display size, with responsive srcset",
+      "links": []
+    },
+    {
+      "id": "performance-1ab9e130",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "Not lazy loaded. Remove loading=\"lazy\" from the hero image",
+      "links": []
+    },
+    {
+      "id": "performance-3412e703",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "Given priority: <img src=\"hero.webp\" fetchpriority=\"high\" ...>",
+      "links": []
+    },
+    {
+      "id": "performance-5b3fb1f9",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "Not set as a CSS background image that loads late. A real <img> is discovered sooner",
+      "links": []
+    },
+    {
+      "id": "performance-063ee4dd",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "Not hidden behind a slider or animation that waits for JavaScript",
+      "links": []
+    },
+    {
+      "id": "performance-74814ab6",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "Critical CSS is inlined or kept small. Unused CSS is removed",
+      "links": []
+    },
+    {
+      "id": "performance-6a0a7f94",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "Non-critical JavaScript uses defer or async",
+      "links": []
+    },
+    {
+      "id": "performance-1903b6b4",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "Fonts use font-display: swap and the main font is preloaded",
+      "links": []
+    },
+    {
+      "id": "performance-3d1b0947",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing LCP (slow loading)",
+      "anchor": "performance/core-web-vitals.md#fixing-lcp-slow-loading",
+      "text": "Third-party scripts (chat widgets, heatmaps, pixels) are delayed until after load or interaction",
+      "links": []
+    },
+    {
+      "id": "performance-cb67724b",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing INP (slow interactions)",
+      "anchor": "performance/core-web-vitals.md#fixing-inp-slow-interactions",
+      "text": "Break up long JavaScript tasks (over 50 ms). Yield to the main thread between chunks of work",
+      "links": []
+    },
+    {
+      "id": "performance-0557da45",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing INP (slow interactions)",
+      "anchor": "performance/core-web-vitals.md#fixing-inp-slow-interactions",
+      "text": "Remove or delay heavy third-party scripts. They are the most common cause on marketing sites",
+      "links": []
+    },
+    {
+      "id": "performance-5257308f",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing INP (slow interactions)",
+      "anchor": "performance/core-web-vitals.md#fixing-inp-slow-interactions",
+      "text": "Reduce unused plugins, page builder add-ons and tracking tags",
+      "links": []
+    },
+    {
+      "id": "performance-02a951bf",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing INP (slow interactions)",
+      "anchor": "performance/core-web-vitals.md#fixing-inp-slow-interactions",
+      "text": "Give instant visual feedback on click (button state), then do the heavy work",
+      "links": []
+    },
+    {
+      "id": "performance-a47a52fd",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing INP (slow interactions)",
+      "anchor": "performance/core-web-vitals.md#fixing-inp-slow-interactions",
+      "text": "Debounce input handlers (search boxes, filters)",
+      "links": []
+    },
+    {
+      "id": "performance-9916fc24",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing INP (slow interactions)",
+      "anchor": "performance/core-web-vitals.md#fixing-inp-slow-interactions",
+      "text": "Keep the DOM size reasonable. Very large pages make every update slower",
+      "links": []
+    },
+    {
+      "id": "performance-efa90f5e",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing INP (slow interactions)",
+      "anchor": "performance/core-web-vitals.md#fixing-inp-slow-interactions",
+      "text": "In React and Next.js: avoid unnecessary re-renders, and split large bundles with dynamic imports",
+      "links": []
+    },
+    {
+      "id": "performance-ce05bf1b",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing CLS (layout jumps)",
+      "anchor": "performance/core-web-vitals.md#fixing-cls-layout-jumps",
+      "text": "Every <img>, <video> and <iframe> has width and height attributes (or CSS aspect-ratio)",
+      "links": []
+    },
+    {
+      "id": "performance-fbcb77c3",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing CLS (layout jumps)",
+      "anchor": "performance/core-web-vitals.md#fixing-cls-layout-jumps",
+      "text": "Space is reserved for ads, embeds and banners before they load",
+      "links": []
+    },
+    {
+      "id": "performance-b9631f1f",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing CLS (layout jumps)",
+      "anchor": "performance/core-web-vitals.md#fixing-cls-layout-jumps",
+      "text": "Cookie banners and promo bars overlay the content instead of pushing it down",
+      "links": []
+    },
+    {
+      "id": "performance-83ede7a6",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing CLS (layout jumps)",
+      "anchor": "performance/core-web-vitals.md#fixing-cls-layout-jumps",
+      "text": "No content is inserted above existing content after load, except in response to user action",
+      "links": []
+    },
+    {
+      "id": "performance-b5d2ffea",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing CLS (layout jumps)",
+      "anchor": "performance/core-web-vitals.md#fixing-cls-layout-jumps",
+      "text": "Web fonts use font-display: swap with a fallback font of similar size (or size-adjust) to limit text reflow",
+      "links": []
+    },
+    {
+      "id": "performance-2fb7a5a7",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Fixing CLS (layout jumps)",
+      "anchor": "performance/core-web-vitals.md#fixing-cls-layout-jumps",
+      "text": "Animations use transform and opacity, not top, left, width or height",
+      "links": []
+    },
+    {
+      "id": "performance-377b9398",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "WordPress quick wins",
+      "anchor": "performance/core-web-vitals.md#wordpress-quick-wins",
+      "text": "Use a lightweight theme and avoid stacking several page builder add-on packs",
+      "links": []
+    },
+    {
+      "id": "performance-dd29be6b",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "WordPress quick wins",
+      "anchor": "performance/core-web-vitals.md#wordpress-quick-wins",
+      "text": "One caching plugin only. Several caching plugins conflict",
+      "links": []
+    },
+    {
+      "id": "performance-7304e841",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "WordPress quick wins",
+      "anchor": "performance/core-web-vitals.md#wordpress-quick-wins",
+      "text": "Image optimization that converts to WebP and sets dimensions",
+      "links": []
+    },
+    {
+      "id": "performance-9d11696a",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "WordPress quick wins",
+      "anchor": "performance/core-web-vitals.md#wordpress-quick-wins",
+      "text": "Delete inactive plugins. Audit active ones and remove any you don't need",
+      "links": []
+    },
+    {
+      "id": "performance-421fed1f",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "WordPress quick wins",
+      "anchor": "performance/core-web-vitals.md#wordpress-quick-wins",
+      "text": "Disable sliders on mobile hero sections, or replace them with a single static image",
+      "links": []
+    },
+    {
+      "id": "performance-2ef9d936",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "WordPress quick wins",
+      "anchor": "performance/core-web-vitals.md#wordpress-quick-wins",
+      "text": "Use a CDN (many hosts include one, or use Cloudflare)",
+      "links": []
+    },
+    {
+      "id": "performance-5d307fa1",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Shopify quick wins",
+      "anchor": "performance/core-web-vitals.md#shopify-quick-wins",
+      "text": "Remove apps you no longer use. Some leave code in the theme after removal, so check theme.liquid",
+      "links": []
+    },
+    {
+      "id": "performance-2650de65",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Shopify quick wins",
+      "anchor": "performance/core-web-vitals.md#shopify-quick-wins",
+      "text": "Use Shopify's image CDN with the image_url filter and sizes, instead of full-size uploads",
+      "links": []
+    },
+    {
+      "id": "performance-2871dbaa",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Shopify quick wins",
+      "anchor": "performance/core-web-vitals.md#shopify-quick-wins",
+      "text": "Keep the hero section simple. Avoid autoplay videos on mobile",
+      "links": []
+    },
+    {
+      "id": "performance-b8c93dcd",
+      "area": "performance",
+      "guide": "performance/core-web-vitals.md",
+      "section": "Shopify quick wins",
+      "anchor": "performance/core-web-vitals.md#shopify-quick-wins",
+      "text": "Limit custom fonts to 2 families and the weights you actually use",
+      "links": []
+    },
+    {
+      "id": "security-6550c471",
+      "area": "security",
+      "guide": "security/security-headers.md",
+      "section": "1. Basics first",
+      "anchor": "security/security-headers.md#1-basics-first",
+      "text": "HTTPS everywhere, with HTTP redirecting to HTTPS",
+      "links": []
+    },
+    {
+      "id": "security-3fa05ccf",
+      "area": "security",
+      "guide": "security/security-headers.md",
+      "section": "1. Basics first",
+      "anchor": "security/security-headers.md#1-basics-first",
+      "text": "CMS core, themes and plugins updated. Unused ones deleted",
+      "links": []
+    },
+    {
+      "id": "security-d684b72c",
+      "area": "security",
+      "guide": "security/security-headers.md",
+      "section": "1. Basics first",
+      "anchor": "security/security-headers.md#1-basics-first",
+      "text": "Two-factor authentication on hosting, domain registrar, CMS admin, Google and Cloudflare accounts",
+      "links": []
+    },
+    {
+      "id": "security-67acb89f",
+      "area": "security",
+      "guide": "security/security-headers.md",
+      "section": "1. Basics first",
+      "anchor": "security/security-headers.md#1-basics-first",
+      "text": "Unique, strong passwords stored in a password manager",
+      "links": []
+    },
+    {
+      "id": "security-20326dd1",
+      "area": "security",
+      "guide": "security/security-headers.md",
+      "section": "1. Basics first",
+      "anchor": "security/security-headers.md#1-basics-first",
+      "text": "Off-site automatic backups, with a restore tested at least once",
+      "links": []
+    },
+    {
+      "id": "security-23731f69",
+      "area": "security",
+      "guide": "security/security-headers.md",
+      "section": "1. Basics first",
+      "anchor": "security/security-headers.md#1-basics-first",
+      "text": "Login attempt limits on admin pages",
+      "links": []
+    },
+    {
+      "id": "security-2f8cd0e7",
+      "area": "security",
+      "guide": "security/security-headers.md",
+      "section": "1. Basics first",
+      "anchor": "security/security-headers.md#1-basics-first",
+      "text": "File permissions follow your host or CMS recommendations",
+      "links": []
+    },
+    {
+      "id": "security-531c0080",
+      "area": "security",
+      "guide": "security/security-headers.md",
+      "section": "1. Basics first",
+      "anchor": "security/security-headers.md#1-basics-first",
+      "text": "Google Search Console Security issues report checked monthly",
+      "links": []
+    },
+    {
+      "id": "accessibility-3fd72193",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Informative images have meaningful alt text describing their purpose",
+      "links": []
+    },
+    {
+      "id": "accessibility-59d92630",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Decorative images use alt=\"\"",
+      "links": []
+    },
+    {
+      "id": "accessibility-6669f3d1",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Images of text are avoided (logos are the exception)",
+      "links": []
+    },
+    {
+      "id": "accessibility-8fc2f7b7",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Videos have captions. Audio-only content has a transcript",
+      "links": []
+    },
+    {
+      "id": "accessibility-7833de69",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Normal text contrast is at least 4.5:1",
+      "links": []
+    },
+    {
+      "id": "accessibility-4b83c6b6",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Large text (24 px regular, or 18.66 px bold and above) contrast is at least 3:1",
+      "links": []
+    },
+    {
+      "id": "accessibility-655a4e2b",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "UI components and meaningful graphics (input borders, icons, focus rings) have at least 3:1 contrast against adjacent colors",
+      "links": []
+    },
+    {
+      "id": "accessibility-7f413822",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Color is not the only way to convey information (errors, required fields, chart data, links in text)",
+      "links": []
+    },
+    {
+      "id": "accessibility-5531577d",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Headings (h1 to h6) follow a logical outline",
+      "links": []
+    },
+    {
+      "id": "accessibility-4b299d6b",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Lists use <ul>, <ol> and <li>",
+      "links": []
+    },
+    {
+      "id": "accessibility-3396ee6d",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Data tables use <th> with scope",
+      "links": []
+    },
+    {
+      "id": "accessibility-63571098",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Landmarks are used: <header>, <nav>, <main>, <footer>",
+      "links": []
+    },
+    {
+      "id": "accessibility-776b7a58",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "The page has a lang attribute: <html lang=\"en\">",
+      "links": []
+    },
+    {
+      "id": "accessibility-ce5b0218",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Content reflows at 320 CSS px wide without horizontal scrolling",
+      "links": []
+    },
+    {
+      "id": "accessibility-d87bdc34",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Text can be resized to 200% without loss of content",
+      "links": []
+    },
+    {
+      "id": "accessibility-ffb053ad",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "1. Perceivable",
+      "anchor": "design/accessibility-checklist.md#1-perceivable",
+      "text": "Pinch zoom is not disabled (no user-scalable=no or maximum-scale=1)",
+      "links": []
+    },
+    {
+      "id": "accessibility-704f3b96",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "Everything works with the keyboard alone",
+      "links": []
+    },
+    {
+      "id": "accessibility-66223e81",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "No keyboard traps (you can always tab out of a component)",
+      "links": []
+    },
+    {
+      "id": "accessibility-3d57f9e5",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "Focus order follows the visual order",
+      "links": []
+    },
+    {
+      "id": "accessibility-d797a7d4",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "A \"Skip to main content\" link is the first focusable element",
+      "links": []
+    },
+    {
+      "id": "accessibility-ca7182cb",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "A clearly visible focus indicator on every interactive element. Never outline: none without a replacement",
+      "links": []
+    },
+    {
+      "id": "accessibility-5b38685e",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "Focused elements are not hidden behind sticky headers, footers or cookie banners (2.4.11 Focus Not Obscured)",
+      "links": []
+    },
+    {
+      "id": "accessibility-b4f98550",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "Clickable targets are at least 24 × 24 CSS px, or have enough spacing around them (2.5.8 Target Size Minimum)",
+      "links": []
+    },
+    {
+      "id": "accessibility-61b91991",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "Anything that uses dragging also has a single-pointer alternative, such as buttons (2.5.7 Dragging Movements)",
+      "links": []
+    },
+    {
+      "id": "accessibility-3faea7fe",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "Auto-playing carousels and animations that run longer than 5 seconds can be paused",
+      "links": []
+    },
+    {
+      "id": "accessibility-80b06555",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "Nothing flashes more than 3 times per second",
+      "links": []
+    },
+    {
+      "id": "accessibility-2bf19eb8",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "prefers-reduced-motion is respected for non-essential animation",
+      "links": []
+    },
+    {
+      "id": "accessibility-85b16015",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "Session timeouts warn the user and allow them to extend",
+      "links": []
+    },
+    {
+      "id": "accessibility-881e9d59",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "Every page has a unique, descriptive <title>",
+      "links": []
+    },
+    {
+      "id": "accessibility-32691030",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "2. Operable",
+      "anchor": "design/accessibility-checklist.md#2-operable",
+      "text": "Link text makes sense on its own. Avoid repeated \"Read more\" without context",
+      "links": []
+    },
+    {
+      "id": "accessibility-ad14c5df",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "3. Understandable",
+      "anchor": "design/accessibility-checklist.md#3-understandable",
+      "text": "Every input has a programmatically linked <label>",
+      "links": []
+    },
+    {
+      "id": "accessibility-5e40a257",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "3. Understandable",
+      "anchor": "design/accessibility-checklist.md#3-understandable",
+      "text": "Required fields are marked in text, not only with color or an asterisk",
+      "links": []
+    },
+    {
+      "id": "accessibility-c415ce75",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "3. Understandable",
+      "anchor": "design/accessibility-checklist.md#3-understandable",
+      "text": "Errors are identified in text, linked to the field, and explain how to fix them",
+      "links": []
+    },
+    {
+      "id": "accessibility-c04d6c91",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "3. Understandable",
+      "anchor": "design/accessibility-checklist.md#3-understandable",
+      "text": "Information already entered is not requested again in the same process (3.3.7 Redundant Entry, new in 2.2)",
+      "links": []
+    },
+    {
+      "id": "accessibility-acccb1b9",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "3. Understandable",
+      "anchor": "design/accessibility-checklist.md#3-understandable",
+      "text": "Logins don't rely only on memory or puzzle tests. Allow password managers and paste (3.3.8 Accessible Authentication, new in 2.2)",
+      "links": []
+    },
+    {
+      "id": "accessibility-68281273",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "3. Understandable",
+      "anchor": "design/accessibility-checklist.md#3-understandable",
+      "text": "Navigation is in the same place on every page",
+      "links": []
+    },
+    {
+      "id": "accessibility-b0fcc673",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "3. Understandable",
+      "anchor": "design/accessibility-checklist.md#3-understandable",
+      "text": "Components that do the same thing are labeled the same way",
+      "links": []
+    },
+    {
+      "id": "accessibility-1a54ea4e",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "3. Understandable",
+      "anchor": "design/accessibility-checklist.md#3-understandable",
+      "text": "Help and contact options appear in the same place on every page (3.2.6 Consistent Help, new in 2.2)",
+      "links": []
+    },
+    {
+      "id": "accessibility-c2df5f84",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "3. Understandable",
+      "anchor": "design/accessibility-checklist.md#3-understandable",
+      "text": "Nothing changes context unexpectedly on focus or input (no auto-submitting select menus)",
+      "links": []
+    },
+    {
+      "id": "accessibility-8702359d",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "4. Robust",
+      "anchor": "design/accessibility-checklist.md#4-robust",
+      "text": "HTML is valid with no duplicate IDs",
+      "links": []
+    },
+    {
+      "id": "accessibility-691b8401",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "4. Robust",
+      "anchor": "design/accessibility-checklist.md#4-robust",
+      "text": "Native elements are used first: <button> for actions, <a href> for navigation",
+      "links": []
+    },
+    {
+      "id": "accessibility-8cad376c",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "4. Robust",
+      "anchor": "design/accessibility-checklist.md#4-robust",
+      "text": "Custom components use correct ARIA roles, states and properties. No ARIA is better than wrong ARIA",
+      "links": []
+    },
+    {
+      "id": "accessibility-715db056",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "4. Robust",
+      "anchor": "design/accessibility-checklist.md#4-robust",
+      "text": "Status messages (for example \"Added to cart\") are announced to screen readers with role=\"status\" or aria-live",
+      "links": []
+    },
+    {
+      "id": "accessibility-f14bfb09",
+      "area": "accessibility",
+      "guide": "design/accessibility-checklist.md",
+      "section": "4. Robust",
+      "anchor": "design/accessibility-checklist.md#4-robust",
+      "text": "Tested with at least one screen reader: NVDA (Windows, free), VoiceOver (Mac and iOS, built in) or TalkBack (Android, built in)",
+      "links": []
+    },
+    {
+      "id": "ui-ux-e9fc4432",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "1. Clarity (the 5-second test)",
+      "anchor": "design/ui-ux-checklist.md#1-clarity-the-5-second-test",
+      "text": "What does this company or product do?",
+      "links": []
+    },
+    {
+      "id": "ui-ux-09ce5874",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "1. Clarity (the 5-second test)",
+      "anchor": "design/ui-ux-checklist.md#1-clarity-the-5-second-test",
+      "text": "Who is it for?",
+      "links": []
+    },
+    {
+      "id": "ui-ux-5129dae1",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "1. Clarity (the 5-second test)",
+      "anchor": "design/ui-ux-checklist.md#1-clarity-the-5-second-test",
+      "text": "What should I do next?",
+      "links": []
+    },
+    {
+      "id": "ui-ux-863bc93d",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "2. Visual hierarchy",
+      "anchor": "design/ui-ux-checklist.md#2-visual-hierarchy",
+      "text": "One clear focal point per screen. The most important element is the most visually dominant",
+      "links": []
+    },
+    {
+      "id": "ui-ux-d195f64f",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "2. Visual hierarchy",
+      "anchor": "design/ui-ux-checklist.md#2-visual-hierarchy",
+      "text": "One primary button style per screen. Secondary actions look clearly secondary",
+      "links": []
+    },
+    {
+      "id": "ui-ux-60c8879d",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "2. Visual hierarchy",
+      "anchor": "design/ui-ux-checklist.md#2-visual-hierarchy",
+      "text": "Size, weight, color and spacing guide the eye in a logical order",
+      "links": []
+    },
+    {
+      "id": "ui-ux-13159a00",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "2. Visual hierarchy",
+      "anchor": "design/ui-ux-checklist.md#2-visual-hierarchy",
+      "text": "Related items are grouped. Unrelated items have more space between them",
+      "links": []
+    },
+    {
+      "id": "ui-ux-0c1a8255",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "3. Typography",
+      "anchor": "design/ui-ux-checklist.md#3-typography",
+      "text": "Body text is at least 16 px on mobile",
+      "links": []
+    },
+    {
+      "id": "ui-ux-b1ffd99e",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "3. Typography",
+      "anchor": "design/ui-ux-checklist.md#3-typography",
+      "text": "Line length is roughly 45 to 75 characters for comfortable reading",
+      "links": []
+    },
+    {
+      "id": "ui-ux-c6bc97e4",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "3. Typography",
+      "anchor": "design/ui-ux-checklist.md#3-typography",
+      "text": "Line height is about 1.4 to 1.6 for body text",
+      "links": []
+    },
+    {
+      "id": "ui-ux-bb28b9d9",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "3. Typography",
+      "anchor": "design/ui-ux-checklist.md#3-typography",
+      "text": "2 font families maximum. A consistent type scale (for example 1.25 ratio) for headings",
+      "links": []
+    },
+    {
+      "id": "ui-ux-bbf82874",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "3. Typography",
+      "anchor": "design/ui-ux-checklist.md#3-typography",
+      "text": "Text has enough contrast with its background (4.5:1 for normal text). See the accessibility checklist",
+      "links": []
+    },
+    {
+      "id": "ui-ux-fee61f4c",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "4. Color",
+      "anchor": "design/ui-ux-checklist.md#4-color",
+      "text": "A defined palette: primary, secondary, neutrals, plus success, warning and error colors",
+      "links": []
+    },
+    {
+      "id": "ui-ux-d4f83721",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "4. Color",
+      "anchor": "design/ui-ux-checklist.md#4-color",
+      "text": "Color is never the only way to show meaning (add icons, labels or patterns)",
+      "links": []
+    },
+    {
+      "id": "ui-ux-6c393254",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "4. Color",
+      "anchor": "design/ui-ux-checklist.md#4-color",
+      "text": "Links look like links and are consistent across the site",
+      "links": []
+    },
+    {
+      "id": "ui-ux-25620a94",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "4. Color",
+      "anchor": "design/ui-ux-checklist.md#4-color",
+      "text": "Brand colors are tested for contrast before they are used for text or buttons",
+      "links": []
+    },
+    {
+      "id": "ui-ux-059e4a05",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "5. Layout and spacing",
+      "anchor": "design/ui-ux-checklist.md#5-layout-and-spacing",
+      "text": "A consistent spacing scale (for example 4, 8, 16, 24, 32, 48, 64 px)",
+      "links": []
+    },
+    {
+      "id": "ui-ux-ff32fcf8",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "5. Layout and spacing",
+      "anchor": "design/ui-ux-checklist.md#5-layout-and-spacing",
+      "text": "A grid is used consistently across pages",
+      "links": []
+    },
+    {
+      "id": "ui-ux-000e1aca",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "5. Layout and spacing",
+      "anchor": "design/ui-ux-checklist.md#5-layout-and-spacing",
+      "text": "Enough white space. Crowded layouts feel cheaper and are harder to scan",
+      "links": []
+    },
+    {
+      "id": "ui-ux-8d0f8aa7",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "5. Layout and spacing",
+      "anchor": "design/ui-ux-checklist.md#5-layout-and-spacing",
+      "text": "Content aligns to clear edges",
+      "links": []
+    },
+    {
+      "id": "ui-ux-7dc88221",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "6. Navigation",
+      "anchor": "design/ui-ux-checklist.md#6-navigation",
+      "text": "Main navigation has 7 items or fewer where possible",
+      "links": []
+    },
+    {
+      "id": "ui-ux-77c2287f",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "6. Navigation",
+      "anchor": "design/ui-ux-checklist.md#6-navigation",
+      "text": "Labels use words customers use, not internal jargon",
+      "links": []
+    },
+    {
+      "id": "ui-ux-bddcbc9f",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "6. Navigation",
+      "anchor": "design/ui-ux-checklist.md#6-navigation",
+      "text": "The current page is clearly indicated",
+      "links": []
+    },
+    {
+      "id": "ui-ux-d3c0e8eb",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "6. Navigation",
+      "anchor": "design/ui-ux-checklist.md#6-navigation",
+      "text": "Logo links to the homepage",
+      "links": []
+    },
+    {
+      "id": "ui-ux-80653617",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "6. Navigation",
+      "anchor": "design/ui-ux-checklist.md#6-navigation",
+      "text": "Search is available on content-heavy or eCommerce sites",
+      "links": []
+    },
+    {
+      "id": "ui-ux-a16d64e9",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "6. Navigation",
+      "anchor": "design/ui-ux-checklist.md#6-navigation",
+      "text": "The footer contains contact info, key pages, legal links and social links",
+      "links": []
+    },
+    {
+      "id": "ui-ux-d32843bd",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "7. Mobile first",
+      "anchor": "design/ui-ux-checklist.md#7-mobile-first",
+      "text": "Designed for the smallest screen first, then expanded",
+      "links": []
+    },
+    {
+      "id": "ui-ux-b2ed0df1",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "7. Mobile first",
+      "anchor": "design/ui-ux-checklist.md#7-mobile-first",
+      "text": "Tap targets are at least 24 × 24 CSS px (WCAG 2.2 minimum). 44 × 44 px is a comfortable target for primary actions",
+      "links": []
+    },
+    {
+      "id": "ui-ux-4ebbe9e4",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "7. Mobile first",
+      "anchor": "design/ui-ux-checklist.md#7-mobile-first",
+      "text": "The primary action is reachable with a thumb",
+      "links": []
+    },
+    {
+      "id": "ui-ux-c0283844",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "7. Mobile first",
+      "anchor": "design/ui-ux-checklist.md#7-mobile-first",
+      "text": "No horizontal scrolling",
+      "links": []
+    },
+    {
+      "id": "ui-ux-0518b452",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "7. Mobile first",
+      "anchor": "design/ui-ux-checklist.md#7-mobile-first",
+      "text": "Forms use the correct input types (email, tel, number) to show the right keyboard",
+      "links": []
+    },
+    {
+      "id": "ui-ux-9cd3d2a6",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "7. Mobile first",
+      "anchor": "design/ui-ux-checklist.md#7-mobile-first",
+      "text": "Pop-ups don't cover content on mobile. Google treats intrusive interstitials as a poor page experience",
+      "links": []
+    },
+    {
+      "id": "ui-ux-39b430a0",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "8. Forms",
+      "anchor": "design/ui-ux-checklist.md#8-forms",
+      "text": "Ask only for what you truly need. Every extra field reduces completion",
+      "links": []
+    },
+    {
+      "id": "ui-ux-2bf1e7d9",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "8. Forms",
+      "anchor": "design/ui-ux-checklist.md#8-forms",
+      "text": "Every field has a visible label. Placeholders are not labels",
+      "links": []
+    },
+    {
+      "id": "ui-ux-7818864f",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "8. Forms",
+      "anchor": "design/ui-ux-checklist.md#8-forms",
+      "text": "Errors appear next to the field, explain what is wrong and how to fix it",
+      "links": []
+    },
+    {
+      "id": "ui-ux-86678bc8",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "8. Forms",
+      "anchor": "design/ui-ux-checklist.md#8-forms",
+      "text": "Input is not cleared when there is an error",
+      "links": []
+    },
+    {
+      "id": "ui-ux-31b8f9fa",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "8. Forms",
+      "anchor": "design/ui-ux-checklist.md#8-forms",
+      "text": "Clear success message after submission",
+      "links": []
+    },
+    {
+      "id": "ui-ux-3510b447",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "8. Forms",
+      "anchor": "design/ui-ux-checklist.md#8-forms",
+      "text": "Autocomplete attributes are set (autocomplete=\"email\", \"name\", \"tel\")",
+      "links": []
+    },
+    {
+      "id": "ui-ux-9cbef429",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "9. Feedback and states",
+      "anchor": "design/ui-ux-checklist.md#9-feedback-and-states",
+      "text": "Default, hover, focus, active and disabled",
+      "links": []
+    },
+    {
+      "id": "ui-ux-a81b4e20",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "9. Feedback and states",
+      "anchor": "design/ui-ux-checklist.md#9-feedback-and-states",
+      "text": "Loading states for anything that takes more than about 1 second",
+      "links": []
+    },
+    {
+      "id": "ui-ux-3f412cc4",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "9. Feedback and states",
+      "anchor": "design/ui-ux-checklist.md#9-feedback-and-states",
+      "text": "Empty states that explain what to do next",
+      "links": []
+    },
+    {
+      "id": "ui-ux-1ff497b4",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "9. Feedback and states",
+      "anchor": "design/ui-ux-checklist.md#9-feedback-and-states",
+      "text": "Error states that help the user recover",
+      "links": []
+    },
+    {
+      "id": "ui-ux-9bc391cd",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "9. Feedback and states",
+      "anchor": "design/ui-ux-checklist.md#9-feedback-and-states",
+      "text": "Success confirmations",
+      "links": []
+    },
+    {
+      "id": "ui-ux-7a9f837c",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "10. Consistency",
+      "anchor": "design/ui-ux-checklist.md#10-consistency",
+      "text": "A design system or component library (buttons, inputs, cards, modals) used everywhere",
+      "links": []
+    },
+    {
+      "id": "ui-ux-07266fd2",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "10. Consistency",
+      "anchor": "design/ui-ux-checklist.md#10-consistency",
+      "text": "The same action looks and behaves the same way on every page",
+      "links": []
+    },
+    {
+      "id": "ui-ux-56641def",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "10. Consistency",
+      "anchor": "design/ui-ux-checklist.md#10-consistency",
+      "text": "Icons come from one set, in one style",
+      "links": []
+    },
+    {
+      "id": "ui-ux-8d8d79e6",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "10. Consistency",
+      "anchor": "design/ui-ux-checklist.md#10-consistency",
+      "text": "Follow platform conventions (cart top right, logo top left) unless you have a strong reason not to",
+      "links": []
+    },
+    {
+      "id": "ui-ux-4eebce6d",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "11. Trust",
+      "anchor": "design/ui-ux-checklist.md#11-trust",
+      "text": "Real photos of real people and work, not generic stock",
+      "links": []
+    },
+    {
+      "id": "ui-ux-0b6f3877",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "11. Trust",
+      "anchor": "design/ui-ux-checklist.md#11-trust",
+      "text": "Testimonials with full names, photos or company names (with permission)",
+      "links": []
+    },
+    {
+      "id": "ui-ux-12e60cd8",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "11. Trust",
+      "anchor": "design/ui-ux-checklist.md#11-trust",
+      "text": "Clear pricing, or a clear explanation of how pricing works",
+      "links": []
+    },
+    {
+      "id": "ui-ux-08f647bd",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "11. Trust",
+      "anchor": "design/ui-ux-checklist.md#11-trust",
+      "text": "Contact details, physical address and company info are easy to find",
+      "links": []
+    },
+    {
+      "id": "ui-ux-77ee390e",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "11. Trust",
+      "anchor": "design/ui-ux-checklist.md#11-trust",
+      "text": "Privacy policy and terms pages",
+      "links": []
+    },
+    {
+      "id": "ui-ux-dce29cda",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "11. Trust",
+      "anchor": "design/ui-ux-checklist.md#11-trust",
+      "text": "Security indicators near payment forms",
+      "links": []
+    },
+    {
+      "id": "ui-ux-a77c6291",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "12. Handoff to developers",
+      "anchor": "design/ui-ux-checklist.md#12-handoff-to-developers",
+      "text": "Designs for mobile, tablet and desktop breakpoints",
+      "links": []
+    },
+    {
+      "id": "ui-ux-e8ed9fed",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "12. Handoff to developers",
+      "anchor": "design/ui-ux-checklist.md#12-handoff-to-developers",
+      "text": "All component states designed",
+      "links": []
+    },
+    {
+      "id": "ui-ux-36b8f14d",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "12. Handoff to developers",
+      "anchor": "design/ui-ux-checklist.md#12-handoff-to-developers",
+      "text": "Spacing, colors and type defined as tokens or styles, not one-off values",
+      "links": []
+    },
+    {
+      "id": "ui-ux-c54969d1",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "12. Handoff to developers",
+      "anchor": "design/ui-ux-checklist.md#12-handoff-to-developers",
+      "text": "Assets exported in the right formats (SVG for icons and logos, WebP for photos)",
+      "links": []
+    },
+    {
+      "id": "ui-ux-955f85a8",
+      "area": "ui-ux",
+      "guide": "design/ui-ux-checklist.md",
+      "section": "12. Handoff to developers",
+      "anchor": "design/ui-ux-checklist.md#12-handoff-to-developers",
+      "text": "Interactions and animations described (duration, easing, trigger)",
+      "links": []
+    },
+    {
+      "id": "conversion-3ea895aa",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "1. Above the fold",
+      "anchor": "conversion/landing-page-checklist.md#1-above-the-fold",
+      "text": "Headline states the outcome the customer gets, not just what you do",
+      "links": []
+    },
+    {
+      "id": "conversion-2a5cd9dd",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "1. Above the fold",
+      "anchor": "conversion/landing-page-checklist.md#1-above-the-fold",
+      "text": "Subheadline says who it is for and how it works, in one sentence",
+      "links": []
+    },
+    {
+      "id": "conversion-5da7211f",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "1. Above the fold",
+      "anchor": "conversion/landing-page-checklist.md#1-above-the-fold",
+      "text": "One primary call to action (CTA) with a specific action verb: \"Get My Free Quote\", \"Book a 15-Minute Call\"",
+      "links": []
+    },
+    {
+      "id": "conversion-12a27ff7",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "1. Above the fold",
+      "anchor": "conversion/landing-page-checklist.md#1-above-the-fold",
+      "text": "A trust signal right away: rating, client logos (with permission), years in business, or a short testimonial",
+      "links": []
+    },
+    {
+      "id": "conversion-26c5123b",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "1. Above the fold",
+      "anchor": "conversion/landing-page-checklist.md#1-above-the-fold",
+      "text": "A relevant image or short video that shows the product, result or real team",
+      "links": []
+    },
+    {
+      "id": "conversion-9326d961",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "1. Above the fold",
+      "anchor": "conversion/landing-page-checklist.md#1-above-the-fold",
+      "text": "Loads fast on mobile. See Core Web Vitals",
+      "links": []
+    },
+    {
+      "id": "conversion-1116313e",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "2. Message match",
+      "anchor": "conversion/landing-page-checklist.md#2-message-match",
+      "text": "The headline matches the ad, email or search result that brought the visitor here",
+      "links": []
+    },
+    {
+      "id": "conversion-f6105a62",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "2. Message match",
+      "anchor": "conversion/landing-page-checklist.md#2-message-match",
+      "text": "Paid campaign landing pages are focused on one offer",
+      "links": []
+    },
+    {
+      "id": "conversion-299ccb96",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "2. Message match",
+      "anchor": "conversion/landing-page-checklist.md#2-message-match",
+      "text": "Consider removing the main navigation on paid campaign pages to reduce exits",
+      "links": []
+    },
+    {
+      "id": "conversion-6b39d3d9",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "4. Calls to action",
+      "anchor": "conversion/landing-page-checklist.md#4-calls-to-action",
+      "text": "The primary CTA appears in the hero, after proof, and at the end of the page",
+      "links": []
+    },
+    {
+      "id": "conversion-c1b3ea7a",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "4. Calls to action",
+      "anchor": "conversion/landing-page-checklist.md#4-calls-to-action",
+      "text": "CTA buttons stand out in color and are clearly clickable",
+      "links": []
+    },
+    {
+      "id": "conversion-abd6f7e6",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "4. Calls to action",
+      "anchor": "conversion/landing-page-checklist.md#4-calls-to-action",
+      "text": "The text says what happens next (\"Get My Free Audit\", not \"Submit\")",
+      "links": []
+    },
+    {
+      "id": "conversion-e1bbc4ba",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "4. Calls to action",
+      "anchor": "conversion/landing-page-checklist.md#4-calls-to-action",
+      "text": "Friction is reduced next to the CTA: \"No credit card needed\", \"Reply within 24 hours\", \"Free, no obligation\"",
+      "links": []
+    },
+    {
+      "id": "conversion-e08fba80",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "4. Calls to action",
+      "anchor": "conversion/landing-page-checklist.md#4-calls-to-action",
+      "text": "Click-to-call and WhatsApp buttons on mobile where phone or chat leads matter",
+      "links": []
+    },
+    {
+      "id": "conversion-0c330850",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "5. Proof and trust",
+      "anchor": "conversion/landing-page-checklist.md#5-proof-and-trust",
+      "text": "Testimonials include a full name, role or company, and a photo (with permission)",
+      "links": []
+    },
+    {
+      "id": "conversion-a2fe16d0",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "5. Proof and trust",
+      "anchor": "conversion/landing-page-checklist.md#5-proof-and-trust",
+      "text": "Specific results beat vague praise. Only publish numbers you can back up",
+      "links": []
+    },
+    {
+      "id": "conversion-aa7c8b6c",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "5. Proof and trust",
+      "anchor": "conversion/landing-page-checklist.md#5-proof-and-trust",
+      "text": "Reviews from third-party platforms (Google, Clutch, Trustpilot) are linked or embedded",
+      "links": []
+    },
+    {
+      "id": "conversion-68065e1f",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "5. Proof and trust",
+      "anchor": "conversion/landing-page-checklist.md#5-proof-and-trust",
+      "text": "Guarantees or risk reversal where you can honor them",
+      "links": []
+    },
+    {
+      "id": "conversion-f7b81a04",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "5. Proof and trust",
+      "anchor": "conversion/landing-page-checklist.md#5-proof-and-trust",
+      "text": "Real contact details and business address",
+      "links": []
+    },
+    {
+      "id": "conversion-2255333e",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "6. Forms",
+      "anchor": "conversion/landing-page-checklist.md#6-forms",
+      "text": "As few fields as possible. Name, email and one qualifying question is often enough",
+      "links": []
+    },
+    {
+      "id": "conversion-f2de7b3f",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "6. Forms",
+      "anchor": "conversion/landing-page-checklist.md#6-forms",
+      "text": "Use a multi-step form for longer forms, starting with the easiest question",
+      "links": []
+    },
+    {
+      "id": "conversion-c2e4f022",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "6. Forms",
+      "anchor": "conversion/landing-page-checklist.md#6-forms",
+      "text": "Explain what happens after submission and how fast you reply",
+      "links": []
+    },
+    {
+      "id": "conversion-34f0950e",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "6. Forms",
+      "anchor": "conversion/landing-page-checklist.md#6-forms",
+      "text": "Thank you page sets expectations and offers a next step (book a call, download, follow)",
+      "links": []
+    },
+    {
+      "id": "conversion-6c0b28d0",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "6. Forms",
+      "anchor": "conversion/landing-page-checklist.md#6-forms",
+      "text": "Spam protection that doesn't punish humans (honeypot fields or invisible CAPTCHA)",
+      "links": []
+    },
+    {
+      "id": "conversion-6892a4a2",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "6. Forms",
+      "anchor": "conversion/landing-page-checklist.md#6-forms",
+      "text": "Form submissions are tested end to end. They reach the inbox or CRM every time",
+      "links": []
+    },
+    {
+      "id": "conversion-a9c72439",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "7. Mobile",
+      "anchor": "conversion/landing-page-checklist.md#7-mobile",
+      "text": "CTA visible without scrolling on a typical phone",
+      "links": []
+    },
+    {
+      "id": "conversion-2162e125",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "7. Mobile",
+      "anchor": "conversion/landing-page-checklist.md#7-mobile",
+      "text": "Sticky bottom CTA bar on long pages (that doesn't cover content)",
+      "links": []
+    },
+    {
+      "id": "conversion-f1e33228",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "7. Mobile",
+      "anchor": "conversion/landing-page-checklist.md#7-mobile",
+      "text": "Forms are easy to fill with a thumb",
+      "links": []
+    },
+    {
+      "id": "conversion-acd04093",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "7. Mobile",
+      "anchor": "conversion/landing-page-checklist.md#7-mobile",
+      "text": "No pop-ups that block content on load",
+      "links": []
+    },
+    {
+      "id": "conversion-d14e0136",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "8. Tracking",
+      "anchor": "conversion/landing-page-checklist.md#8-tracking",
+      "text": "Analytics (for example GA4) installed and conversion events set up for form submits, calls, WhatsApp clicks and bookings",
+      "links": []
+    },
+    {
+      "id": "conversion-bf5cc231",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "8. Tracking",
+      "anchor": "conversion/landing-page-checklist.md#8-tracking",
+      "text": "UTM parameters on every campaign link",
+      "links": []
+    },
+    {
+      "id": "conversion-2cbf5290",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "8. Tracking",
+      "anchor": "conversion/landing-page-checklist.md#8-tracking",
+      "text": "Ad platform conversion tags set up where you run ads",
+      "links": []
+    },
+    {
+      "id": "conversion-df1d6b34",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "8. Tracking",
+      "anchor": "conversion/landing-page-checklist.md#8-tracking",
+      "text": "Consent banner where required (GDPR, UK GDPR and other privacy laws)",
+      "links": []
+    },
+    {
+      "id": "conversion-08a4e44e",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "8. Tracking",
+      "anchor": "conversion/landing-page-checklist.md#8-tracking",
+      "text": "A heatmap or session recording tool for qualitative insight, used with consent",
+      "links": []
+    },
+    {
+      "id": "conversion-297dcc95",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "9. Testing",
+      "anchor": "conversion/landing-page-checklist.md#9-testing",
+      "text": "Test one big change at a time: headline, offer, CTA or page layout",
+      "links": []
+    },
+    {
+      "id": "conversion-0e7c017f",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "9. Testing",
+      "anchor": "conversion/landing-page-checklist.md#9-testing",
+      "text": "Run tests until results are statistically meaningful. Small traffic sites should make bold changes rather than tiny tweaks",
+      "links": []
+    },
+    {
+      "id": "conversion-167203e2",
+      "area": "conversion",
+      "guide": "conversion/landing-page-checklist.md",
+      "section": "9. Testing",
+      "anchor": "conversion/landing-page-checklist.md#9-testing",
+      "text": "Keep a log of every test, its result and what you learned",
+      "links": []
+    },
+    {
+      "id": "analytics-1817ba00",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "1. Measurement plan first (15 minutes)",
+      "anchor": "analytics/analytics-and-consent.md#1-measurement-plan-first-15-minutes",
+      "text": "Write down the 3 to 5 actions that matter: form submit, call click, WhatsApp click, booking, purchase, quote request",
+      "links": []
+    },
+    {
+      "id": "analytics-e2b7ac05",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "1. Measurement plan first (15 minutes)",
+      "anchor": "analytics/analytics-and-consent.md#1-measurement-plan-first-15-minutes",
+      "text": "Name each one the same way everywhere (for example generate_lead, click_call, purchase)",
+      "links": []
+    },
+    {
+      "id": "analytics-13c560b6",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "1. Measurement plan first (15 minutes)",
+      "anchor": "analytics/analytics-and-consent.md#1-measurement-plan-first-15-minutes",
+      "text": "Decide which ones count as key events (conversions) in GA4 and which are imported into Google Ads",
+      "links": []
+    },
+    {
+      "id": "analytics-ebd0765e",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "1. Measurement plan first (15 minutes)",
+      "anchor": "analytics/analytics-and-consent.md#1-measurement-plan-first-15-minutes",
+      "text": "Note where each lead lands (inbox, CRM) so you can reconcile analytics numbers with real leads monthly",
+      "links": []
+    },
+    {
+      "id": "analytics-101f6cf1",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "2. Install analytics",
+      "anchor": "analytics/analytics-and-consent.md#2-install-analytics",
+      "text": "One tagging method only: Google Tag Manager or the Google tag (gtag.js) or a CMS plugin. Two methods double-count",
+      "links": []
+    },
+    {
+      "id": "analytics-cbd536d8",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "2. Install analytics",
+      "anchor": "analytics/analytics-and-consent.md#2-install-analytics",
+      "text": "GA4 property created, data stream added, real-time report shows your own visit",
+      "links": []
+    },
+    {
+      "id": "analytics-08b77416",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "2. Install analytics",
+      "anchor": "analytics/analytics-and-consent.md#2-install-analytics",
+      "text": "Internal traffic (your office IP) filtered out",
+      "links": []
+    },
+    {
+      "id": "analytics-0d323401",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "2. Install analytics",
+      "anchor": "analytics/analytics-and-consent.md#2-install-analytics",
+      "text": "Cross-domain measurement set up if checkout or booking happens on another domain",
+      "links": []
+    },
+    {
+      "id": "analytics-a2ad093d",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "2. Install analytics",
+      "anchor": "analytics/analytics-and-consent.md#2-install-analytics",
+      "text": "Data retention set to the longest period your privacy policy allows",
+      "links": []
+    },
+    {
+      "id": "analytics-74eaf0e0",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "2. Install analytics",
+      "anchor": "analytics/analytics-and-consent.md#2-install-analytics",
+      "text": "Search Console linked to GA4 so you can see queries next to on-site behavior",
+      "links": []
+    },
+    {
+      "id": "analytics-b6c7377d",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "2. Install analytics",
+      "anchor": "analytics/analytics-and-consent.md#2-install-analytics",
+      "text": "Privacy-first alternatives (Plausible, Matomo, Fathom) considered if you don't run Google Ads and want a lighter, cookieless setup",
+      "links": []
+    },
+    {
+      "id": "analytics-da57dfb4",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "3. Track conversions",
+      "anchor": "analytics/analytics-and-consent.md#3-track-conversions",
+      "text": "Form submits fire only after a successful submit (thank-you page view or a success event), not on button click",
+      "links": []
+    },
+    {
+      "id": "analytics-6854969a",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "3. Track conversions",
+      "anchor": "analytics/analytics-and-consent.md#3-track-conversions",
+      "text": "tel: and WhatsApp link clicks tracked as events",
+      "links": []
+    },
+    {
+      "id": "analytics-e8050e59",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "3. Track conversions",
+      "anchor": "analytics/analytics-and-consent.md#3-track-conversions",
+      "text": "eCommerce: purchase event with value, currency and transaction ID (prevents duplicates on refresh)",
+      "links": []
+    },
+    {
+      "id": "analytics-d0d1134c",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "3. Track conversions",
+      "anchor": "analytics/analytics-and-consent.md#3-track-conversions",
+      "text": "Test every event with GA4 DebugView or Tag Assistant before launch",
+      "links": []
+    },
+    {
+      "id": "analytics-dfb5c7a3",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "3. Track conversions",
+      "anchor": "analytics/analytics-and-consent.md#3-track-conversions",
+      "text": "UTM tags on every link you control (emails, social posts, Google Business Profile website link, ads that are not auto-tagged)",
+      "links": []
+    },
+    {
+      "id": "analytics-63f31229",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "3. Track conversions",
+      "anchor": "analytics/analytics-and-consent.md#3-track-conversions",
+      "text": "AI assistant referrals visible: create a channel group or exploration that matches chatgpt.com, perplexity.ai, copilot.microsoft.com, gemini.google.com, claude.ai",
+      "links": []
+    },
+    {
+      "id": "analytics-9d9641ce",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "4. Consent Mode v2 (EEA and UK visitors)",
+      "anchor": "analytics/analytics-and-consent.md#4-consent-mode-v2-eea-and-uk-visitors",
+      "text": "A consent banner (CMP) that blocks non-essential tags until the visitor chooses. Google lists certified CMPs; using one is the simplest path",
+      "links": []
+    },
+    {
+      "id": "analytics-a1b9e0b1",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "4. Consent Mode v2 (EEA and UK visitors)",
+      "anchor": "analytics/analytics-and-consent.md#4-consent-mode-v2-eea-and-uk-visitors",
+      "text": "Default consent is set before any Google tag loads",
+      "links": []
+    },
+    {
+      "id": "analytics-90421631",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "4. Consent Mode v2 (EEA and UK visitors)",
+      "anchor": "analytics/analytics-and-consent.md#4-consent-mode-v2-eea-and-uk-visitors",
+      "text": "The banner updates consent when the visitor accepts or rejects",
+      "links": []
+    },
+    {
+      "id": "analytics-f0b31524",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "4. Consent Mode v2 (EEA and UK visitors)",
+      "anchor": "analytics/analytics-and-consent.md#4-consent-mode-v2-eea-and-uk-visitors",
+      "text": "\"Reject\" is as easy as \"Accept\"",
+      "links": []
+    },
+    {
+      "id": "analytics-e90b96c4",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "4. Consent Mode v2 (EEA and UK visitors)",
+      "anchor": "analytics/analytics-and-consent.md#4-consent-mode-v2-eea-and-uk-visitors",
+      "text": "Verified in Tag Assistant: the consent state shows denied before the choice and updates after it",
+      "links": []
+    },
+    {
+      "id": "analytics-04fda0da",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "5. Legal pages that go with tracking",
+      "anchor": "analytics/analytics-and-consent.md#5-legal-pages-that-go-with-tracking",
+      "text": "Privacy Policy names the tools you use (analytics, ads, chat, forms), what they collect and how to opt out",
+      "links": []
+    },
+    {
+      "id": "analytics-e9447d1f",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "5. Legal pages that go with tracking",
+      "anchor": "analytics/analytics-and-consent.md#5-legal-pages-that-go-with-tracking",
+      "text": "Cookie Policy or cookie table where required (EEA, UK)",
+      "links": []
+    },
+    {
+      "id": "analytics-3f31e1de",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "5. Legal pages that go with tracking",
+      "anchor": "analytics/analytics-and-consent.md#5-legal-pages-that-go-with-tracking",
+      "text": "Forms that collect personal data link to the Privacy Policy, and marketing opt-ins are unticked by default",
+      "links": []
+    },
+    {
+      "id": "analytics-d57854a1",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "5. Legal pages that go with tracking",
+      "anchor": "analytics/analytics-and-consent.md#5-legal-pages-that-go-with-tracking",
+      "text": "Policy pages are linked in the footer of every page",
+      "links": []
+    },
+    {
+      "id": "analytics-53d61d2a",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "6. Monthly check",
+      "anchor": "analytics/analytics-and-consent.md#6-monthly-check",
+      "text": "Analytics leads vs real leads in the inbox or CRM. A gap above about 20% means tracking or spam problems",
+      "links": []
+    },
+    {
+      "id": "analytics-0bbac706",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "6. Monthly check",
+      "anchor": "analytics/analytics-and-consent.md#6-monthly-check",
+      "text": "Top landing pages by conversion rate, not only by traffic",
+      "links": []
+    },
+    {
+      "id": "analytics-2a2eaf10",
+      "area": "analytics",
+      "guide": "analytics/analytics-and-consent.md",
+      "section": "6. Monthly check",
+      "anchor": "analytics/analytics-and-consent.md#6-monthly-check",
+      "text": "Any tracking that broke after a site update (events at zero)",
+      "links": []
+    },
+    {
+      "id": "email-b1127a4c",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "1. Every domain that sends email",
+      "anchor": "email/email-deliverability.md#1-every-domain-that-sends-email",
+      "text": "SPF record lists every service that sends as your domain (Google Workspace, Microsoft 365, your web host, CRM, newsletter tool, form plugin). Only one SPF record per domain; merge them",
+      "links": []
+    },
+    {
+      "id": "email-8cf0fdc5",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "1. Every domain that sends email",
+      "anchor": "email/email-deliverability.md#1-every-domain-that-sends-email",
+      "text": "DKIM turned on in every sending service, with its DNS record published",
+      "links": []
+    },
+    {
+      "id": "email-121b33d8",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "1. Every domain that sends email",
+      "anchor": "email/email-deliverability.md#1-every-domain-that-sends-email",
+      "text": "DMARC record published, starting with monitoring: v=DMARC1; p=none; rua=mailto:dmarc@yourdomain.com",
+      "links": []
+    },
+    {
+      "id": "email-2f8ea565",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "1. Every domain that sends email",
+      "anchor": "email/email-deliverability.md#1-every-domain-that-sends-email",
+      "text": "Website form emails are sent through an authenticated service (SMTP plugin or transactional email API), not PHP mail() from the web server",
+      "links": []
+    },
+    {
+      "id": "email-53f52986",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "1. Every domain that sends email",
+      "anchor": "email/email-deliverability.md#1-every-domain-that-sends-email",
+      "text": "The \"From\" address uses your own domain, never @gmail.com or another free mailbox",
+      "links": []
+    },
+    {
+      "id": "email-9f1b5fd7",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "1. Every domain that sends email",
+      "anchor": "email/email-deliverability.md#1-every-domain-that-sends-email",
+      "text": "Test with Google Admin Toolbox Check MX or send a test to a Gmail account and use Show original to confirm SPF, DKIM and DMARC say PASS",
+      "links": [
+        "https://toolbox.googleapps.com/apps/checkmx/"
+      ]
+    },
+    {
+      "id": "email-b51aa01d",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "2. Bulk senders (about 5,000+ messages a day to Gmail)",
+      "anchor": "email/email-deliverability.md#2-bulk-senders-about-5000-messages-a-day-to-gmail",
+      "text": "SPF and DKIM set up, and DMARC published with at least p=none",
+      "links": []
+    },
+    {
+      "id": "email-31ae5e09",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "2. Bulk senders (about 5,000+ messages a day to Gmail)",
+      "anchor": "email/email-deliverability.md#2-bulk-senders-about-5000-messages-a-day-to-gmail",
+      "text": "DMARC alignment: the visible From domain matches the SPF or DKIM domain",
+      "links": []
+    },
+    {
+      "id": "email-42b03823",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "2. Bulk senders (about 5,000+ messages a day to Gmail)",
+      "anchor": "email/email-deliverability.md#2-bulk-senders-about-5000-messages-a-day-to-gmail",
+      "text": "One-click unsubscribe headers (List-Unsubscribe and List-Unsubscribe-Post: List-Unsubscribe=One-Click) on marketing email, plus a visible unsubscribe link",
+      "links": []
+    },
+    {
+      "id": "email-ea286986",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "2. Bulk senders (about 5,000+ messages a day to Gmail)",
+      "anchor": "email/email-deliverability.md#2-bulk-senders-about-5000-messages-a-day-to-gmail",
+      "text": "Unsubscribes honored within 48 hours",
+      "links": []
+    },
+    {
+      "id": "email-42e66d8c",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "2. Bulk senders (about 5,000+ messages a day to Gmail)",
+      "anchor": "email/email-deliverability.md#2-bulk-senders-about-5000-messages-a-day-to-gmail",
+      "text": "User-reported spam rate kept below 0.1% and never allowed to reach 0.3% (Google). Monitor it in Google Postmaster Tools",
+      "links": [
+        "https://support.google.com/a/answer/14229414",
+        "https://postmaster.google.com/"
+      ]
+    },
+    {
+      "id": "email-c7b629f7",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "2. Bulk senders (about 5,000+ messages a day to Gmail)",
+      "anchor": "email/email-deliverability.md#2-bulk-senders-about-5000-messages-a-day-to-gmail",
+      "text": "Sending uses TLS",
+      "links": []
+    },
+    {
+      "id": "email-5c38a739",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "4. Lead-form specific",
+      "anchor": "email/email-deliverability.md#4-lead-form-specific",
+      "text": "Form notification emails reach the inbox on Gmail and Outlook (test both)",
+      "links": []
+    },
+    {
+      "id": "email-831619f5",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "4. Lead-form specific",
+      "anchor": "email/email-deliverability.md#4-lead-form-specific",
+      "text": "Auto-reply to the visitor is short, branded, sent from your domain and sets expectations (\"We reply within 2 business hours\")",
+      "links": []
+    },
+    {
+      "id": "email-e92a0a07",
+      "area": "email",
+      "guide": "email/email-deliverability.md",
+      "section": "4. Lead-form specific",
+      "anchor": "email/email-deliverability.md#4-lead-form-specific",
+      "text": "A copy of every lead is stored somewhere other than email (CRM, spreadsheet, form plugin database), so a mail failure never loses a lead",
+      "links": []
+    }
+  ]
+}

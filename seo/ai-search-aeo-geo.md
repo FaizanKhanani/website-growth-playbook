@@ -1,6 +1,6 @@
 # AEO and GEO: What Actually Works in AI Search
 
-> Last reviewed: December 2026 · Main sources: [Google: Optimizing for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [Google: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
+> Last reviewed: December 2026 · Main sources: [Google: Optimizing for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [Google: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features), [Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a)
 
 **AEO** (Answer Engine Optimization) and **GEO** (Generative Engine Optimization) are names for getting your content cited in AI answers: Google AI Overviews and AI Mode, ChatGPT search, Perplexity, Copilot and similar tools.
 
@@ -20,9 +20,23 @@ Other AI assistants work differently from each other, but they all need to **acc
 
 ### 1. Let AI and search crawlers access your content
 - [ ] Your pages are indexable in Google. AI Overviews and AI Mode draw from Google's index, and Googlebot rules in `robots.txt` control this ([source](https://developers.google.com/search/docs/appearance/ai-features))
-- [ ] You made a **deliberate** decision about other AI crawlers in `robots.txt`. Blocking them can stop your content from being cited by those tools. See the [robots.txt template](../templates/robots.txt)
-- [ ] Your site is indexed in **Bing**. Several AI assistants use Bing's index for web results
+- [ ] You made a **deliberate**, per-purpose decision about AI crawlers in `robots.txt` (table below). Blocking a *training* crawler does not remove you from AI answers. Blocking a *search* crawler can. See the [robots.txt template](../templates/robots.txt)
+- [ ] Your site is verified in **Bing Webmaster Tools** with a sitemap submitted and IndexNow on. Bing's index also powers Microsoft Copilot and other partners ([setup guide](search-console-and-bing.md))
 - [ ] Important content is in HTML text, not only in images, PDFs or behind logins
+
+#### AI crawlers by purpose
+
+Each company runs separate agents, and blocking one does not block the others.
+
+| Company | Training (opt out of model training) | AI search (lets you be found and cited) | User-triggered fetch |
+|---|---|---|---|
+| OpenAI ([docs](https://developers.openai.com/api/docs/bots)) | `GPTBot` | `OAI-SearchBot` | `ChatGPT-User` (robots.txt "may not apply") |
+| Anthropic ([docs](https://support.claude.com/en/articles/8896518)) | `ClaudeBot` | `Claude-SearchBot` | `Claude-User` |
+| Perplexity ([docs](https://docs.perplexity.ai/guides/bots)) | none (states it does not train foundation models) | `PerplexityBot` | `Perplexity-User` (generally ignores robots.txt) |
+| Google ([docs](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers)) | `Google-Extended` (Gemini; does **not** affect Search or AI Overviews) | `Googlebot` (Search, AI Overviews, AI Mode) | n/a |
+| Apple ([docs](https://support.apple.com/en-us/119829)) | `Applebot-Extended` (a control token; it does not crawl) | `Applebot` (Siri, Spotlight, Safari) | n/a |
+
+**Sensible default for a business that wants leads:** allow every bot in the AI search column. Decide on the training column based on how you feel about model training. It does not change whether you get cited.
 
 ### 2. Publish content worth citing
 - [ ] Original information: your own data, prices, case results, process, photos, expert opinion
@@ -46,6 +60,15 @@ Google's guide warns that summarizing what already exists elsewhere is commodity
 ### 6. Use preview controls if you need to limit use
 - [ ] `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex` control what Google can show, including in AI features. More restrictive settings limit how you appear ([source](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search))
 
+### 7. Bing and Microsoft Copilot
+
+Microsoft rewrote the [Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a) in 2026 to cover how content is selected for Copilot's AI answers ("grounding"), not only classic results.
+
+- [ ] Each URL focuses on **one topic**, with the essential information near the top of the page. Bing says single-topic pages are more likely to be selected for grounding
+- [ ] `data-nosnippet` used on sections you don't want quoted in snippets or AI summaries (Bing supports it, as does Google)
+- [ ] Bing Webmaster Tools **AI Performance** report checked monthly: it shows which of your URLs are cited in Microsoft's AI answers and how that changes ([Bing announcement](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview))
+- [ ] Sitemap submitted and IndexNow on, so new pages reach Bing fast ([setup](search-console-and-bing.md#2-bing-webmaster-tools-setup))
+
 ## ❌ What Google says you can ignore (for Google Search)
 
 From Google's official AI optimization guide:
@@ -59,7 +82,7 @@ From Google's official AI optimization guide:
 | Seek inauthentic brand mentions | Don't. Spam systems target manipulation |
 | Focus heavily on structured data for AI visibility | Don't overfocus. It is not a special lever for AI features |
 
-> 💡 `llms.txt` is a community proposal. Some AI tools may read it, but there is no confirmed benefit in Google Search. Treat it as optional and low priority.
+> 💡 `llms.txt` is a community proposal ([llmstxt.org](https://llmstxt.org/)). Some AI tools and coding agents read it, but there is no confirmed benefit in Google Search or for citations elsewhere. If you want one anyway, it takes 15 minutes: use the [llms.txt template](../templates/llms.txt), keep it accurate, and never treat it as a replacement for crawlable HTML pages. The [`ai-search-readiness` skill](../skills/ai-search-readiness/SKILL.md) can draft it from your site.
 
 ## ⚠️ Rich results that no longer appear
 
@@ -76,6 +99,7 @@ The markup is still valid schema.org and won't harm you. Just don't expect a vis
 ## How to measure AI search visibility
 
 - [ ] **Google Search Console:** AI Overviews and AI Mode traffic is included in the overall Performance report
+- [ ] **Bing Webmaster Tools:** the AI Performance report shows which URLs Microsoft Copilot cites
 - [ ] **Analytics:** set up referral tracking for AI assistants (for example `chatgpt.com`, `perplexity.ai`, `copilot.microsoft.com`, `gemini.google.com`)
 - [ ] **Manual checks:** ask the top 10 to 20 questions your buyers ask in each assistant every month and record whether you are cited
 - [ ] **Leads:** add "How did you hear about us?" to forms with an "AI assistant" option

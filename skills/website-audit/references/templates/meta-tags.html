@@ -1,0 +1,68 @@
+<!--
+  Meta tags template
+  From the Website Growth Playbook by TekShove (https://tekshove.com)
+
+  Paste inside <head> and replace every REPLACE value.
+  Most CMS SEO plugins (Yoast, Rank Math, Shopify themes) output many of these
+  already, so check the page source first to avoid duplicates.
+-->
+
+<!-- Essentials -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REPLACE Primary Topic | Brand Name</title>
+<meta name="description" content="REPLACE a unique summary of this page with a clear reason to click (about 140 to 160 characters shows in full on most results; Google sets no limit).">
+<link rel="canonical" href="https://REPLACE.com/page-url/">
+
+<!-- Indexing (default is index, follow. Only add this tag when you need to change it) -->
+<!-- <meta name="robots" content="noindex, follow"> -->
+
+<!-- Language and region alternates (only for multilingual or multi-region sites) -->
+<!--
+<link rel="alternate" hreflang="en-us" href="https://REPLACE.com/us/page/">
+<link rel="alternate" hreflang="en-gb" href="https://REPLACE.com/uk/page/">
+<link rel="alternate" hreflang="x-default" href="https://REPLACE.com/page/">
+-->
+
+<!-- Open Graph (Facebook, LinkedIn, WhatsApp and most chat apps) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REPLACE Brand Name">
+<meta property="og:title" content="REPLACE Share Title">
+<meta property="og:description" content="REPLACE share description.">
+<meta property="og:url" content="https://REPLACE.com/page-url/">
+<meta property="og:image" content="https://REPLACE.com/images/share-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="REPLACE description of the share image">
+<meta property="og:locale" content="en_US">
+
+<!-- X (Twitter) -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="REPLACE Share Title">
+<meta name="twitter:description" content="REPLACE share description.">
+<meta name="twitter:image" content="https://REPLACE.com/images/share-1200x630.jpg">
+
+<!-- Icons -->
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><!-- 180x180 -->
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#REPLACE">
+
+<!-- Performance -->
+<!-- Preconnect ONLY to third-party origins the page really uses early
+     (this example is for Google Fonts; delete it if you self-host fonts). -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<!-- Hero image: put fetchpriority="high" on the <img> itself, never loading="lazy".
+     Preload is only needed when the browser finds the image late (CSS background,
+     slider, JS-rendered hero). If the <img> uses srcset, the preload MUST repeat
+     the same srcset and sizes, or the browser can download the image twice. -->
+<!--
+<link rel="preload" as="image" fetchpriority="high"
+      href="/images/hero-1200.webp"
+      imagesrcset="/images/hero-600.webp 600w, /images/hero-1200.webp 1200w, /images/hero-2000.webp 2000w"
+      imagesizes="100vw">
+-->
+
+<!-- Reminder: set the page language on the opening tag, e.g. <html lang="en"> -->

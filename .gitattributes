@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+skills/*/references/** linguist-generated=true
+data/checklist.json linguist-generated=true

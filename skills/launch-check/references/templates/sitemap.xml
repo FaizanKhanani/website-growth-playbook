@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  XML sitemap template, from the Website Growth Playbook by TekShove (https://tekshove.com)
+  Docs: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+
+  RULES
+  - List only canonical, indexable URLs that return 200. No redirects, 404s or noindex pages.
+  - Use full absolute https URLs, exactly as in the canonical tag (same host, same trailing slash).
+  - Max 50,000 URLs or 50 MB uncompressed per file. Above that, use a sitemap index (below).
+  - <lastmod> is used by Google only when it is consistently accurate. Change it only when
+    the main content changes, not on every deploy.
+  - Google ignores <priority> and <changefreq>, so they are left out.
+  - Most CMSs generate this for you (WordPress 5.5+ core, Yoast, Rank Math, Shopify).
+    Use this template for static sites and custom builds.
+  - Declare it in robots.txt and submit it in Google Search Console and Bing Webmaster Tools.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://example.com/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://example.com/services/web-development/</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://example.com/contact/</loc>
+    <lastmod>2026-10-02</lastmod>
+  </url>
+</urlset>
+
+<!--
+  SITEMAP INDEX (for large sites). Save as sitemap_index.xml and list the child sitemaps:
+
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://example.com/sitemap-pages.xml</loc><lastmod>2026-12-01</lastmod></sitemap>
+  <sitemap><loc>https://example.com/sitemap-products.xml</loc><lastmod>2026-12-01</lastmod></sitemap>
+</sitemapindex>
+-->

@@ -2,7 +2,34 @@
 
 All notable changes to the Website Growth Playbook. Search guidance changes often, so every update to a factual rule is logged here.
 
-## December 2026
+## 1.1.0 · December 2026
+
+### Added
+- **Six agent skills**, installable as a Claude Code plugin (`.claude-plugin/`) or with `npx skills add`: `website-audit`, `launch-check`, `ai-search-readiness`, `page-speed-debug`, `schema-generator`, `search-console-tracking`. Each skill folder is self-contained with its own references and scripts
+- **`site_check.py`**: zero-dependency check script with 50+ checks, including secret API keys in front-end JS, public `.env`/`.git` files, soft 404s, AI search vs AI training bot access, invalid or deprecated JSON-LD, lazy-loaded hero images, security headers, analytics, favicon and form spam protection
+- **`gsc_compare.py`**: compares Search Console exports before and after a change, with no API keys
+- **GitHub Action "Website Growth Check"** (`action.yml`): runs the checks in CI, writes a job summary and annotations, and fails the build at the chosen priority. Self-tested on every PR
+- GitHub Copilot support: `gh skill install`, `.github/copilot-instructions.md`, and skills validated against the Agent Skills naming rules in CI
+- AI search guide: Bing Webmaster Guidelines 2026 (Copilot grounding: one topic per URL, key facts near the top, `data-nosnippet`) and the Bing Webmaster Tools AI Performance report
+- [Publishing and official listings](docs/publishing-and-listings.md): steps for GitHub Releases, `gh skill publish`, GitHub Marketplace, the Claude plugin directory and the OpenAI plugin directory
+- README "Built on official guidelines" section, mapping every area to the official source it follows (no endorsement claimed)
+- New guides: [Search Console and Bing Webmaster Tools](seo/search-console-and-bing.md) (including IndexNow and measuring fixes), [Analytics and Consent Mode v2](analytics/analytics-and-consent.md), [Email Deliverability](email/email-deliverability.md), [AI agent setup](docs/ai-agent-setup.md) (including Chrome DevTools MCP)
+- New templates: `llms.txt` (optional, with honest status), `sitemap.xml`, `security.txt` (RFC 9116), `site.webmanifest`, Nginx, Netlify/Cloudflare Pages and Vercel redirects
+- Launch checklist: "The 20-minute launch pass", secrets in front-end code, server-side form validation, custom 404 with a real 404 status, client-side database rules, security.txt, Search Console baseline
+- AI search guide: table of AI crawlers by purpose (training, search, user-triggered) for OpenAI, Anthropic, Perplexity, Google and Apple
+- Security guide: staged HSTS rollout, how to build a full Content Security Policy, the Nginx `add_header` inheritance gotcha, `next.config.mjs`
+- Quick Wins: now 27 items, adding "no secrets in front-end code" (Critical) and "real 404 page" (Medium)
+- `data/checklist.json`: all 481 checklist items and the Quick Wins as structured data
+- CI (tests, link/anchor checks, JSON-LD validation, skill validation, sync checks), a weekly external link check that opens an issue, issue forms, PR template, SECURITY.md, CODE_OF_CONDUCT.md, CITATION.cff
+
+### Changed
+- `robots.txt` template: AI bots split by purpose. Blocking `GPTBot` (training) no longer described as removing you from AI answers; `OAI-SearchBot`, `Claude-SearchBot` and `PerplexityBot` added as the search bots, `Applebot-Extended`, `ChatGPT-User` and `Claude-User` added. Removed a redundant `Allow: /`. Internal search Disallow rules are now opt-in, with a warning about blocking pages that are already indexed
+- Technical SEO: use `noindex` **or** a robots.txt Disallow per URL, never both
+- Security headers: copy-paste blocks now use `max-age=31536000` without `includeSubDomains`; add it only after every subdomain is confirmed on HTTPS
+- `.htaccess` redirects: all `mod_rewrite` (Apache warns against mixing it with `mod_alias`), page redirects placed before the HTTPS/host rule to avoid chains, and proxy-aware HTTPS detection to prevent loops behind Cloudflare or load balancers
+- Meta tags template: hero preload is now conditional and includes `imagesrcset`/`imagesizes` to avoid double downloads; preconnect only for origins actually used
+
+## 1.0.0 · December 2026
 
 ### Added
 - First public release

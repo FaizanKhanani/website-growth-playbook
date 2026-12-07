@@ -1,46 +1,63 @@
 # .htaccess redirect templates (Apache / LiteSpeed)
 # From the Website Growth Playbook by TekShove (https://tekshove.com)
+# Docs: https://developers.google.com/search/docs/crawling-indexing/301-redirects
 #
 # HOW TO USE
 # 1. Back up your existing .htaccess first.
 # 2. Copy only the blocks you need into .htaccess in your site root.
 # 3. On WordPress, place them ABOVE the "# BEGIN WordPress" block.
 # 4. Replace example.com with your domain.
-# 5. Test every redirect afterwards. Check for loops and chains.
+# 5. Test every redirect afterwards: curl -sI http://www.example.com/old-page.html
+#    You want ONE 301 hop straight to the final https URL.
 #
-# Nginx, Cloudflare, Netlify, Vercel and Shopify use different redirect
-# methods. Shopify: Online Store > Navigation > URL Redirects.
+# WHY EVERYTHING HERE USES mod_rewrite
+# Apache's docs warn against mixing mod_alias (Redirect, RedirectMatch) with
+# mod_rewrite: the two run at different times and their order is hard to
+# predict, which creates redirect chains. Use RewriteRule for all of them.
+#
+# ORDER MATTERS
+# Specific page redirects go FIRST and point at the final https URL. The
+# site-wide HTTPS/host rule goes LAST. That way an old http://www URL makes a
+# single hop instead of two.
+#
+# Other platforms: see redirects-nginx.conf, redirects-netlify.txt and
+# vercel.json in this folder. Shopify: Online Store > Navigation > URL Redirects.
+
+RewriteEngine On
 
 # ---------------------------------------------------------------
-# Force HTTPS and non-www in ONE redirect (avoids a chain)
+# 1. Single page redirects (site migration or redesign)
 # ---------------------------------------------------------------
-RewriteEngine On
+RewriteRule ^old-page\.html$ https://example.com/new-page/ [R=301,L]
+RewriteRule ^services\.php$ https://example.com/services/ [R=301,L]
+RewriteRule ^blog/old-post-name/?$ https://example.com/blog/new-post-name/ [R=301,L]
+
+# ---------------------------------------------------------------
+# 2. Move a whole folder to a new folder, keeping the rest of the path
+# ---------------------------------------------------------------
+RewriteRule ^old-blog/(.*)$ https://example.com/blog/$1 [R=301,L]
+
+# ---------------------------------------------------------------
+# 3. Content removed for good with no replacement: 410 Gone
+# ---------------------------------------------------------------
+RewriteRule ^discontinued-product/?$ - [G,L]
+
+# ---------------------------------------------------------------
+# 4. Force HTTPS and non-www in ONE redirect (keep this block LAST)
+# ---------------------------------------------------------------
+# The X-Forwarded-Proto line stops redirect loops behind Cloudflare,
+# a load balancer or a reverse proxy that talks to the server over HTTP.
+# If Cloudflare is in "Flexible" SSL mode, switch it to "Full (strict)".
+# Logic: redirect when (not HTTPS OR www) AND (proxy did not say https OR www).
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
-RewriteRule ^(.*)$ https://example.com/$1 [L,R=301]
+RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC,OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://example.com/$1 [R=301,L]
 
-# ---------------------------------------------------------------
-# OR: force HTTPS and www (use this INSTEAD of the block above)
-# ---------------------------------------------------------------
-# RewriteEngine On
+# OR: force HTTPS and www (use this INSTEAD of block 4)
 # RewriteCond %{HTTPS} off [OR]
 # RewriteCond %{HTTP_HOST} !^www\. [NC]
-# RewriteRule ^(.*)$ https://www.example.com/$1 [L,R=301]
-
-# ---------------------------------------------------------------
-# Single page redirects (site migration or redesign)
-# Format: Redirect 301 /old-path https://example.com/new-path/
-# ---------------------------------------------------------------
-Redirect 301 /old-page.html https://example.com/new-page/
-Redirect 301 /services.php https://example.com/services/
-Redirect 301 /blog/old-post-name https://example.com/blog/new-post-name/
-
-# ---------------------------------------------------------------
-# Move a whole folder to a new folder, keeping the rest of the path
-# ---------------------------------------------------------------
-RedirectMatch 301 ^/old-blog/(.*)$ https://example.com/blog/$1
-
-# ---------------------------------------------------------------
-# Content removed for good with no replacement: return 410 Gone
-# ---------------------------------------------------------------
-Redirect gone /discontinued-product/
+# RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC,OR]
+# RewriteCond %{HTTP_HOST} !^www\. [NC]
+# RewriteRule ^(.*)$ https://www.example.com/$1 [R=301,L]

@@ -1,0 +1,50 @@
+name: Website Growth Check
+description: SEO, AI search and launch checks for live pages. Finds leaked API keys, noindex, blocked AI crawlers and more.
+author: TekShove
+
+branding:
+  icon: trending-up
+  color: green
+
+inputs:
+  urls:
+    description: One or more page URLs to check, separated by spaces or new lines.
+    required: true
+  fail-on:
+    description: "Fail the job at this priority or above: critical, high, medium or none."
+    required: false
+    default: critical
+  python-version:
+    description: Python version to run the checks with (3.10 or newer).
+    required: false
+    default: "3.12"
+
+outputs:
+  critical:
+    description: Number of Critical issues across all URLs
+    value: ${{ steps.check.outputs.critical }}
+  high:
+    description: Number of High issues across all URLs
+    value: ${{ steps.check.outputs.high }}
+  medium:
+    description: Number of Medium issues across all URLs
+    value: ${{ steps.check.outputs.medium }}
+  report:
+    description: Path to the combined Markdown report
+    value: ${{ steps.check.outputs.report }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: ${{ inputs.python-version }}
+
+    - id: check
+      shell: bash
+      env:
+        INPUT_URLS: ${{ inputs.urls }}
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+        SCRIPT: ${{ github.action_path }}/skills/website-audit/scripts/site_check.py
+        RUNNER_DIR: ${{ github.action_path }}/scripts/action_runner.py
+      run: python "$RUNNER_DIR"

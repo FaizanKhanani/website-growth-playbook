@@ -1,0 +1,19 @@
+name: Script or skill bug
+description: site_check.py, gsc_compare.py or a skill gave a wrong result
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: Script or skill
+      placeholder: site_check.py v1.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened, and what you expected
+      description: Include the command and the relevant output. Remove any private URLs or keys.
+    validations:
+      required: true

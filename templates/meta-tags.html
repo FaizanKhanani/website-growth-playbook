@@ -11,7 +11,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>REPLACE Primary Topic | Brand Name</title>
-<meta name="description" content="REPLACE a unique 140 to 160 character summary with a clear reason to click.">
+<meta name="description" content="REPLACE a unique summary of this page with a clear reason to click (about 140 to 160 characters shows in full on most results; Google sets no limit).">
 <link rel="canonical" href="https://REPLACE.com/page-url/">
 
 <!-- Indexing (default is index, follow. Only add this tag when you need to change it) -->
@@ -49,6 +49,20 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#REPLACE">
 
-<!-- Performance: connect early to critical third-party origins and preload the hero image -->
+<!-- Performance -->
+<!-- Preconnect ONLY to third-party origins the page really uses early
+     (this example is for Google Fonts; delete it if you self-host fonts). -->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="/images/hero.webp" fetchpriority="high">
+
+<!-- Hero image: put fetchpriority="high" on the <img> itself, never loading="lazy".
+     Preload is only needed when the browser finds the image late (CSS background,
+     slider, JS-rendered hero). If the <img> uses srcset, the preload MUST repeat
+     the same srcset and sizes, or the browser can download the image twice. -->
+<!--
+<link rel="preload" as="image" fetchpriority="high"
+      href="/images/hero-1200.webp"
+      imagesrcset="/images/hero-600.webp 600w, /images/hero-1200.webp 1200w, /images/hero-2000.webp 2000w"
+      imagesizes="100vw">
+-->
+
+<!-- Reminder: set the page language on the opening tag, e.g. <html lang="en"> -->
