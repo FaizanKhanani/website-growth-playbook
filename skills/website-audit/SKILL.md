@@ -20,7 +20,7 @@ If business type or key pages are not given, infer them from the site and state 
 python3 scripts/site_check.py <URL> --json
 ```
 
-Run it for the homepage and up to 4 key pages (main service or category page, a product or post, contact). It needs only Python 3.9+, no packages. It checks status and redirect chains, HTTPS and host redirects, noindex, canonicals, title, meta description, headings, `lang`, viewport, Open Graph, JSON-LD validity and deprecated types, image alt and dimensions, lazy-loaded hero, mixed content, secrets in front-end JS, exposed `.env` and `.git`, soft 404s, favicon, analytics, form spam protection, robots.txt (search engines, AI search bots, AI training bots, blocked assets), sitemap and security headers.
+Run it for the homepage and up to 4 key pages (main service or category page, a product or post, contact). It needs only Python 3.10+, no packages. It checks status and redirect chains, HTTPS and host redirects, noindex, canonicals, title, meta description, headings, `lang`, viewport, Open Graph, JSON-LD validity and deprecated types, image alt and dimensions, lazy-loaded hero, mixed content, secrets in front-end JS, exposed `.env` and `.git`, soft 404s, favicon, analytics, form spam protection, robots.txt (search engines, AI search bots, AI training bots, blocked assets), sitemap and security headers.
 
 Use its findings as evidence. Do not repeat a check by guessing; if the script could not run (no Python, network blocked), say so and fall back to fetching pages directly.
 

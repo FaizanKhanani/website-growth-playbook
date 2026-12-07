@@ -23,7 +23,7 @@ Thank you for helping keep this playbook accurate and useful.
 1. Fork the repository
 2. Create a branch: `git checkout -b fix/describe-your-change`
 3. Make your changes to the guides or templates (never to `skills/*/references/`, which are generated)
-4. Run the checks (Python 3.9+, no installs needed):
+4. Run the checks (Python 3.10+, no installs needed):
    ```bash
    python3 scripts/sync_skills.py
    python3 scripts/build_checklist.py

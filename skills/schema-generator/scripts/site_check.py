@@ -6,7 +6,7 @@ indexability, redirects, on-page tags, structured data, image basics, AI crawler
 access and security headers. It reports only what it observed, with evidence,
 so an AI agent (or a person) can build an audit on facts instead of guesses.
 
-Zero dependencies: Python 3.9+ standard library only.
+Zero dependencies: Python 3.10+ standard library only.
 
 Usage:
     python3 site_check.py https://example.com/

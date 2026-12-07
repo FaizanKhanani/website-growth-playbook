@@ -33,7 +33,7 @@ jobs:
       - name: Scripts run on the oldest supported Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.9"
+          python-version: "3.10"
       - run: |
           python -m py_compile skills/website-audit/scripts/site_check.py
           python -m py_compile skills/search-console-tracking/scripts/gsc_compare.py

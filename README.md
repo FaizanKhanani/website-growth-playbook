@@ -101,7 +101,7 @@ cd website-growth-playbook
 python3 skills/website-audit/scripts/site_check.py https://yoursite.com/
 ```
 
-Needs only Python 3.9+. Add `--json` for machine-readable output or `-o report.md` to save. It checks:
+Needs only Python 3.10+. Add `--json` for machine-readable output or `-o report.md` to save. It checks:
 
 | Area | Checks |
 |---|---|
