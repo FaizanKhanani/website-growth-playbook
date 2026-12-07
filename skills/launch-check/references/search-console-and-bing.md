@@ -51,6 +51,7 @@ Google does not use IndexNow. For Google, keep the sitemap `<lastmod>` accurate 
 | URL Inspection | GSC top bar | Rendered HTML, canonical Google chose, last crawl | When debugging |
 | Site Explorer / Recommendations | Bing WMT | Crawl errors, SEO issues Bing found | Monthly |
 | IndexNow | Bing WMT | URLs received | After publishing |
+| AI Performance | Bing WMT | Which URLs Microsoft Copilot cites, and the trend | Monthly |
 
 ## 4. Track whether a fix worked
 

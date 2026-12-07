@@ -57,4 +57,4 @@ The Website Growth Playbook: source-backed checklists, templates, six agent skil
 
 ## Agent skills
 
-Six skills live in [`skills/`](skills/): `website-audit`, `launch-check`, `ai-search-readiness`, `page-speed-debug`, `schema-generator`, `search-console-tracking`. Install them as a Claude Code plugin, with `npx skills add FaizanKhanani/website-growth-playbook`, or by copying a skill folder. See [docs/ai-agent-setup.md](docs/ai-agent-setup.md).
+Six skills live in [`skills/`](skills/): `website-audit`, `launch-check`, `ai-search-readiness`, `page-speed-debug`, `schema-generator`, `search-console-tracking`. Install them as a Claude Code plugin, with `gh skill install FaizanKhanani/website-growth-playbook`, with `npx skills add FaizanKhanani/website-growth-playbook`, or by copying a skill folder. The same checks run in CI through the GitHub Action in `action.yml`. See [docs/ai-agent-setup.md](docs/ai-agent-setup.md).

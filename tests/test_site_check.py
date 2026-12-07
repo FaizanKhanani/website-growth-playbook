@@ -241,3 +241,33 @@ class BlockedSiteTest(unittest.TestCase):
         self.assertIn("bot-protection", ids)
         self.assertNotIn("sitemap", ids)
         self.assertNotIn("https", ids)
+
+
+class ActionRunnerTest(unittest.TestCase):
+    """The GitHub Action runner fails at the chosen priority and sets outputs."""
+
+    def test_fail_on_levels(self):
+        import subprocess
+        runner = os.path.join(HERE, "..", "scripts", "action_runner.py")
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "index.html"), "w") as f:
+                f.write(BROKEN_HTML)
+            srv, origin = _serve(d)
+            try:
+                base = dict(os.environ, INPUT_URLS=origin + "/", SCRIPT=SCRIPT, RUNNER_TEMP=d,
+                            GITHUB_OUTPUT=os.path.join(d, "out"), GITHUB_STEP_SUMMARY=os.path.join(d, "sum"))
+                fail = subprocess.run([sys.executable, runner], env=dict(base, INPUT_FAIL_ON="critical"),
+                                      capture_output=True, text=True)
+                ok = subprocess.run([sys.executable, runner], env=dict(base, INPUT_FAIL_ON="none"),
+                                    capture_output=True, text=True)
+                bad = subprocess.run([sys.executable, runner], env=dict(base, INPUT_FAIL_ON="sometimes"),
+                                     capture_output=True, text=True)
+            finally:
+                srv.shutdown()
+                srv.server_close()
+            self.assertEqual(fail.returncode, 1)
+            self.assertEqual(ok.returncode, 0)
+            self.assertEqual(bad.returncode, 2)
+            outputs = open(os.path.join(d, "out")).read()
+            self.assertRegex(outputs, r"critical=[1-9]")
+            self.assertIn("# Website Growth Check", open(os.path.join(d, "sum")).read())

@@ -194,7 +194,7 @@
       "guide": "launch/website-launch-checklist.md#2-functionality"
     }
   ],
-  "item_count": 476,
+  "item_count": 481,
   "items": [
     {
       "id": "launch-61e6013e",
@@ -2340,12 +2340,59 @@
       ]
     },
     {
+      "id": "ai-search-223174e9",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "7. Bing and Microsoft Copilot",
+      "anchor": "seo/ai-search-aeo-geo.md#7-bing-and-microsoft-copilot",
+      "text": "Each URL focuses on one topic, with the essential information near the top of the page. Bing says single-topic pages are more likely to be selected for grounding",
+      "links": []
+    },
+    {
+      "id": "ai-search-fef40ace",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "7. Bing and Microsoft Copilot",
+      "anchor": "seo/ai-search-aeo-geo.md#7-bing-and-microsoft-copilot",
+      "text": "data-nosnippet used on sections you don't want quoted in snippets or AI summaries (Bing supports it, as does Google)",
+      "links": []
+    },
+    {
+      "id": "ai-search-3c9223c5",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "7. Bing and Microsoft Copilot",
+      "anchor": "seo/ai-search-aeo-geo.md#7-bing-and-microsoft-copilot",
+      "text": "Bing Webmaster Tools AI Performance report checked monthly: it shows which of your URLs are cited in Microsoft's AI answers and how that changes (Bing announcement)",
+      "links": [
+        "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
+      ]
+    },
+    {
+      "id": "ai-search-11e1f1aa",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "7. Bing and Microsoft Copilot",
+      "anchor": "seo/ai-search-aeo-geo.md#7-bing-and-microsoft-copilot",
+      "text": "Sitemap submitted and IndexNow on, so new pages reach Bing fast (setup)",
+      "links": []
+    },
+    {
       "id": "ai-search-e0b5a212",
       "area": "ai-search",
       "guide": "seo/ai-search-aeo-geo.md",
       "section": "How to measure AI search visibility",
       "anchor": "seo/ai-search-aeo-geo.md#how-to-measure-ai-search-visibility",
       "text": "Google Search Console: AI Overviews and AI Mode traffic is included in the overall Performance report",
+      "links": []
+    },
+    {
+      "id": "ai-search-bd80c13d",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "How to measure AI search visibility",
+      "anchor": "seo/ai-search-aeo-geo.md#how-to-measure-ai-search-visibility",
+      "text": "Bing Webmaster Tools: the AI Performance report shows which URLs Microsoft Copilot cites",
       "links": []
     },
     {

@@ -1,6 +1,6 @@
 # AEO and GEO: What Actually Works in AI Search
 
-> Last reviewed: December 2026 · Main sources: [Google: Optimizing for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [Google: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
+> Last reviewed: December 2026 · Main sources: [Google: Optimizing for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [Google: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features), [Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a)
 
 **AEO** (Answer Engine Optimization) and **GEO** (Generative Engine Optimization) are names for getting your content cited in AI answers: Google AI Overviews and AI Mode, ChatGPT search, Perplexity, Copilot and similar tools.
 
@@ -60,6 +60,15 @@ Google's guide warns that summarizing what already exists elsewhere is commodity
 ### 6. Use preview controls if you need to limit use
 - [ ] `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex` control what Google can show, including in AI features. More restrictive settings limit how you appear ([source](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search))
 
+### 7. Bing and Microsoft Copilot
+
+Microsoft rewrote the [Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a) in 2026 to cover how content is selected for Copilot's AI answers ("grounding"), not only classic results.
+
+- [ ] Each URL focuses on **one topic**, with the essential information near the top of the page. Bing says single-topic pages are more likely to be selected for grounding
+- [ ] `data-nosnippet` used on sections you don't want quoted in snippets or AI summaries (Bing supports it, as does Google)
+- [ ] Bing Webmaster Tools **AI Performance** report checked monthly: it shows which of your URLs are cited in Microsoft's AI answers and how that changes ([Bing announcement](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview))
+- [ ] Sitemap submitted and IndexNow on, so new pages reach Bing fast ([setup](search-console-and-bing.md#2-bing-webmaster-tools-setup))
+
 ## ❌ What Google says you can ignore (for Google Search)
 
 From Google's official AI optimization guide:
@@ -90,6 +99,7 @@ The markup is still valid schema.org and won't harm you. Just don't expect a vis
 ## How to measure AI search visibility
 
 - [ ] **Google Search Console:** AI Overviews and AI Mode traffic is included in the overall Performance report
+- [ ] **Bing Webmaster Tools:** the AI Performance report shows which URLs Microsoft Copilot cites
 - [ ] **Analytics:** set up referral tracking for AI assistants (for example `chatgpt.com`, `perplexity.ai`, `copilot.microsoft.com`, `gemini.google.com`)
 - [ ] **Manual checks:** ask the top 10 to 20 questions your buyers ask in each assistant every month and record whether you are cited
 - [ ] **Leads:** add "How did you hear about us?" to forms with an "AI assistant" option

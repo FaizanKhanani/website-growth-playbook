@@ -15,6 +15,7 @@ Built and maintained by [Faizan Saleem Khanani](https://github.com/FaizanKhanani
 ![Last reviewed](https://img.shields.io/badge/last%20reviewed-December%202026-blue.svg)
 ![Agent skills](https://img.shields.io/badge/agent%20skills-6-8A2BE2.svg)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
+[![Action self-test](https://github.com/FaizanKhanani/website-growth-playbook/actions/workflows/action-test.yml/badge.svg)](https://github.com/FaizanKhanani/website-growth-playbook/actions/workflows/action-test.yml)
 
 **[⚡ Quick Wins](QUICK-WINS.md)** · **[🚀 Launch Checklist](launch/website-launch-checklist.md)** · **[🤖 AI Search: Myths vs Facts](seo/ai-search-aeo-geo.md)** · **[🧠 Install the agent skills](#-use-it-with-ai-agents)**
 
@@ -26,8 +27,9 @@ Built and maintained by [Faizan Saleem Khanani](https://github.com/FaizanKhanani
 
 | | |
 |---|---|
-| 📋 **476 checklist items in 14 guides** | Every rule links to official documentation: Google Search Central, web.dev, W3C, MDN, schema.org, OpenAI, Anthropic, Apple |
-| 🧠 **6 agent skills** | One-command install for Claude Code, plus Codex, Cursor, Gemini CLI and Copilot via [Agent Skills](#-use-it-with-ai-agents) |
+| 📋 **481 checklist items in 14 guides** | Every rule links to official documentation: Google Search Central, web.dev, W3C, MDN, schema.org, OpenAI, Anthropic, Apple |
+| 🧠 **6 agent skills** | One-command install for Claude Code, GitHub Copilot (`gh skill`), Codex, Cursor and Gemini CLI via [Agent Skills](#-use-it-with-ai-agents) |
+| ⚙️ **A GitHub Action** | Block deploys that leak API keys, ship `noindex` or block AI search crawlers. [Use it in CI](#-github-action) |
 | 🔬 **A check script that collects evidence** | `site_check.py` runs 50+ checks in seconds with zero dependencies, so audits are built on facts instead of guesses |
 | 📈 **Before/after measurement** | `gsc_compare.py` shows whether a fix moved clicks in Search Console. No API keys |
 | 📄 **10 copy-paste template files + 8 JSON-LD templates** | robots.txt with AI crawlers by purpose, meta tags, JSON-LD, `llms.txt`, sitemap, security.txt, redirects for Apache, Nginx, Netlify and Vercel |
@@ -74,7 +76,13 @@ Or in two steps on older versions:
 /plugin install website-growth-playbook@tekshove
 ```
 
-**Codex, Cursor, Gemini CLI, Copilot and other Agent Skills clients:**
+**GitHub Copilot** (and any agent, with GitHub CLI 2.90+):
+
+```bash
+gh skill install FaizanKhanani/website-growth-playbook
+```
+
+**Codex, Cursor, Gemini CLI and other Agent Skills clients:**
 
 ```bash
 npx skills add FaizanKhanani/website-growth-playbook
@@ -116,6 +124,33 @@ Needs only Python 3.10+. Add `--json` for machine-readable output or `-o report.
 
 Measure results later with `python3 skills/search-console-tracking/scripts/gsc_compare.py before.csv after.csv`.
 
+## ⚙️ GitHub Action
+
+Run the checks on every deploy and fail the build on launch blockers (leaked keys, `noindex`, no HTTPS, public `.env`):
+
+```yaml
+# .github/workflows/website-check.yml
+name: Website check
+on:
+  deployment_status:
+  schedule:
+    - cron: "0 6 * * 1"   # weekly
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: FaizanKhanani/website-growth-playbook@v1
+        with:
+          urls: |
+            https://yoursite.com/
+            https://yoursite.com/contact/
+          fail-on: critical   # critical | high | medium | none
+```
+
+The full report lands in the job summary, with annotations for each issue. Outputs: `critical`, `high`, `medium`, `report`.
+
 ## All guides
 
 ### 🔍 Search
@@ -151,6 +186,21 @@ Measure results later with `python3 skills/search-console-tracking/scripts/gsc_c
 
 ### 📄 Copy-paste templates
 [`robots.txt` with AI crawlers by purpose](templates/robots.txt) · [Meta and Open Graph tags](templates/meta-tags.html) · [`llms.txt`](templates/llms.txt) · [`sitemap.xml`](templates/sitemap.xml) · [`security.txt`](templates/security.txt) · [`site.webmanifest`](templates/site.webmanifest) · [Apache redirects](templates/htaccess-redirects.txt) · [Nginx redirects](templates/redirects-nginx.conf) · [Netlify / Cloudflare Pages](templates/redirects-netlify.txt) · [`vercel.json`](templates/vercel.json) · [JSON-LD schema](schema/json-ld-templates.md) · [Security headers](security/security-headers.md#3-copy-paste-apache--litespeed-htaccess)
+
+## Built on official guidelines
+
+This playbook is independent: Google, Microsoft, GitHub, OpenAI and Anthropic don't endorse third-party checklists, and we never claim they do. Instead, every rule is traced to what each of them officially publishes, and the tools follow each platform's own standards:
+
+| Area | Official guidance we follow |
+|---|---|
+| Google Search | [Search Essentials](https://developers.google.com/search/docs/essentials), [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), [AI features guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [structured data policies](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) |
+| Microsoft Bing and Copilot | [Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a) (2026 update covering Copilot grounding), [IndexNow](https://www.indexnow.org/documentation) |
+| Performance | [web.dev Core Web Vitals](https://web.dev/articles/vitals) |
+| Accessibility | [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/) |
+| Security | [OWASP](https://owasp.org/www-project-secure-headers/), [MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers), [RFC 9116](https://www.rfc-editor.org/rfc/rfc9116) |
+| AI crawlers | [OpenAI](https://developers.openai.com/api/docs/bots), [Anthropic](https://support.claude.com/en/articles/8896518), [Perplexity](https://docs.perplexity.ai/guides/bots), [Apple](https://support.apple.com/en-us/119829) |
+| Agent tooling | [Agent Skills spec](https://agentskills.io), [Claude Code plugins](https://code.claude.com/docs/en/plugins) (`claude plugin validate` passes), [GitHub Copilot skills](https://docs.github.com/en/copilot/concepts/customizations/agent-skills), [GitHub Actions Marketplace requirements](https://docs.github.com/en/actions/how-tos/create-and-publish-actions/publish-in-github-marketplace) |
+| Repository | GitHub community standards: license, code of conduct, contributing guide, security policy, issue and PR templates |
 
 ## Key thresholds at a glance
 

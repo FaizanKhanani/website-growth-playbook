@@ -5,7 +5,8 @@ Checks:
   1. Internal Markdown links point to files and headings that exist
   2. Every JSON and JSON-LD code block in Markdown parses
   3. JSON templates parse
-  4. Each skill has valid frontmatter (name matches folder, description present and <= 1024 chars)
+  4. Each skill follows the Agent Skills spec (name rules, matches folder, description 1-1024 chars)
+  6. action.yml has the fields GitHub Marketplace needs (name, description, branding)
   5. Each guide has a "Last reviewed" line no older than MAX_AGE_MONTHS (warning only)
 
     python3 scripts/validate.py
@@ -104,6 +105,11 @@ def check_skills():
             errors.append(f"skills/{folder}/SKILL.md: missing frontmatter")
             continue
         fm = dict(re.findall(r"^(\w+):\s*(.+)$", m.group(1), re.M))
+        name = fm.get("name", "")
+        # Agent Skills spec (agentskills.io): 1-64 chars, lowercase letters, digits and
+        # single hyphens, no leading/trailing hyphen, must match the folder name.
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", name) or len(name) > 64:
+            errors.append(f"skills/{folder}/SKILL.md: name '{name}' breaks the Agent Skills naming rules")
         if fm.get("name") != folder:
             errors.append(f"skills/{folder}/SKILL.md: name '{fm.get('name')}' must match folder '{folder}'")
         desc = fm.get("description", "")
@@ -133,7 +139,21 @@ def check_freshness():
             warnings.append(f"{rel}: last reviewed {age} months ago, re-check its sources")
 
 
+def check_action():
+    p = os.path.join(ROOT, "action.yml")
+    if not os.path.exists(p):
+        return
+    text = open(p, encoding="utf-8").read()
+    for key in ("name:", "description:", "author:", "branding:", "icon:", "color:", "runs:"):
+        if key not in text:
+            errors.append(f"action.yml: missing '{key}' (required for GitHub Marketplace)")
+    m = re.search(r"^description:\s*(.+)$", text, re.M)
+    if m and len(m.group(1)) > 125:
+        warnings.append("action.yml: keep the description under 125 characters so listings show it in full")
+
+
 def main():
+    check_action()
     check_links()
     check_code_blocks()
     check_json_files()

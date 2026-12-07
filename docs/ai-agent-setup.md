@@ -17,6 +17,12 @@ Turn Claude Code, Codex, Cursor, Gemini CLI or Copilot into a website auditor th
 /plugin install website-growth-playbook@tekshove
 ```
 
+**GitHub Copilot and any agent, via GitHub CLI 2.90+:**
+
+```bash
+gh skill install FaizanKhanani/website-growth-playbook
+```
+
 **Any agent that supports Agent Skills (Claude Code, Codex, Cursor, Gemini CLI, Copilot and others):**
 
 ```bash
