@@ -27,7 +27,7 @@ git tag -a v1.1.0 -m "v1.1.0"
 git push origin v1.1.0
 ```
 
-Then on GitHub: **Releases → Draft a new release → v1.1.0**, paste the 1.1.0 section of the CHANGELOG, and publish. Also move a floating major tag for Action users:
+Then on GitHub: **Releases → Draft a new release → v1.1.0**, paste the 1.1.0 section of the CHANGELOG, and publish. Optionally add a floating major tag so Action users can pin `@v1` (then update the README example to `@v1`):
 
 ```bash
 git tag -fa v1 -m "v1" && git push origin v1 --force
