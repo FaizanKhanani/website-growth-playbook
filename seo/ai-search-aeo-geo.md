@@ -20,9 +20,23 @@ Other AI assistants work differently from each other, but they all need to **acc
 
 ### 1. Let AI and search crawlers access your content
 - [ ] Your pages are indexable in Google. AI Overviews and AI Mode draw from Google's index, and Googlebot rules in `robots.txt` control this ([source](https://developers.google.com/search/docs/appearance/ai-features))
-- [ ] You made a **deliberate** decision about other AI crawlers in `robots.txt`. Blocking them can stop your content from being cited by those tools. See the [robots.txt template](../templates/robots.txt)
-- [ ] Your site is indexed in **Bing**. Several AI assistants use Bing's index for web results
+- [ ] You made a **deliberate**, per-purpose decision about AI crawlers in `robots.txt` (table below). Blocking a *training* crawler does not remove you from AI answers. Blocking a *search* crawler can. See the [robots.txt template](../templates/robots.txt)
+- [ ] Your site is verified in **Bing Webmaster Tools** with a sitemap submitted and IndexNow on. Bing's index also powers Microsoft Copilot and other partners ([setup guide](search-console-and-bing.md))
 - [ ] Important content is in HTML text, not only in images, PDFs or behind logins
+
+#### AI crawlers by purpose
+
+Each company runs separate agents, and blocking one does not block the others.
+
+| Company | Training (opt out of model training) | AI search (lets you be found and cited) | User-triggered fetch |
+|---|---|---|---|
+| OpenAI ([docs](https://developers.openai.com/api/docs/bots)) | `GPTBot` | `OAI-SearchBot` | `ChatGPT-User` (robots.txt "may not apply") |
+| Anthropic ([docs](https://support.claude.com/en/articles/8896518)) | `ClaudeBot` | `Claude-SearchBot` | `Claude-User` |
+| Perplexity ([docs](https://docs.perplexity.ai/guides/bots)) | none (states it does not train foundation models) | `PerplexityBot` | `Perplexity-User` (generally ignores robots.txt) |
+| Google ([docs](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers)) | `Google-Extended` (Gemini; does **not** affect Search or AI Overviews) | `Googlebot` (Search, AI Overviews, AI Mode) | n/a |
+| Apple ([docs](https://support.apple.com/en-us/119829)) | `Applebot-Extended` (a control token; it does not crawl) | `Applebot` (Siri, Spotlight, Safari) | n/a |
+
+**Sensible default for a business that wants leads:** allow every bot in the AI search column. Decide on the training column based on how you feel about model training. It does not change whether you get cited.
 
 ### 2. Publish content worth citing
 - [ ] Original information: your own data, prices, case results, process, photos, expert opinion
@@ -59,7 +73,7 @@ From Google's official AI optimization guide:
 | Seek inauthentic brand mentions | Don't. Spam systems target manipulation |
 | Focus heavily on structured data for AI visibility | Don't overfocus. It is not a special lever for AI features |
 
-> 💡 `llms.txt` is a community proposal. Some AI tools may read it, but there is no confirmed benefit in Google Search. Treat it as optional and low priority.
+> 💡 `llms.txt` is a community proposal ([llmstxt.org](https://llmstxt.org/)). Some AI tools and coding agents read it, but there is no confirmed benefit in Google Search or for citations elsewhere. If you want one anyway, it takes 15 minutes: use the [llms.txt template](../templates/llms.txt), keep it accurate, and never treat it as a replacement for crawlable HTML pages. The [`ai-search-readiness` skill](../skills/ai-search-readiness/SKILL.md) can draft it from your site.
 
 ## ⚠️ Rich results that no longer appear
 

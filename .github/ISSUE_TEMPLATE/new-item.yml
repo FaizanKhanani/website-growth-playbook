@@ -1,0 +1,26 @@
+name: Suggest a checklist item or template
+description: Propose something practical that is missing
+title: "[Suggestion] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: guide
+    attributes:
+      label: Which guide or template?
+      placeholder: seo/technical-seo-checklist.md
+    validations:
+      required: true
+  - type: textarea
+    id: item
+    attributes:
+      label: The item, written as an action someone can do and verify
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: Google Search Central, web.dev, W3C, MDN, schema.org or the platform's own docs
+    validations:
+      required: true

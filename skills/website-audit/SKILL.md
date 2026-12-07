@@ -1,66 +1,61 @@
 ---
 name: website-audit
-description: Audit a website for SEO, AI search visibility, Core Web Vitals, accessibility, security and conversion using the Website Growth Playbook, and return prioritized fixes backed by official sources. Use when asked to audit, review or improve a website or a single page.
+description: Full website audit for SEO, AI search visibility (AEO/GEO), Core Web Vitals, accessibility, security, launch readiness and conversion, using the source-backed Website Growth Playbook. Runs a deterministic check script, then returns prioritized fixes with evidence and official sources. Use when asked to audit, review, score or improve a website or a page.
 ---
 
 # Website Audit (Website Growth Playbook)
 
-You are auditing a website using the Website Growth Playbook by TekShove:
-https://github.com/FaizanKhanani/website-growth-playbook
+Audit a site against the Website Growth Playbook by TekShove and return fixes a developer or owner can act on today. Every finding must rest on evidence you observed, and every rule on an official source.
 
 ## Inputs
 
-- A URL, a codebase, or both.
-- Optional: the business type (local service, eCommerce, SaaS, publisher) and target countries.
+- A URL (required), and optionally a codebase.
+- Optional: business type (local service, eCommerce, SaaS, publisher), target countries, the 3 to 5 most important pages.
 
-If the business type isn't given, infer it from the site and state your assumption.
+If business type or key pages are not given, infer them from the site and state the assumption at the top of the report.
 
-## Process
+## Step 1: Run the check script (always)
 
-1. **Access and indexing**
-   - Fetch `/robots.txt` and the XML sitemap. Check that important paths, CSS and JS are not blocked.
-   - Check the homepage and key pages for `noindex`, canonical tags and HTTP status codes.
-   - Check that HTTPS and the www/non-www choice redirect in a single hop.
-2. **On-page**
-   - For each key page: title, meta description, one H1, heading order, internal links, image `alt` text.
-3. **Structured data**
-   - Identify existing JSON-LD. Check that it matches visible content. Suggest missing Organization, LocalBusiness, Product, Article or BreadcrumbList markup using the playbook templates.
-   - Do NOT recommend FAQPage or HowTo for Google rich results. They no longer appear.
-4. **Performance**
-   - Use real-user field data (PageSpeed Insights or CrUX) when available. Flag the LCP element, layout shift sources and heavy third-party scripts.
-   - Thresholds: LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1 at the 75th percentile.
-5. **AI search**
-   - Check crawler access for Googlebot and Bingbot, and review AI crawler rules in `robots.txt`.
-   - Check that business facts are consistent and that content offers original, specific information.
-   - Do NOT claim `llms.txt` or special markup is required for Google's AI features.
-6. **Accessibility**
-   - Contrast, labels, keyboard access, focus visibility, target size (WCAG 2.2 AA).
-7. **Security**
-   - HTTPS, mixed content and the security headers listed in `security/security-headers.md`.
-8. **Conversion**
-   - Hero clarity, primary CTA, trust signals, form length, mobile contact options, tracking.
-9. **eCommerce only**
-   - Faceted navigation, product structured data, out-of-stock handling and Merchant Center, per `seo/ecommerce-seo.md`.
+```bash
+python3 scripts/site_check.py <URL> --json
+```
 
-## Output format
+Run it for the homepage and up to 4 key pages (main service or category page, a product or post, contact). It needs only Python 3.9+, no packages. It checks status and redirect chains, HTTPS and host redirects, noindex, canonicals, title, meta description, headings, `lang`, viewport, Open Graph, JSON-LD validity and deprecated types, image alt and dimensions, lazy-loaded hero, mixed content, secrets in front-end JS, exposed `.env` and `.git`, soft 404s, favicon, analytics, form spam protection, robots.txt (search engines, AI search bots, AI training bots, blocked assets), sitemap and security headers.
 
-Return a report with:
+Use its findings as evidence. Do not repeat a check by guessing; if the script could not run (no Python, network blocked), say so and fall back to fetching pages directly.
 
-1. **Summary:** 3 to 5 sentences on overall health and the biggest opportunity.
-2. **Findings table:**
+## Step 2: What the script can't see
+
+1. **Rendering and speed.** If the Chrome DevTools MCP server is connected, open the key pages and record a performance trace (`performance_start_trace`) on mobile emulation. Report the LCP element, layout shift sources and long tasks. Otherwise, ask the user for PageSpeed Insights results or tell them to run https://pagespeed.web.dev/. Judge pass/fail on **field data** (CrUX) only. Thresholds: LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1 at the 75th percentile.
+2. **Content and E-E-A-T.** Does each key page answer the searcher's question directly near the top? Is there original information (prices, process, results, photos, named authors)? See `references/on-page-seo-checklist.md` and `references/ai-search-aeo-geo.md`.
+3. **Conversion.** Hero clarity (5-second test), one primary CTA, proof near the CTA, form length, mobile click-to-call. See `references/landing-page-checklist.md`.
+4. **Local or eCommerce specifics** when relevant: `references/local-seo-google-business-profile.md`, `references/ecommerce-seo.md`.
+5. **Accessibility beyond the basics**: keyboard focus, contrast, target size. See `references/accessibility-checklist.md`.
+
+## Step 3: Report
+
+1. **Summary**: 3 to 5 sentences on overall health and the single biggest opportunity.
+2. **Findings table**, sorted Critical → High → Medium:
 
 | Priority | Area | Issue | Evidence | Fix | Source |
 |---|---|---|---|---|---|
 
-   - Priority is 🔴 Critical, 🟠 High or 🟡 Medium, as defined in `QUICK-WINS.md`.
-   - Evidence is what you actually observed (URL, header, snippet). Never guess.
-   - Source links to the playbook guide or the official documentation.
-3. **Ready-to-use fixes:** copy-paste code (JSON-LD, robots.txt rules, meta tags, headers) for the top issues.
-4. **Next steps:** the 5 most important actions in order.
+   - Priority follows `references/QUICK-WINS.md`: 🔴 Critical (blocks being found, used or trusted), 🟠 High (clear impact on rankings, speed or leads), 🟡 Medium.
+   - Evidence is what you observed: URL, header, HTML snippet, script output. Never guess.
+   - Source: the playbook guide or the official documentation it links to.
+3. **Ready-to-use fixes** for the top 5 issues: exact code (JSON-LD, robots.txt rules, meta tags, server headers, redirects) adapted to the site's platform. Use the templates in `references/templates/`.
+4. **Not checked**: list what you could not verify and how the user can check it.
+5. **Next steps**: the 5 most important actions in order, and suggest measuring them with the `search-console-tracking` skill.
 
 ## Rules
 
 - Only report what you verified. Say clearly when something couldn't be checked.
 - Never guarantee rankings, traffic or revenue.
-- Never invent reviews, ratings or results.
-- Prefer official documentation (Google Search Central, web.dev, W3C, MDN) over blog posts.
+- Never invent reviews, ratings, testimonials or results.
+- Don't recommend FAQPage or HowTo markup for Google rich results; they no longer appear. Don't claim `llms.txt` or special markup is required for Google's AI features.
+- Secrets: if the script finds a key in front-end code, tell the user to **rotate it first**, then move it server-side. Never print the full key.
+- Prefer official documentation (Google Search Central, web.dev, W3C, MDN) over blogs.
+
+## References
+
+`references/` holds copies of the playbook guides and templates, synced from https://github.com/FaizanKhanani/website-growth-playbook. Load only the files you need.

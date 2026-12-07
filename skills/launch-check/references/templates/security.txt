@@ -1,0 +1,13 @@
+# security.txt template, from the Website Growth Playbook by TekShove (https://tekshove.com)
+# Standard: RFC 9116  https://www.rfc-editor.org/rfc/rfc9116
+#
+# Save at: https://yourdomain.com/.well-known/security.txt  (served as text/plain)
+# Tells security researchers how to report a vulnerability to you instead of
+# posting it publicly. Contact and Expires are required. Set Expires less than
+# a year ahead and put a calendar reminder to renew it.
+
+Contact: mailto:security@REPLACE.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://REPLACE.com/.well-known/security.txt
+# Policy: https://REPLACE.com/security-policy/

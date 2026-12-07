@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you reference this playbook, please cite it as below."
+title: "Website Growth Playbook"
+abstract: "Source-backed checklists, templates, agent skills and check scripts for SEO, AI search (AEO/GEO), Core Web Vitals, accessibility, security, launch readiness and conversion."
+authors:
+  - family-names: Khanani
+    given-names: Faizan Saleem
+    affiliation: TekShove
+version: 1.1.0
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/FaizanKhanani/website-growth-playbook"
+url: "https://tekshove.com"
+keywords: [seo, technical-seo, ai-search, aeo, geo, core-web-vitals, accessibility, wcag, security-headers, agent-skills]
