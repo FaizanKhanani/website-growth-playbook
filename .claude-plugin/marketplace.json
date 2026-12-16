@@ -5,7 +5,7 @@
     "url": "https://tekshove.com"
   },
   "metadata": {
-    "description": "Website growth skills by TekShove: source-backed SEO, AI search, performance, accessibility, security and launch audits.",
+    "description": "Website growth skills by TekShove: source-backed SEO, AI search, performance, accessibility, security and launch audits, plus Corey Haines' marketing skills for lead generation, copy and conversion.",
     "version": "1.1.0"
   },
   "plugins": [
@@ -30,6 +30,28 @@
         "security",
         "website-audit",
         "launch-checklist"
+      ]
+    },
+    {
+      "name": "marketing-skills",
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills",
+        "sha": "913b9028f33948979784d5fe012f604d42eb9b7c"
+      },
+      "description": "Companion plugin by Corey Haines (MIT): 53 marketing skills for lead generation and growth, including cold email, prospecting, lead magnets, copywriting, CRO, offers, email sequences and social content. Pinned to a reviewed commit.",
+      "homepage": "https://github.com/coreyhaines31/marketingskills",
+      "author": {
+        "name": "Corey Haines",
+        "url": "https://corey.co"
+      },
+      "category": "marketing",
+      "keywords": [
+        "lead-generation",
+        "cold-email",
+        "copywriting",
+        "cro",
+        "marketing"
       ]
     }
   ]
