@@ -42,6 +42,8 @@ npx skills add FaizanKhanani/website-growth-playbook
 | `schema-generator` | "Add the right schema to this page" | Valid JSON-LD that matches visible content |
 | `search-console-tracking` | "Did last month's fixes work?" | Before vs after clicks, impressions and position from Search Console exports |
 
+**Lead generation and marketing:** add the companion `marketing-skills` plugin from the same marketplace (`/plugin install marketing-skills@tekshove`). See [Companion skills for lead generation](https://github.com/FaizanKhanani/website-growth-playbook/blob/main/docs/companion-marketing-skills.md).
+
 ## 3. Add a real browser (Chrome DevTools MCP)
 
 Static HTML checks miss JavaScript-rendered content and real performance. Google's [Chrome DevTools MCP server](https://developer.chrome.com/docs/devtools/agents/get-started) lets your agent open the page in Chrome, record a performance trace and read the console and network requests. The `page-speed-debug` and `website-audit` skills use it automatically when it's connected.

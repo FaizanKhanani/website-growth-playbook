@@ -62,6 +62,7 @@ Most checklists are outdated or vague. Most AI SEO tools are confident about thi
 | Get found and cited in ChatGPT, Perplexity, Claude and Google AI | 🤖 [AEO and GEO: What Actually Works](seo/ai-search-aeo-geo.md) |
 | Prove your SEO changes worked | 📈 [Track fixes in Search Console](seo/search-console-and-bing.md#4-track-whether-a-fix-worked) |
 | Run a full audit with an AI agent | 🧠 [Install the skills](#-use-it-with-ai-agents) |
+| Turn traffic into leads with outreach, offers and copy | 🧲 [Companion marketing skills](docs/companion-marketing-skills.md) |
 
 ## 🧠 Use it with AI agents
 
@@ -100,6 +101,14 @@ npx skills add FaizanKhanani/website-growth-playbook
 | [`page-speed-debug`](skills/page-speed-debug/SKILL.md) | "Why is the homepage slow on mobile?" | LCP, INP and CLS causes from a real Chrome trace |
 | [`schema-generator`](skills/schema-generator/SKILL.md) | "Add the right schema to this page" | Valid JSON-LD that matches visible content |
 | [`search-console-tracking`](skills/search-console-tracking/SKILL.md) | "Did last month's fixes work?" | Before vs after clicks, impressions and positions |
+
+**Add lead generation and marketing skills.** The same marketplace also lists [Marketing Skills by Corey Haines](https://github.com/coreyhaines31/marketingskills) (53 MIT-licensed skills for cold email, prospecting, lead magnets, copywriting, CRO and offers):
+
+```text
+/plugin install marketing-skills@tekshove
+```
+
+See [Companion skills for lead generation](docs/companion-marketing-skills.md) for which skill to use when, and how it pairs with the audit skills.
 
 Add a real browser for JavaScript rendering and performance traces with Google's Chrome DevTools MCP: see [AI agent setup](docs/ai-agent-setup.md). Agents also read [`AGENTS.md`](AGENTS.md) automatically.
 

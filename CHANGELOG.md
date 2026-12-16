@@ -2,6 +2,12 @@
 
 All notable changes to the Website Growth Playbook. Search guidance changes often, so every update to a factual rule is logged here.
 
+## Unreleased
+
+### Added
+- **Companion marketing skills**: the `tekshove` marketplace now also lists [Marketing Skills by Corey Haines](https://github.com/coreyhaines31/marketingskills) (MIT) as `marketing-skills`, pinned to a reviewed commit. Install with `/plugin install marketing-skills@tekshove`
+- [Companion skills for lead generation](docs/companion-marketing-skills.md): which marketing skill to use for prospecting, cold email, lead magnets, offers, copy and CRO, a workflow that combines them with the audit skills, and where the two overlap
+
 ## 1.1.0 · December 2026
 
 ### Added
