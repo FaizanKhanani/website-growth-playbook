@@ -19,6 +19,14 @@ Built and maintained by [Faizan Saleem Khanani](https://github.com/FaizanKhanani
 
 **[⚡ Quick Wins](QUICK-WINS.md)** · **[🚀 Launch Checklist](launch/website-launch-checklist.md)** · **[🤖 AI Search: Myths vs Facts](seo/ai-search-aeo-geo.md)** · **[🧠 Install the agent skills](#-use-it-with-ai-agents)**
 
+**Install in one step** (Codex, Cursor, Gemini CLI and more):
+
+`npx skills add FaizanKhanani/website-growth-playbook`
+
+Claude Code, GitHub Copilot or manual setup: [see all install options](#-use-it-with-ai-agents)
+
+⭐ **Useful? [Star this repo](https://github.com/FaizanKhanani/website-growth-playbook) so more people can find it.** Want it done for you? [Talk to TekShove](https://tekshove.com).
+
 </div>
 
 ---
