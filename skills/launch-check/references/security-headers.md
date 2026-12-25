@@ -137,7 +137,7 @@ Google Tag Manager setups that inject custom scripts usually need a nonce-based 
 2. Change all passwords: hosting, FTP/SFTP, database, CMS and email
 3. Restore from a clean backup, or clean the files and database
 4. Update everything and remove unknown admin users, plugins and files
-5. Follow Google's [hacked sites guide](https://developers.google.com/search/docs/monitor-debug/security/hacked), then request a review in Search Console
+5. Follow Google's [hacked site recovery guides](https://web.dev/explore/secure), then request a review in Search Console
 
 ---
 

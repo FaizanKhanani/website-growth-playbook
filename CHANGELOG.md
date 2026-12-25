@@ -2,12 +2,16 @@
 
 All notable changes to the Website Growth Playbook. Search guidance changes often, so every update to a factual rule is logged here.
 
-## Unreleased
+## 1.2.0 · December 2026
 
 ### Changed
 - AI search guide: Google removed its "AI features and your website" page on December 2, 2026 and merged it into the [AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). Links and rules now follow the new guide
 - AI search guide: added the Search generative AI control and the Generative AI performance report in Search Console, and the matching GA4 report
 - Technical SEO guide: added `noindex` and file-caching rules from Google's JavaScript SEO documentation
+
+### Fixed
+- Security guide: replaced a Google hacked-site link that no longer works
+- Weekly link check: skips generated copies and placeholder links, so reports show only real problems
 
 ### Added
 - **Platform guides**: [Shopify](platforms/shopify.md) (including AI shopping channels), [WordPress](platforms/wordpress.md) and [MERN](platforms/mern.md), built from each platform's official documentation and included in the `website-audit` skill

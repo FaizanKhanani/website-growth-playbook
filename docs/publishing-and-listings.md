@@ -23,11 +23,11 @@ Every directory below reads releases or tags.
 
 ```bash
 git checkout main && git pull
-git tag -a v1.1.0 -m "v1.1.0"
-git push origin v1.1.0
+git tag -a v1.2.0 -m "v1.2.0"
+git push origin v1.2.0
 ```
 
-Then on GitHub: **Releases → Draft a new release → v1.1.0**, paste the 1.1.0 section of the CHANGELOG, and publish. Optionally add a floating major tag so Action users can pin `@v1` (then update the README example to `@v1`):
+Then on GitHub: **Releases → Draft a new release → v1.2.0**, paste the 1.2.0 section of the CHANGELOG, and publish. Optionally add a floating major tag so Action users can pin `@v1` (then update the README example to `@v1`):
 
 ```bash
 git tag -fa v1 -m "v1" && git push origin v1 --force
@@ -40,7 +40,7 @@ GitHub's official tool validates skills against the Agent Skills spec and checks
 ```bash
 gh --version              # needs 2.90.0 or later
 gh skill publish --dry-run   # validate only
-gh skill publish --tag v1.1.0
+gh skill publish --tag v1.2.0
 ```
 
 Users can then install with `gh skill install FaizanKhanani/website-growth-playbook`.
@@ -52,7 +52,7 @@ Requirements: public repo, one `action.yml` at the root, a unique `name` (ours: 
 1. Open `action.yml` on GitHub and click **Draft a release** in the banner
 2. Tick **Publish this Action to the GitHub Marketplace**, accept the agreement if asked
 3. Primary category: **Continuous integration**. Secondary: **Code quality**
-4. Use tag `v1.1.0`, publish
+4. Use tag `v1.2.0`, publish
 
 ## 4. Anthropic: Claude plugin directory
 
