@@ -46,6 +46,7 @@ Google does not use IndexNow. For Google, keep the sitemap `<lastmod>` accurate 
 |---|---|---|---|
 | Pages (indexing) | GSC → Indexing → Pages | New "Not indexed" reasons, spikes in "Crawled, currently not indexed" | Weekly |
 | Performance | GSC → Search results | Clicks, impressions, CTR, position by page and query | Weekly |
+| Generative AI performance | GSC → Performance | Pages that gain or lose clicks and impressions in AI Overviews and AI Mode ([help](https://support.google.com/webmasters/answer/16984139)) | Monthly |
 | Core Web Vitals | GSC → Experience | URL groups in Poor or Needs improvement | Monthly |
 | Manual actions and Security issues | GSC → Security & Manual Actions | Anything at all | Monthly + email alerts |
 | URL Inspection | GSC top bar | Rendered HTML, canonical Google chose, last crawl | When debugging |

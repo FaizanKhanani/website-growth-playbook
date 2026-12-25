@@ -194,7 +194,7 @@
       "guide": "launch/website-launch-checklist.md#2-functionality"
     }
   ],
-  "item_count": 481,
+  "item_count": 580,
   "items": [
     {
       "id": "launch-61e6013e",
@@ -1055,6 +1055,24 @@
       "section": "6. JavaScript rendering",
       "anchor": "seo/technical-seo-checklist.md#6-javascript-rendering",
       "text": "For React, Next.js, Vue or Nuxt, prefer server-side rendering or static generation for pages that must rank",
+      "links": []
+    },
+    {
+      "id": "technical-seo-aba233c0",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "6. JavaScript rendering",
+      "anchor": "seo/technical-seo-checklist.md#6-javascript-rendering",
+      "text": "No noindex in the original HTML of pages you want indexed. Google may skip rendering, so JavaScript can't reliably remove it",
+      "links": []
+    },
+    {
+      "id": "technical-seo-f3e50f81",
+      "area": "technical-seo",
+      "guide": "seo/technical-seo-checklist.md",
+      "section": "6. JavaScript rendering",
+      "anchor": "seo/technical-seo-checklist.md#6-javascript-rendering",
+      "text": "JS and CSS filenames contain a content hash, so Google doesn't use old cached files",
       "links": []
     },
     {
@@ -2210,14 +2228,912 @@
       "links": []
     },
     {
-      "id": "ai-search-e719894a",
+      "id": "shopify-a2da5b6b",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "2. Search basics",
+      "anchor": "platforms/shopify.md#2-search-basics",
+      "text": "Domain verified and the store sitemap submitted in Google Search Console (source)",
+      "links": [
+        "https://help.shopify.com/en/manual/promoting-marketing/seo"
+      ]
+    },
+    {
+      "id": "shopify-0835e376",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "2. Search basics",
+      "anchor": "platforms/shopify.md#2-search-basics",
+      "text": "Every key product, collection and page has its own title and meta description",
+      "links": []
+    },
+    {
+      "id": "shopify-2f70c02a",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "2. Search basics",
+      "anchor": "platforms/shopify.md#2-search-basics",
+      "text": "The theme outputs the title, meta description and canonical_url inside <head> (source)",
+      "links": [
+        "https://shopify.dev/docs/storefronts/themes/seo/metadata"
+      ]
+    },
+    {
+      "id": "shopify-a8124e46",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "2. Search basics",
+      "anchor": "platforms/shopify.md#2-search-basics",
+      "text": "robots.txt.liquid is only customized for a clear reason. Shopify's default works for most stores, and the template replaces the generated file, so save a copy of the current /robots.txt and compare first (source)",
+      "links": [
+        "https://shopify.dev/docs/storefronts/themes/seo/robots-txt"
+      ]
+    },
+    {
+      "id": "shopify-6bc17611",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "2. Search basics",
+      "anchor": "platforms/shopify.md#2-search-basics",
+      "text": "Automatic hreflang tags are not duplicated by an app or by hardcoded tags in the theme (source)",
+      "links": [
+        "https://shopify.dev/docs/storefronts/themes/seo/hreflang"
+      ]
+    },
+    {
+      "id": "shopify-5793fdda",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "3. Product structured data",
+      "anchor": "platforms/shopify.md#3-product-structured-data",
+      "text": "Product markup appears once per product page. Review and SEO apps often add a second copy",
+      "links": []
+    },
+    {
+      "id": "shopify-f89b5c77",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "3. Product structured data",
+      "anchor": "platforms/shopify.md#3-product-structured-data",
+      "text": "Price and availability in the markup match what the page shows",
+      "links": []
+    },
+    {
+      "id": "shopify-d3fec409",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "3. Product structured data",
+      "anchor": "platforms/shopify.md#3-product-structured-data",
+      "text": "Reviews are genuine. Google's review guidelines cover fake and undisclosed incentivized reviews (update log, July 2026)",
+      "links": [
+        "https://developers.google.com/search/updates"
+      ]
+    },
+    {
+      "id": "shopify-99a27455",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "3. Product structured data",
+      "anchor": "platforms/shopify.md#3-product-structured-data",
+      "text": "Result tested in the Rich Results Test",
+      "links": [
+        "https://search.google.com/test/rich-results"
+      ]
+    },
+    {
+      "id": "shopify-b3c967d0",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "4. Get products into AI shopping channels",
+      "anchor": "platforms/shopify.md#4-get-products-into-ai-shopping-channels",
+      "text": "Terms of service, Privacy policy, and Return and refund policy are complete in Settings → Policies. Shopify requires all three",
+      "links": []
+    },
+    {
+      "id": "shopify-762d0fd4",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "4. Get products into AI shopping channels",
+      "anchor": "platforms/shopify.md#4-get-products-into-ai-shopping-channels",
+      "text": "Channels reviewed in Sales channels → Agentic, with a deliberate choice for each one",
+      "links": []
+    },
+    {
+      "id": "shopify-57628dc2",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "4. Get products into AI shopping channels",
+      "anchor": "platforms/shopify.md#4-get-products-into-ai-shopping-channels",
+      "text": "Products are eligible for Shopify Catalog",
+      "links": []
+    },
+    {
+      "id": "shopify-718cd89a",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "4. Get products into AI shopping channels",
+      "anchor": "platforms/shopify.md#4-get-products-into-ai-shopping-channels",
+      "text": "For Google AI Mode and Gemini, the Google & YouTube channel or a Google Merchant Center feed is connected and free of errors",
+      "links": []
+    },
+    {
+      "id": "shopify-3b257e17",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "4. Get products into AI shopping channels",
+      "anchor": "platforms/shopify.md#4-get-products-into-ai-shopping-channels",
+      "text": "Titles, descriptions, options, prices and stock are complete and accurate, because this is the data the channels receive",
+      "links": []
+    },
+    {
+      "id": "shopify-a04896ac",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "4. Get products into AI shopping channels",
+      "anchor": "platforms/shopify.md#4-get-products-into-ai-shopping-channels",
+      "text": "Checkout behavior is understood. It differs by channel and depends on whether agentic checkout is on",
+      "links": []
+    },
+    {
+      "id": "shopify-ef292b31",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "5. Speed (theme code)",
+      "anchor": "platforms/shopify.md#5-speed-theme-code",
+      "text": "The LCP image is never lazy loaded (source)",
+      "links": [
+        "https://shopify.dev/docs/storefronts/themes/best-practices/performance/never-lazy-load-lcp-image"
+      ]
+    },
+    {
+      "id": "shopify-6d2fb1f9",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "5. Speed (theme code)",
+      "anchor": "platforms/shopify.md#5-speed-theme-code",
+      "text": "The LCP image has fetchpriority=\"high\" and is not hidden behind a fade-in animation (source)",
+      "links": [
+        "https://shopify.dev/docs/storefronts/themes/best-practices/performance"
+      ]
+    },
+    {
+      "id": "shopify-5ad952e6",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "5. Speed (theme code)",
+      "anchor": "platforms/shopify.md#5-speed-theme-code",
+      "text": "The hero is an <img>, not a CSS background image",
+      "links": []
+    },
+    {
+      "id": "shopify-a3aca61f",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "5. Speed (theme code)",
+      "anchor": "platforms/shopify.md#5-speed-theme-code",
+      "text": "Product details, hero content and navigation are rendered in Liquid and HTML, not built by JavaScript",
+      "links": []
+    },
+    {
+      "id": "shopify-295fce45",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "5. Speed (theme code)",
+      "anchor": "platforms/shopify.md#5-speed-theme-code",
+      "text": "Images use image_url with image_tag, widths and sizes (source)",
+      "links": [
+        "https://shopify.dev/docs/storefronts/themes/best-practices/performance/use-responsive-images"
+      ]
+    },
+    {
+      "id": "shopify-72b3b101",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "5. Speed (theme code)",
+      "anchor": "platforms/shopify.md#5-speed-theme-code",
+      "text": "Manual preloads limited to one or two late-discovered resources (source)",
+      "links": [
+        "https://shopify.dev/docs/storefronts/themes/best-practices/performance/use-preload-resource-hints-sparingly"
+      ]
+    },
+    {
+      "id": "shopify-39428fbd",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "6. Turn visits into orders and leads",
+      "anchor": "platforms/shopify.md#6-turn-visits-into-orders-and-leads",
+      "text": "Shipping cost, delivery time and returns are clear before checkout",
+      "links": []
+    },
+    {
+      "id": "shopify-bc492c4c",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "6. Turn visits into orders and leads",
+      "anchor": "platforms/shopify.md#6-turn-visits-into-orders-and-leads",
+      "text": "Contact, WhatsApp or chat is easy to reach on mobile",
+      "links": []
+    },
+    {
+      "id": "shopify-43af5e4a",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "6. Turn visits into orders and leads",
+      "anchor": "platforms/shopify.md#6-turn-visits-into-orders-and-leads",
+      "text": "Unused apps are removed, and leftover app code is cleaned out of the theme",
+      "links": []
+    },
+    {
+      "id": "shopify-476e47ac",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "6. Turn visits into orders and leads",
+      "anchor": "platforms/shopify.md#6-turn-visits-into-orders-and-leads",
+      "text": "Sales tracked by channel, so you can see what AI channels bring",
+      "links": []
+    },
+    {
+      "id": "shopify-11ad4df0",
+      "area": "shopify",
+      "guide": "platforms/shopify.md",
+      "section": "6. Turn visits into orders and leads",
+      "anchor": "platforms/shopify.md#6-turn-visits-into-orders-and-leads",
+      "text": "Landing Page Conversion Checklist applied to top collections and products",
+      "links": []
+    },
+    {
+      "id": "wordpress-4d01334d",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "1. Hosting and versions",
+      "anchor": "platforms/wordpress.md#1-hosting-and-versions",
+      "text": "PHP 8.3 or greater, and MariaDB 10.11+ or MySQL 8.4+, as WordPress.org recommends (source). The hosting handbook goes further and recommends PHP 8.4 or later in production (source)",
+      "links": [
+        "https://wordpress.org/about/requirements/",
+        "https://make.wordpress.org/hosting/handbook/server-environment/"
+      ]
+    },
+    {
+      "id": "wordpress-d50253d5",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "1. Hosting and versions",
+      "anchor": "platforms/wordpress.md#1-hosting-and-versions",
+      "text": "HTTPS on the whole site, including the admin area",
+      "links": []
+    },
+    {
+      "id": "wordpress-6c0f250d",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "1. Hosting and versions",
+      "anchor": "platforms/wordpress.md#1-hosting-and-versions",
+      "text": "Running the latest WordPress version. Older versions don't get security fixes",
+      "links": []
+    },
+    {
+      "id": "wordpress-0ce4d0ca",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "1. Hosting and versions",
+      "anchor": "platforms/wordpress.md#1-hosting-and-versions",
+      "text": "PHP upgrades tested on staging first, because old plugins can break",
+      "links": []
+    },
+    {
+      "id": "wordpress-d5dad9b2",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "2. Indexing",
+      "anchor": "platforms/wordpress.md#2-indexing",
+      "text": "Settings → Reading → Search engine visibility is not ticked on the live site. When it is, WordPress also turns off its own sitemap (source)",
+      "links": [
+        "https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/"
+      ]
+    },
+    {
+      "id": "wordpress-7767669c",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "2. Indexing",
+      "anchor": "platforms/wordpress.md#2-indexing",
+      "text": "One sitemap system in use. WordPress has a built-in sitemap at /wp-sitemap.xml. If an SEO plugin makes its own, submit the plugin's version only",
+      "links": []
+    },
+    {
+      "id": "wordpress-a4620a67",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "2. Indexing",
+      "anchor": "platforms/wordpress.md#2-indexing",
+      "text": "One SEO plugin, not two. Two plugins often print duplicate titles, canonicals and schema",
+      "links": []
+    },
+    {
+      "id": "wordpress-e02118f9",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "2. Indexing",
+      "anchor": "platforms/wordpress.md#2-indexing",
+      "text": "Permalinks are readable, for example /services/web-design/, not /?p=123",
+      "links": []
+    },
+    {
+      "id": "wordpress-e6c0949f",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "2. Indexing",
+      "anchor": "platforms/wordpress.md#2-indexing",
+      "text": "Thin tag, author, date and attachment pages are set to noindex if they add nothing for visitors",
+      "links": []
+    },
+    {
+      "id": "wordpress-6aa87cc2",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "2. Indexing",
+      "anchor": "platforms/wordpress.md#2-indexing",
+      "text": "Sitemap submitted in Google Search Console and Bing (setup guide)",
+      "links": []
+    },
+    {
+      "id": "wordpress-b018a099",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "3. Security (WordPress hardening guide)",
+      "anchor": "platforms/wordpress.md#3-security-wordpress-hardening-guide",
+      "text": "Automatic updates on, for core and for plugins you trust",
+      "links": []
+    },
+    {
+      "id": "wordpress-c91d7f41",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "3. Security (WordPress hardening guide)",
+      "anchor": "platforms/wordpress.md#3-security-wordpress-hardening-guide",
+      "text": "Plugins and themes come only from WordPress.org or well-known companies. Unused ones are deleted, not just deactivated",
+      "links": []
+    },
+    {
+      "id": "wordpress-0d59a479",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "3. Security (WordPress hardening guide)",
+      "anchor": "platforms/wordpress.md#3-security-wordpress-hardening-guide",
+      "text": "Two-step authentication for every administrator",
+      "links": []
+    },
+    {
+      "id": "wordpress-c92fe210",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "3. Security (WordPress hardening guide)",
+      "anchor": "platforms/wordpress.md#3-security-wordpress-hardening-guide",
+      "text": "No account uses the username admin, and few people have the Administrator role (source)",
+      "links": [
+        "https://developer.wordpress.org/advanced-administration/security/brute-force/"
+      ]
+    },
+    {
+      "id": "wordpress-3cd048bd",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "3. Security (WordPress hardening guide)",
+      "anchor": "platforms/wordpress.md#3-security-wordpress-hardening-guide",
+      "text": "Login attempts are rate limited, ideally at the host or CDN",
+      "links": []
+    },
+    {
+      "id": "wordpress-2747e025",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "3. Security (WordPress hardening guide)",
+      "anchor": "platforms/wordpress.md#3-security-wordpress-hardening-guide",
+      "text": "xmlrpc.php disabled if nothing uses it, or restricted if Jetpack or the mobile app needs it (source)",
+      "links": [
+        "https://developer.wordpress.org/advanced-administration/security/brute-force/"
+      ]
+    },
+    {
+      "id": "wordpress-498a9209",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "3. Security (WordPress hardening guide)",
+      "anchor": "platforms/wordpress.md#3-security-wordpress-hardening-guide",
+      "text": "Folders set to 755, files to 644, and wp-config.php to 440 or 400",
+      "links": []
+    },
+    {
+      "id": "wordpress-4c1ca09b",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "3. Security (WordPress hardening guide)",
+      "anchor": "platforms/wordpress.md#3-security-wordpress-hardening-guide",
+      "text": "Dashboard file editor turned off",
+      "links": []
+    },
+    {
+      "id": "wordpress-023d891d",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "3. Security (WordPress hardening guide)",
+      "anchor": "platforms/wordpress.md#3-security-wordpress-hardening-guide",
+      "text": "Each site has its own database and database user",
+      "links": []
+    },
+    {
+      "id": "wordpress-947c65e5",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "3. Security (WordPress hardening guide)",
+      "anchor": "platforms/wordpress.md#3-security-wordpress-hardening-guide",
+      "text": "Several dated backups, including the database, and one restore has been tested",
+      "links": []
+    },
+    {
+      "id": "wordpress-61f58dea",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "4. Speed",
+      "anchor": "platforms/wordpress.md#4-speed",
+      "text": "Page caching is on, using one caching plugin or the host's own cache",
+      "links": []
+    },
+    {
+      "id": "wordpress-a2f53704",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "4. Speed",
+      "anchor": "platforms/wordpress.md#4-speed",
+      "text": "Images are resized and compressed before or during upload",
+      "links": []
+    },
+    {
+      "id": "wordpress-7cfc9cb5",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "4. Speed",
+      "anchor": "platforms/wordpress.md#4-speed",
+      "text": "Hero image is not lazy loaded by the theme or an optimization plugin (how to check)",
+      "links": []
+    },
+    {
+      "id": "wordpress-c079369c",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "4. Speed",
+      "anchor": "platforms/wordpress.md#4-speed",
+      "text": "Heavy plugins, sliders and unused page builder add-ons removed",
+      "links": []
+    },
+    {
+      "id": "wordpress-633ab2b8",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "4. Speed",
+      "anchor": "platforms/wordpress.md#4-speed",
+      "text": "Core Web Vitals judged on field data, not only a Lighthouse score (why)",
+      "links": []
+    },
+    {
+      "id": "wordpress-c62c1506",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "5. Leads",
+      "anchor": "platforms/wordpress.md#5-leads",
+      "text": "Every form tested on the live site, and the email arrives in the inbox, not in spam",
+      "links": []
+    },
+    {
+      "id": "wordpress-f052f8fe",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "5. Leads",
+      "anchor": "platforms/wordpress.md#5-leads",
+      "text": "Mail is sent through an authenticated service with SPF, DKIM and DMARC (guide)",
+      "links": []
+    },
+    {
+      "id": "wordpress-0f9331a9",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "5. Leads",
+      "anchor": "platforms/wordpress.md#5-leads",
+      "text": "Entries are also saved in the dashboard or CRM, so a failed email doesn't lose a lead",
+      "links": []
+    },
+    {
+      "id": "wordpress-986035f9",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "5. Leads",
+      "anchor": "platforms/wordpress.md#5-leads",
+      "text": "Forms have spam protection",
+      "links": []
+    },
+    {
+      "id": "wordpress-9b7aae86",
+      "area": "wordpress",
+      "guide": "platforms/wordpress.md",
+      "section": "5. Leads",
+      "anchor": "platforms/wordpress.md#5-leads",
+      "text": "Form, call and WhatsApp clicks tracked as conversions (guide)",
+      "links": []
+    },
+    {
+      "id": "mern-03c95dd5",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "1. Choose the right React setup",
+      "anchor": "platforms/mern.md#1-choose-the-right-react-setup",
+      "text": "New projects start with a framework, which is what the React team recommends. Frameworks can still build static or client-only apps, and let you add server rendering per route later (source)",
+      "links": [
+        "https://react.dev/learn/creating-a-react-app"
+      ]
+    },
+    {
+      "id": "mern-cedf5d9d",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "1. Choose the right React setup",
+      "anchor": "platforms/mern.md#1-choose-the-right-react-setup",
+      "text": "No new project uses Create React App. It is deprecated, and existing apps are encouraged to move to a framework or a build tool such as Vite (source)",
+      "links": [
+        "https://react.dev/blog/2025/02/14/sunsetting-create-react-app"
+      ]
+    },
+    {
+      "id": "mern-81a9d8a7",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "1. Choose the right React setup",
+      "anchor": "platforms/mern.md#1-choose-the-right-react-setup",
+      "text": "Public pages that must rank are server rendered or pre-rendered. Google still recommends this because it is faster for users and not every bot runs JavaScript (source)",
+      "links": [
+        "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics"
+      ]
+    },
+    {
+      "id": "mern-ec7b577a",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "1. Choose the right React setup",
+      "anchor": "platforms/mern.md#1-choose-the-right-react-setup",
+      "text": "Logged-in dashboards can stay client-only. They don't need to rank",
+      "links": []
+    },
+    {
+      "id": "mern-e1f8483e",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "2. JavaScript SEO",
+      "anchor": "platforms/mern.md#2-javascript-seo",
+      "text": "Links are real <a href=\"/path\"> elements, not onClick handlers",
+      "links": []
+    },
+    {
+      "id": "mern-c1fdac7d",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "2. JavaScript SEO",
+      "anchor": "platforms/mern.md#2-javascript-seo",
+      "text": "Routes use real paths with the History API, not #/products",
+      "links": []
+    },
+    {
+      "id": "mern-8865ae03",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "2. JavaScript SEO",
+      "anchor": "platforms/mern.md#2-javascript-seo",
+      "text": "Missing pages return a real 404. In a client-only app, redirect to a URL that returns 404, or add noindex to the error view",
+      "links": []
+    },
+    {
+      "id": "mern-e0549f8d",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "2. JavaScript SEO",
+      "anchor": "platforms/mern.md#2-javascript-seo",
+      "text": "The original HTML of a page you want indexed never contains noindex. Google may skip rendering, so removing it with JavaScript may not work",
+      "links": []
+    },
+    {
+      "id": "mern-5a9d143e",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "2. JavaScript SEO",
+      "anchor": "platforms/mern.md#2-javascript-seo",
+      "text": "One canonical per page. If JavaScript sets it, leave it out of the original HTML or keep both identical",
+      "links": []
+    },
+    {
+      "id": "mern-f8035049",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "2. JavaScript SEO",
+      "anchor": "platforms/mern.md#2-javascript-seo",
+      "text": "Each route has its own title and meta description",
+      "links": []
+    },
+    {
+      "id": "mern-68ea8908",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "2. JavaScript SEO",
+      "anchor": "platforms/mern.md#2-javascript-seo",
+      "text": "JS and CSS filenames contain a content hash (main.2bb85551.js), because Google caches aggressively",
+      "links": []
+    },
+    {
+      "id": "mern-ba24f57d",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "Supported Express version. Versions 2 and 3 are no longer maintained",
+      "links": []
+    },
+    {
+      "id": "mern-3319939d",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "NODE_ENV=production set, so error responses don't expose stack traces",
+      "links": []
+    },
+    {
+      "id": "mern-46d1ff1e",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "Every value from req.body, req.query, req.params, headers and cookies is validated before use",
+      "links": []
+    },
+    {
+      "id": "mern-76686479",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "Request fields copied by name. Never pass req.body straight into a database query or update",
+      "links": []
+    },
+    {
+      "id": "mern-1ea7907c",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "Security headers set (Helmet does this) and X-Powered-By removed",
+      "links": []
+    },
+    {
+      "id": "mern-d59bf300",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "Rate limiting on login and other expensive routes",
+      "links": []
+    },
+    {
+      "id": "mern-18758fec",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "Cookies use Secure, HttpOnly and SameSite",
+      "links": []
+    },
+    {
+      "id": "mern-b71e5d14",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "Session store is not the default MemoryStore",
+      "links": []
+    },
+    {
+      "id": "mern-84c1c8db",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "CSRF protection on cookie-authenticated routes that change data",
+      "links": []
+    },
+    {
+      "id": "mern-717eba26",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "CORS uses an explicit list of allowed origins",
+      "links": []
+    },
+    {
+      "id": "mern-7a6e04fa",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "trust proxy matches your real hosting setup",
+      "links": []
+    },
+    {
+      "id": "mern-f199731d",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "Uploads limited in size and stored outside any public folder",
+      "links": []
+    },
+    {
+      "id": "mern-0fb4a391",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "An error handler is registered after all routes",
+      "links": []
+    },
+    {
+      "id": "mern-2ab0ec6f",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "3. Express and Node.js security",
+      "anchor": "platforms/mern.md#3-express-and-nodejs-security",
+      "text": "npm audit runs in CI, and someone acts on it",
+      "links": []
+    },
+    {
+      "id": "mern-f6b12b8f",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "4. React security",
+      "anchor": "platforms/mern.md#4-react-security",
+      "text": "React Server Components packages are on a patched version. React disclosed a critical remote code execution flaw, first fixed in 19.0.1, 19.1.2 and 19.2.1. Use the newest patch release, not only these (source)",
+      "links": [
+        "https://react.dev/blog"
+      ]
+    },
+    {
+      "id": "mern-b5e4f54d",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "4. React security",
+      "anchor": "platforms/mern.md#4-react-security",
+      "text": "No secrets in React code or in build variables exposed to the browser. Everything sent to the browser is public",
+      "links": []
+    },
+    {
+      "id": "mern-a7243d71",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "4. React security",
+      "anchor": "platforms/mern.md#4-react-security",
+      "text": "User-supplied HTML is sanitized before it is rendered as HTML",
+      "links": []
+    },
+    {
+      "id": "mern-6ecdd573",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "5. MongoDB",
+      "anchor": "platforms/mern.md#5-mongodb",
+      "text": "Access control and authentication are enabled (source)",
+      "links": [
+        "https://www.mongodb.com/docs/manual/administration/security-checklist/"
+      ]
+    },
+    {
+      "id": "mern-1bf0e547",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "5. MongoDB",
+      "anchor": "platforms/mern.md#5-mongodb",
+      "text": "The database is not open to the internet. Only trusted networks can connect",
+      "links": []
+    },
+    {
+      "id": "mern-8bfa5d2e",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "5. MongoDB",
+      "anchor": "platforms/mern.md#5-mongodb",
+      "text": "On Atlas, the IP access list names your servers. By default Atlas blocks all access, so don't open it to everyone with 0.0.0.0/0 (source)",
+      "links": [
+        "https://www.mongodb.com/docs/atlas/architecture/current/network-security/"
+      ]
+    },
+    {
+      "id": "mern-78a5d41e",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "5. MongoDB",
+      "anchor": "platforms/mern.md#5-mongodb",
+      "text": "The app's database user has only the permissions it needs",
+      "links": []
+    },
+    {
+      "id": "mern-024f6079",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "5. MongoDB",
+      "anchor": "platforms/mern.md#5-mongodb",
+      "text": "The connection string lives in an environment variable, never in Git",
+      "links": []
+    },
+    {
+      "id": "mern-ff8475a1",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "5. MongoDB",
+      "anchor": "platforms/mern.md#5-mongodb",
+      "text": "Backups are on, and one restore has been tested",
+      "links": []
+    },
+    {
+      "id": "mern-3ec571bc",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "6. Leads",
+      "anchor": "platforms/mern.md#6-leads",
+      "text": "Forms are validated on the server as well as in React",
+      "links": []
+    },
+    {
+      "id": "mern-ce8dac1a",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "6. Leads",
+      "anchor": "platforms/mern.md#6-leads",
+      "text": "Each lead is saved to the database before the notification email is sent",
+      "links": []
+    },
+    {
+      "id": "mern-dc977a83",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "6. Leads",
+      "anchor": "platforms/mern.md#6-leads",
+      "text": "Form submissions and route changes are tracked in analytics",
+      "links": []
+    },
+    {
+      "id": "mern-b3216416",
+      "area": "mern",
+      "guide": "platforms/mern.md",
+      "section": "6. Leads",
+      "anchor": "platforms/mern.md#6-leads",
+      "text": "Launch checklist completed before go-live",
+      "links": []
+    },
+    {
+      "id": "ai-search-0363fc2e",
       "area": "ai-search",
       "guide": "seo/ai-search-aeo-geo.md",
       "section": "1. Let AI and search crawlers access your content",
       "anchor": "seo/ai-search-aeo-geo.md#1-let-ai-and-search-crawlers-access-your-content",
-      "text": "Your pages are indexable in Google. AI Overviews and AI Mode draw from Google's index, and Googlebot rules in robots.txt control this (source)",
+      "text": "Your pages are indexed and allowed to show a snippet in Google. Google requires both before a page can appear in its generative AI features (source)",
       "links": [
-        "https://developers.google.com/search/docs/appearance/ai-features"
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+      ]
+    },
+    {
+      "id": "ai-search-71a38240",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "1. Let AI and search crawlers access your content",
+      "anchor": "seo/ai-search-aeo-geo.md#1-let-ai-and-search-crawlers-access-your-content",
+      "text": "Search Console's Search generative AI control is set to Include. This is the default. Choosing Exclude keeps your links and content out of AI Overviews and AI Mode (source)",
+      "links": [
+        "https://support.google.com/webmasters/answer/16908024"
       ]
     },
     {
@@ -2290,6 +3206,15 @@
       "section": "3. Keep your business facts consistent everywhere",
       "anchor": "seo/ai-search-aeo-geo.md#3-keep-your-business-facts-consistent-everywhere",
       "text": "Name, services, location, prices and contact details match on your website, Google Business Profile, social profiles and directories",
+      "links": []
+    },
+    {
+      "id": "ai-search-06a2f270",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "3. Keep your business facts consistent everywhere",
+      "anchor": "seo/ai-search-aeo-geo.md#3-keep-your-business-facts-consistent-everywhere",
+      "text": "Selling on Shopify? Check your AI shopping channels in the Shopify checklist",
       "links": []
     },
     {
@@ -2378,13 +3303,26 @@
       "links": []
     },
     {
-      "id": "ai-search-e0b5a212",
+      "id": "ai-search-a4118a2c",
       "area": "ai-search",
       "guide": "seo/ai-search-aeo-geo.md",
       "section": "How to measure AI search visibility",
       "anchor": "seo/ai-search-aeo-geo.md#how-to-measure-ai-search-visibility",
-      "text": "Google Search Console: AI Overviews and AI Mode traffic is included in the overall Performance report",
-      "links": []
+      "text": "Google Search Console: the Generative AI performance report shows clicks and impressions from AI Overviews and AI Mode by page, country and device. It is available worldwide, but stays hidden until your site has enough AI impressions (source)",
+      "links": [
+        "https://support.google.com/webmasters/answer/16984139"
+      ]
+    },
+    {
+      "id": "ai-search-8dca9231",
+      "area": "ai-search",
+      "guide": "seo/ai-search-aeo-geo.md",
+      "section": "How to measure AI search visibility",
+      "anchor": "seo/ai-search-aeo-geo.md#how-to-measure-ai-search-visibility",
+      "text": "Google Analytics: link Search Console to see the Generative AI report inside GA4 (source)",
+      "links": [
+        "https://support.google.com/analytics/answer/19061024"
+      ]
     },
     {
       "id": "ai-search-bd80c13d",

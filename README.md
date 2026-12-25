@@ -25,7 +25,7 @@ Built and maintained by [Faizan Saleem Khanani](https://github.com/FaizanKhanani
 
 Claude Code, GitHub Copilot or manual setup: [see all install options](#-use-it-with-ai-agents)
 
-⭐ **Useful? [Star this repo](https://github.com/FaizanKhanani/website-growth-playbook) so more people can find it.** Want it done for you? [Talk to TekShove](https://tekshove.com).
+⭐ **Useful? [Star this repo](https://github.com/FaizanKhanani/website-growth-playbook) so more people can find it.** Want it done for you? [Talk to TekShove](https://tekshove.com/?utm_source=github&utm_medium=readme&utm_campaign=playbook).
 
 </div>
 
@@ -37,7 +37,7 @@ Claude Code, GitHub Copilot or manual setup: [see all install options](#-use-it-
 
 | | |
 |---|---|
-| 📋 **481 checklist items in 14 guides** | Every rule links to official documentation: Google Search Central, web.dev, W3C, MDN, schema.org, OpenAI, Anthropic, Apple |
+| 📋 **580 checklist items in 17 guides** | Every rule links to official documentation: Google Search Central, web.dev, W3C, MDN, Shopify, WordPress, Express, MongoDB, schema.org, OpenAI, Anthropic, Apple |
 | 🧠 **6 agent skills** | One-command install for Claude Code, GitHub Copilot (`gh skill`), Codex, Cursor and Gemini CLI via [Agent Skills](#-use-it-with-ai-agents) |
 | ⚙️ **A GitHub Action** | Block deploys that leak API keys, ship `noindex` or block AI search crawlers. [Use it in CI](#-github-action) |
 | 🔬 **A check script that collects evidence** | `site_check.py` runs 50+ checks in seconds with zero dependencies, so audits are built on facts instead of guesses |
@@ -69,6 +69,7 @@ Most checklists are outdated or vague. Most AI SEO tools are confident about thi
 | Launch or relaunch a site safely | 🚀 [Website Launch Checklist: the 20-minute pass](launch/website-launch-checklist.md#the-20-minute-launch-pass) |
 | Get found and cited in ChatGPT, Perplexity, Claude and Google AI | 🤖 [AEO and GEO: What Actually Works](seo/ai-search-aeo-geo.md) |
 | Prove your SEO changes worked | 📈 [Track fixes in Search Console](seo/search-console-and-bing.md#4-track-whether-a-fix-worked) |
+| Fix a Shopify, WordPress or MERN site | 🧩 [Shopify](platforms/shopify.md) · [WordPress](platforms/wordpress.md) · [MERN](platforms/mern.md) |
 | Run a full audit with an AI agent | 🧠 [Install the skills](#-use-it-with-ai-agents) |
 | Turn traffic into leads with outreach, offers and copy | 🧲 [Companion marketing skills](docs/companion-marketing-skills.md) |
 
@@ -183,6 +184,13 @@ The full report lands in the job summary, with annotations for each issue. Outpu
 | [Search Console and Bing](seo/search-console-and-bing.md) | Setup, IndexNow, which reports to watch, measuring whether a fix worked |
 | [JSON-LD Templates](schema/json-ld-templates.md) | Organization, LocalBusiness, WebSite, Breadcrumb, Article, Product, Service, Person |
 
+### 🧩 Platforms
+| Guide | Covers |
+|---|---|
+| [Shopify](platforms/shopify.md) | Built-in SEO, product schema, AI shopping channels, theme speed |
+| [WordPress](platforms/wordpress.md) | Versions, indexing, hardening, caching, forms that deliver leads |
+| [MERN](platforms/mern.md) | JavaScript SEO, real 404s, Express, React and MongoDB security |
+
 ### ⚡ Performance and security
 | Guide | Covers |
 |---|---|
@@ -208,11 +216,14 @@ The full report lands in the job summary, with annotations for each issue. Outpu
 
 ## Built on official guidelines
 
-This playbook is independent: Google, Microsoft, GitHub, OpenAI and Anthropic don't endorse third-party checklists, and we never claim they do. Instead, every rule is traced to what each of them officially publishes, and the tools follow each platform's own standards:
+This playbook is independent: Google, Microsoft, Shopify, WordPress, GitHub, OpenAI and Anthropic don't endorse third-party checklists, and we never claim they do. Instead, every rule is traced to what each of them officially publishes, and the tools follow each platform's own standards:
 
 | Area | Official guidance we follow |
 |---|---|
 | Google Search | [Search Essentials](https://developers.google.com/search/docs/essentials), [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), [AI features guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [structured data policies](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) |
+| Shopify | [Shopify Help Center](https://help.shopify.com/en/manual/promoting-marketing/seo), [theme performance best practices](https://shopify.dev/docs/storefronts/themes/best-practices/performance), [agentic storefronts](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts) |
+| WordPress | [Hardening WordPress](https://developer.wordpress.org/advanced-administration/security/hardening/), [requirements](https://wordpress.org/about/requirements/) |
+| MERN | [Express security](https://expressjs.com/en/security/), [MongoDB security checklist](https://www.mongodb.com/docs/manual/administration/security-checklist/), [React docs](https://react.dev/learn/creating-a-react-app) |
 | Microsoft Bing and Copilot | [Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a) (2026 update covering Copilot grounding), [IndexNow](https://www.indexnow.org/documentation) |
 | Performance | [web.dev Core Web Vitals](https://web.dev/articles/vitals) |
 | Accessibility | [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/) |
@@ -278,7 +289,7 @@ Found something outdated or wrong? [Open an issue](../../issues/new/choose) or s
 
 [TekShove](https://tekshove.com) is a digital agency and white label technology partner. We build websites, web apps, mobile apps, eCommerce stores, brands and AI automations for agencies and growing businesses in the US, UK, Canada and Australia.
 
-**Want this playbook applied to your site?** Visit [tekshove.com](https://tekshove.com) or email [contact@tekshove.com](mailto:contact@tekshove.com).
+**Want this playbook applied to your site?** Visit [tekshove.com](https://tekshove.com/?utm_source=github&utm_medium=readme&utm_campaign=playbook) or email [contact@tekshove.com](mailto:contact@tekshove.com).
 
 ---
 

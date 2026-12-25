@@ -79,6 +79,8 @@ Find slow interactions with the Chrome DevTools **Performance** panel or the [we
 
 ## WordPress quick wins
 
+Full guide: [WordPress checklist](../platforms/wordpress.md)
+
 - [ ] Use a lightweight theme and avoid stacking several page builder add-on packs
 - [ ] One caching plugin only. Several caching plugins conflict
 - [ ] Image optimization that converts to WebP and sets dimensions
@@ -87,6 +89,8 @@ Find slow interactions with the Chrome DevTools **Performance** panel or the [we
 - [ ] Use a CDN (many hosts include one, or use Cloudflare)
 
 ## Shopify quick wins
+
+Full guide: [Shopify checklist](../platforms/shopify.md)
 
 - [ ] Remove apps you no longer use. Some leave code in the theme after removal, so check `theme.liquid`
 - [ ] Use Shopify's image CDN with the `image_url` filter and sizes, instead of full-size uploads

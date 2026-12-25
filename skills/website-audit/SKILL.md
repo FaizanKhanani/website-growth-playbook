@@ -30,7 +30,8 @@ Use its findings as evidence. Do not repeat a check by guessing; if the script c
 2. **Content and E-E-A-T.** Does each key page answer the searcher's question directly near the top? Is there original information (prices, process, results, photos, named authors)? See `references/on-page-seo-checklist.md` and `references/ai-search-aeo-geo.md`.
 3. **Conversion.** Hero clarity (5-second test), one primary CTA, proof near the CTA, form length, mobile click-to-call. See `references/landing-page-checklist.md`.
 4. **Local or eCommerce specifics** when relevant: `references/local-seo-google-business-profile.md`, `references/ecommerce-seo.md`.
-5. **Accessibility beyond the basics**: keyboard focus, contrast, target size. See `references/accessibility-checklist.md`.
+5. **Platform rules** when you can identify the platform: `references/shopify.md`, `references/wordpress.md`, `references/mern.md` (React and Node.js apps).
+6. **Accessibility beyond the basics**: keyboard focus, contrast, target size. See `references/accessibility-checklist.md`.
 
 ## Step 3: Report
 

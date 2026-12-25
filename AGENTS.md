@@ -15,6 +15,7 @@ The Website Growth Playbook: source-backed checklists, templates, six agent skil
    - Titles, headings, content, images: `seo/on-page-seo-checklist.md`
    - Local businesses: `seo/local-seo-google-business-profile.md`
    - Online stores: `seo/ecommerce-seo.md`
+   - Shopify, WordPress or MERN sites: `platforms/`
    - AI Overviews, AI Mode, ChatGPT, Claude, Perplexity, AI crawlers: `seo/ai-search-aeo-geo.md`
    - Search Console, Bing, IndexNow, measuring fixes: `seo/search-console-and-bing.md`
    - Structured data: `schema/json-ld-templates.md`
