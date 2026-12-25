@@ -7,7 +7,7 @@ body:
     id: what
     attributes:
       label: Script or skill
-      placeholder: site_check.py v1.1.0
+      placeholder: site_check.py v1.2.0
     validations:
       required: true
   - type: textarea

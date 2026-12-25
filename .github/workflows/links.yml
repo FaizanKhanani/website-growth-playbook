@@ -27,11 +27,14 @@ jobs:
             --max-concurrency 8
             --accept 200,206,403,429
             --exclude "example\.com"
-            --exclude "REPLACE"
+            --exclude "(?i)replace\.com"
+            --exclude "youtube-nocookie\.com/embed/x"
+            --exclude "yourdomain"
+            --exclude "issues/new/choose"
             --exclude "127\.0\.0\.1"
             --exclude "localhost"
             --exclude "x\.com/a"
-            --exclude-path "skills/*/references"
+            --exclude-path "skills/[^/]+/references"
             "./**/*.md" "./templates/*"
           fail: false
 
