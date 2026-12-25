@@ -35,6 +35,9 @@ ALL_GUIDES = [
     "launch/website-launch-checklist.md",
     "analytics/analytics-and-consent.md",
     "email/email-deliverability.md",
+    "platforms/shopify.md",
+    "platforms/wordpress.md",
+    "platforms/mern.md",
 ]
 ALL_TEMPLATES = [
     "templates/robots.txt", "templates/meta-tags.html", "templates/llms.txt",

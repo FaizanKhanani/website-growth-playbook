@@ -1,6 +1,6 @@
 # AEO and GEO: What Actually Works in AI Search
 
-> Last reviewed: December 2026 · Main sources: [Google: Optimizing for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [Google: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features), [Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a)
+> Last reviewed: December 2026 · Main sources: [Google: Optimizing for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [Search Console: Search generative AI control](https://support.google.com/webmasters/answer/16908024), [Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a)
 
 **AEO** (Answer Engine Optimization) and **GEO** (Generative Engine Optimization) are names for getting your content cited in AI answers: Google AI Overviews and AI Mode, ChatGPT search, Perplexity, Copilot and similar tools.
 
@@ -12,14 +12,15 @@ There is a lot of hype here. This guide separates what official sources confirm 
 
 ## The short version
 
-For Google, AEO and GEO **are SEO**. In its 2026 guide, Google says no special optimization is required to appear in AI Overviews or AI Mode. The same fundamentals apply: crawlable pages, helpful original content, good page experience and accurate structured data.
+For Google, AEO and GEO **are SEO**. In its 2026 guide, Google says optimizing for AI search is still SEO, with no special files or markup needed for AI Overviews or AI Mode. The same fundamentals apply: crawlable pages, helpful original content, good page experience and accurate structured data.
 
 Other AI assistants work differently from each other, but they all need to **access** your content and **trust** it enough to cite it.
 
 ## ✅ What works (backed by official guidance)
 
 ### 1. Let AI and search crawlers access your content
-- [ ] Your pages are indexable in Google. AI Overviews and AI Mode draw from Google's index, and Googlebot rules in `robots.txt` control this ([source](https://developers.google.com/search/docs/appearance/ai-features))
+- [ ] Your pages are indexed and allowed to show a **snippet** in Google. Google requires both before a page can appear in its generative AI features ([source](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide))
+- [ ] Search Console's **Search generative AI control** is set to **Include**. This is the default. Choosing Exclude keeps your links and content out of AI Overviews and AI Mode ([source](https://support.google.com/webmasters/answer/16908024))
 - [ ] You made a **deliberate**, per-purpose decision about AI crawlers in `robots.txt` (table below). Blocking a *training* crawler does not remove you from AI answers. Blocking a *search* crawler can. See the [robots.txt template](../templates/robots.txt)
 - [ ] Your site is verified in **Bing Webmaster Tools** with a sitemap submitted and IndexNow on. Bing's index also powers Microsoft Copilot and other partners ([setup guide](search-console-and-bing.md))
 - [ ] Important content is in HTML text, not only in images, PDFs or behind logins
@@ -48,6 +49,7 @@ Google's guide warns that summarizing what already exists elsewhere is commodity
 
 ### 3. Keep your business facts consistent everywhere
 - [ ] Name, services, location, prices and contact details match on your website, Google Business Profile, social profiles and directories
+- [ ] Selling on Shopify? Check your AI shopping channels in the [Shopify checklist](../platforms/shopify.md#4-get-products-into-ai-shopping-channels)
 - [ ] Google Business Profile and Merchant Center (for products) are complete and accurate, since Google's AI features use them for local and shopping answers
 
 ### 4. Use structured data correctly
@@ -98,7 +100,8 @@ The markup is still valid schema.org and won't harm you. Just don't expect a vis
 
 ## How to measure AI search visibility
 
-- [ ] **Google Search Console:** AI Overviews and AI Mode traffic is included in the overall Performance report
+- [ ] **Google Search Console:** the **Generative AI performance report** shows clicks and impressions from AI Overviews and AI Mode by page, country and device. It is available worldwide, but stays hidden until your site has enough AI impressions ([source](https://support.google.com/webmasters/answer/16984139))
+- [ ] **Google Analytics:** link Search Console to see the **Generative AI** report inside GA4 ([source](https://support.google.com/analytics/answer/19061024))
 - [ ] **Bing Webmaster Tools:** the AI Performance report shows which URLs Microsoft Copilot cites
 - [ ] **Analytics:** set up referral tracking for AI assistants (for example `chatgpt.com`, `perplexity.ai`, `copilot.microsoft.com`, `gemini.google.com`)
 - [ ] **Manual checks:** ask the top 10 to 20 questions your buyers ask in each assistant every month and record whether you are cited

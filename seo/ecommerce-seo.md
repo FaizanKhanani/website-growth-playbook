@@ -2,7 +2,7 @@
 
 > Last reviewed: December 2026 · Main sources: [Google: Ecommerce SEO best practices](https://developers.google.com/search/docs/specialty/ecommerce), [Managing crawling of faceted navigation URLs](https://developers.google.com/crawling/docs/faceted-navigation), [Product structured data](https://developers.google.com/search/docs/appearance/structured-data/product)
 
-For Shopify, WooCommerce, Magento and custom stores. Use it together with the [Technical SEO Checklist](technical-seo-checklist.md).
+For Shopify, WooCommerce, Magento and custom stores. On Shopify, also use the [Shopify checklist](../platforms/shopify.md). Use it together with the [Technical SEO Checklist](technical-seo-checklist.md).
 
 [← Back to the playbook](../README.md)
 

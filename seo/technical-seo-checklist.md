@@ -58,6 +58,10 @@ Technical SEO makes sure search engines can **find, crawl, render and index** yo
 - [ ] Critical content does not depend on user interaction (click, scroll, hover) to load
 - [ ] Single page apps use real URLs per view (History API), not `#` fragments
 - [ ] For React, Next.js, Vue or Nuxt, prefer server-side rendering or static generation for pages that must rank
+- [ ] No `noindex` in the original HTML of pages you want indexed. Google may skip rendering, so JavaScript can't reliably remove it
+- [ ] JS and CSS filenames contain a content hash, so Google doesn't use old cached files
+
+Building with React and Node.js? See the [MERN checklist](../platforms/mern.md).
 
 Source: [Google: JavaScript SEO basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics)
 
