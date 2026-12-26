@@ -70,6 +70,7 @@ Most checklists are outdated or vague. Most AI SEO tools are confident about thi
 | Get found and cited in ChatGPT, Perplexity, Claude and Google AI | 🤖 [AEO and GEO: What Actually Works](seo/ai-search-aeo-geo.md) |
 | Prove your SEO changes worked | 📈 [Track fixes in Search Console](seo/search-console-and-bing.md#4-track-whether-a-fix-worked) |
 | Fix a Shopify, WordPress or MERN site | 🧩 [Shopify](platforms/shopify.md) · [WordPress](platforms/wordpress.md) · [MERN](platforms/mern.md) |
+| Track stars, traffic and clones of your GitHub repo | 📊 [GitHub adoption tracker](docs/adoption-tracker.md) |
 | Run a full audit with an AI agent | 🧠 [Install the skills](#-use-it-with-ai-agents) |
 | Turn traffic into leads with outreach, offers and copy | 🧲 [Companion marketing skills](docs/companion-marketing-skills.md) |
 
