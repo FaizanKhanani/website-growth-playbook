@@ -7,9 +7,9 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-OWNER = "FaizanKhanani"
-REPO = "website-growth-playbook"
-API = f"https://api.github.com/repos/{OWNER}/{REPO}"
+# GitHub Actions sets GITHUB_REPOSITORY to the repository the workflow runs in.
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY") or "FaizanKhanani/website-growth-playbook"
+API = f"https://api.github.com/repos/{REPOSITORY}"
 TOKEN = os.environ.get("GH_TRAFFIC_STATS_TOKEN") or os.environ.get("GITHUB_TOKEN")
 if not TOKEN:
     raise SystemExit("Set GH_TRAFFIC_STATS_TOKEN (recommended) or GITHUB_TOKEN.")
@@ -21,7 +21,7 @@ def get(path):
             "Accept": "application/vnd.github+json",
             "Authorization": f"Bearer {TOKEN}",
             "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": "website-growth-playbook-adoption-tracker",
+            "User-Agent": "github-adoption-tracker",
         },
     )
     with urllib.request.urlopen(req, timeout=30) as response:
@@ -61,7 +61,7 @@ for release in releases:
 
 record = {
     "collected_at": datetime.now(timezone.utc).isoformat(),
-    "repository": f"{OWNER}/{REPO}",
+    "repository": REPOSITORY,
     "repository_metrics": {
         "stars": repo.get("stargazers_count", 0),
         "forks": repo.get("forks_count", 0),

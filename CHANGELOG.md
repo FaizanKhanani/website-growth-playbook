@@ -5,7 +5,7 @@ All notable changes to the Website Growth Playbook. Search guidance changes ofte
 ## Unreleased
 
 ### Added
-- [GitHub adoption tracker](docs/adoption-tracker.md): daily archive of stars, forks, traffic and release downloads
+- [GitHub adoption tracker](docs/adoption-tracker.md): daily archive of stars, forks, traffic and release downloads. Copy two files to use it in any repository
 
 ### Fixed
 - Adoption tracker: runs without the traffic token and saves missing traffic data as `null` instead of failing

@@ -13,6 +13,18 @@ This tracker archives adoption signals for
 - Top GitHub referrers and popular repository paths.
 - Cumulative download counts for GitHub Release assets.
 
+## Use it in your own repository
+
+1. Copy these two files into your repository, keeping the same paths:
+   - [`.github/workflows/adoption-tracker.yml`](../.github/workflows/adoption-tracker.yml)
+   - [`tools/adoption-tracker/collect.py`](../tools/adoption-tracker/collect.py)
+2. Follow the one-time setup below. There is nothing to edit: the script tracks
+   whichever repository it runs in and needs only the Python standard library.
+
+In a public repository, the saved snapshots are public too, including views,
+clones and referrers. Use a private repository, or skip the token, if you don't
+want to share them.
+
 ## Important limitations
 
 GitHub's traffic API exposes a rolling 14-day window. The scheduled workflow
@@ -61,5 +73,5 @@ the same person can appear on multiple days.
 From the repository root:
 
 ```bash
-GH_TRAFFIC_STATS_TOKEN=your_token python tools/adoption-tracker/collect.py
+GITHUB_REPOSITORY=owner/repo GH_TRAFFIC_STATS_TOKEN=your_token python tools/adoption-tracker/collect.py
 ```
