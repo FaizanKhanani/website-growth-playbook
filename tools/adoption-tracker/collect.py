@@ -2,6 +2,7 @@
 """Collect daily GitHub repository adoption metrics and archive them as JSON."""
 import json
 import os
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -26,12 +27,27 @@ def get(path):
     with urllib.request.urlopen(req, timeout=30) as response:
         return json.load(response)
 
+def get_traffic(path):
+    """Traffic endpoints need Administration: read, which GITHUB_TOKEN never has.
+
+    Returns None (not zero) when access is denied, so gaps stay visible in the data.
+    """
+    try:
+        return get(path)
+    except urllib.error.HTTPError as error:
+        if error.code not in (401, 403):
+            raise
+        print(f"::warning::No access to {path} (HTTP {error.code}). "
+              "Check the GH_TRAFFIC_STATS_TOKEN secret, see docs/adoption-tracker.md")
+        return None
+
 today = datetime.now(timezone.utc).date().isoformat()
 repo = get("")
-views = get("/traffic/views")
-clones = get("/traffic/clones")
-referrers = get("/traffic/popular/referrers")
-popular_paths = get("/traffic/popular/paths")
+views = get_traffic("/traffic/views")
+clones = get_traffic("/traffic/clones")
+referrers = get_traffic("/traffic/popular/referrers")
+popular_paths = get_traffic("/traffic/popular/paths")
+views, clones = views or {}, clones or {}
 releases = get("/releases?per_page=100")
 
 release_assets = []
@@ -53,12 +69,12 @@ record = {
         "open_issues": repo.get("open_issues_count", 0),
     },
     "traffic_last_14_days": {
-        "views_total": views.get("count", 0),
-        "unique_visitors": views.get("uniques", 0),
-        "views_by_day": views.get("views", []),
-        "clones_total": clones.get("count", 0),
-        "unique_cloners": clones.get("uniques", 0),
-        "clones_by_day": clones.get("clones", []),
+        "views_total": views.get("count"),
+        "unique_visitors": views.get("uniques"),
+        "views_by_day": views.get("views"),
+        "clones_total": clones.get("count"),
+        "unique_cloners": clones.get("uniques"),
+        "clones_by_day": clones.get("clones"),
         "top_referrers": referrers,
         "popular_paths": popular_paths,
     },
@@ -77,9 +93,9 @@ print(f"Saved {out}")
 print(json.dumps({
     "stars": record["repository_metrics"]["stars"],
     "forks": record["repository_metrics"]["forks"],
-    "views_14d": views.get("count", 0),
-    "unique_visitors_14d": views.get("uniques", 0),
-    "clones_14d": clones.get("count", 0),
-    "unique_cloners_14d": clones.get("uniques", 0),
+    "views_14d": views.get("count"),
+    "unique_visitors_14d": views.get("uniques"),
+    "clones_14d": clones.get("count"),
+    "unique_cloners_14d": clones.get("uniques"),
     "release_assets": len(release_assets),
 }, indent=2))

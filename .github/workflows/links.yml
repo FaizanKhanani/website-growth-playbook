@@ -2,6 +2,10 @@ name: Link check
 
 # Official docs move often. This checks every external link weekly and opens
 # an issue listing anything broken, so outdated sources get fixed fast.
+#
+# Skipped on purpose: placeholders, generated skill copies, templates/meta-tags.html
+# (placeholder and root-relative URLs only) and the FTC CAN-SPAM guide, which
+# returns 404 to bots but works in a browser. Check that one by hand.
 
 on:
   schedule:
@@ -34,6 +38,9 @@ jobs:
             --exclude "127\.0\.0\.1"
             --exclude "localhost"
             --exclude "x\.com/a"
+            --exclude "^https?://www/"
+            --exclude "ftc\.gov/business-guidance/resources/can-spam-act-compliance-guide-business"
+            --exclude-path "templates/meta-tags\.html"
             --exclude-path "skills/[^/]+/references"
             "./**/*.md" "./templates/*"
           fail: false
