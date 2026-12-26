@@ -35,7 +35,7 @@ import urllib.robotparser
 from dataclasses import asdict, dataclass, field
 from html.parser import HTMLParser
 
-__version__ = "1.2.0"
+__version__ = "1.3.0"
 
 USER_AGENT = (
     "Mozilla/5.0 (compatible; WebsiteGrowthPlaybookAudit/%s; "

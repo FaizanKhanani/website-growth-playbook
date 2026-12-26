@@ -89,11 +89,21 @@ def check_code_blocks():
 
 def check_json_files():
     for p in glob.glob(os.path.join(ROOT, "templates", "*.json")) + glob.glob(os.path.join(ROOT, "templates", "*.webmanifest")) \
-            + glob.glob(os.path.join(ROOT, ".claude-plugin", "*.json")):
+            + glob.glob(os.path.join(ROOT, ".claude-plugin", "*.json")) \
+            + glob.glob(os.path.join(ROOT, "plugin.json")):
         try:
             json.load(open(p, encoding="utf-8"))
         except json.JSONDecodeError as e:
             errors.append(f"{os.path.relpath(p, ROOT)}: invalid JSON: {e.msg}")
+
+
+def check_versions():
+    read = lambda *p: open(os.path.join(ROOT, *p), encoding="utf-8").read()
+    code = re.search(r'__version__ = "([^"]+)"', read("skills", "website-audit", "scripts", "site_check.py")).group(1)
+    for path in ("plugin.json", ".claude-plugin/plugin.json"):
+        found = json.loads(read(path)).get("version")
+        if found != code:
+            errors.append(f"{path}: version {found} does not match site_check.py {code}")
 
 
 def check_skills():
@@ -157,6 +167,7 @@ def main():
     check_links()
     check_code_blocks()
     check_json_files()
+    check_versions()
     check_skills()
     check_freshness()
     for w in warnings:

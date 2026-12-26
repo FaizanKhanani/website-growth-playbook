@@ -2,9 +2,10 @@
 
 All notable changes to the Website Growth Playbook. Search guidance changes often, so every update to a factual rule is logged here.
 
-## Unreleased
+## 1.3.0 · December 2026
 
 ### Added
+- Root `plugin.json` following the [Agent Plugins 1.0.0](https://agent-plugins.org/specification) standard
 - [GitHub adoption tracker](docs/adoption-tracker.md): daily archive of stars, forks, traffic and release downloads. Copy two files to use it in any repository
 - One-line website check with no clone: `uvx --from git+https://github.com/FaizanKhanani/website-growth-playbook site-check <url>`, or `pipx install` for the `site-check` and `gsc-compare` commands
 - CI now installs and runs the scripts on Windows, macOS and Linux
