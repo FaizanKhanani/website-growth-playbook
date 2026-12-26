@@ -2,6 +2,15 @@
 
 All notable changes to the Website Growth Playbook. Search guidance changes often, so every update to a factual rule is logged here.
 
+## Unreleased
+
+### Added
+- [GitHub adoption tracker](docs/adoption-tracker.md): daily archive of stars, forks, traffic and release downloads
+
+### Fixed
+- Adoption tracker: runs without the traffic token and saves missing traffic data as `null` instead of failing
+- Weekly link check: skips the last false positives (template placeholders and an FTC page that blocks bots)
+
 ## 1.2.0 · December 2026
 
 ### Changed

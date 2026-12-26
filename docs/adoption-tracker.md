@@ -1,5 +1,7 @@
 # GitHub Adoption Tracker
 
+> Last reviewed: December 2026
+
 This tracker archives adoption signals for
 [FaizanKhanani/website-growth-playbook](https://github.com/FaizanKhanani/website-growth-playbook).
 
@@ -36,6 +38,10 @@ as individual release asset downloads.
 4. Add a repository secret named exactly `GH_TRAFFIC_STATS_TOKEN`.
 5. Open **Actions → GitHub adoption tracker → Run workflow** for the first
    collection. It will then run daily at 03:17 UTC.
+
+Without the secret the workflow still runs, but it records only the public
+metrics (stars, forks, watchers, open issues and release downloads). Traffic
+fields are saved as `null`, never as zero, and the run shows a warning.
 
 The workflow also needs the repository Actions setting to allow workflows to
 write to the repository (Settings → Actions → General → Workflow permissions).
