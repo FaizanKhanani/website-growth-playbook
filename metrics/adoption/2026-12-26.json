@@ -1,0 +1,22 @@
+{
+  "collected_at": "2026-12-26T09:32:58.787989+00:00",
+  "repository": "FaizanKhanani/website-growth-playbook",
+  "repository_metrics": {
+    "stars": 2,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0
+  },
+  "traffic_last_14_days": {
+    "views_total": null,
+    "unique_visitors": null,
+    "views_by_day": null,
+    "clones_total": null,
+    "unique_cloners": null,
+    "clones_by_day": null,
+    "top_referrers": null,
+    "popular_paths": null
+  },
+  "release_asset_downloads": [],
+  "interpretation_note": "Clones are not confirmed installations. Views and clones are rolling 14-day metrics; this daily archive preserves each collection snapshot. Release download counts are cumulative per asset."
+}
