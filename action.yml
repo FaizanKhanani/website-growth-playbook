@@ -15,7 +15,7 @@ inputs:
     required: false
     default: critical
   python-version:
-    description: Python version to run the checks with (3.9 or newer).
+    description: Python version to run the checks with (3.10 or newer).
     required: false
     default: "3.12"
 
