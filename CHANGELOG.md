@@ -6,7 +6,6 @@ All notable changes to the Website Growth Playbook. Search guidance changes ofte
 
 ### Added
 - [GitHub adoption tracker](docs/adoption-tracker.md): daily archive of stars, forks, traffic and release downloads. Copy two files to use it in any repository
-
 - One-line website check with no clone: `uvx --from git+https://github.com/FaizanKhanani/website-growth-playbook site-check <url>`, or `pipx install` for the `site-check` and `gsc-compare` commands
 - CI now installs and runs the scripts on Windows, macOS and Linux
 
