@@ -124,13 +124,24 @@ Add a real browser for JavaScript rendering and performance traces with Google's
 
 ## 🔬 Check a site without an agent
 
+**One line, nothing to clone** (with [uv](https://docs.astral.sh/uv/)):
+
 ```bash
-git clone https://github.com/FaizanKhanani/website-growth-playbook.git
-cd website-growth-playbook
-python3 skills/website-audit/scripts/site_check.py https://yoursite.com/
+uvx --from git+https://github.com/FaizanKhanani/website-growth-playbook site-check https://yoursite.com/
 ```
 
-Needs only Python 3.10+. Add `--json` for machine-readable output or `-o report.md` to save. It checks:
+**Only Python installed?** Download the single script and run it:
+
+```bash
+curl -O https://raw.githubusercontent.com/FaizanKhanani/website-growth-playbook/main/skills/website-audit/scripts/site_check.py
+python3 site_check.py https://yoursite.com/
+```
+
+On Windows, use `curl.exe` instead of `curl` and `python` instead of `python3`.
+
+**Keep both commands installed:** `pipx install git+https://github.com/FaizanKhanani/website-growth-playbook` gives you `site-check` and `gsc-compare`.
+
+Works on Windows, macOS and Linux with Python 3.9+ and no other packages. Add `--json` for machine-readable output or `-o report.md` to save. It checks:
 
 | Area | Checks |
 |---|---|

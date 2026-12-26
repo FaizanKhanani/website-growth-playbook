@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "website-growth-playbook"
+dynamic = ["version"]
+description = "Zero-dependency SEO, AI search and launch checks for live websites, by TekShove"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Faizan Saleem Khanani (TekShove)" }]
+keywords = ["seo", "ai-search", "aeo", "geo", "website-audit", "launch-checklist"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/FaizanKhanani/website-growth-playbook"
+
+[project.scripts]
+site-check = "website_growth_audit.site_check:main"
+gsc-compare = "website_growth_gsc.gsc_compare:main"
+
+# The scripts live inside the skill folders so each skill stays self-contained.
+[tool.setuptools]
+packages = ["website_growth_audit", "website_growth_gsc"]
+
+[tool.setuptools.package-dir]
+website_growth_audit = "skills/website-audit/scripts"
+website_growth_gsc = "skills/search-console-tracking/scripts"
+
+[tool.setuptools.dynamic]
+version = { attr = "website_growth_audit.site_check.__version__" }

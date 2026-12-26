@@ -6,7 +6,7 @@ indexability, redirects, on-page tags, structured data, image basics, AI crawler
 access and security headers. It reports only what it observed, with evidence,
 so an AI agent (or a person) can build an audit on facts instead of guesses.
 
-Zero dependencies: Python 3.10+ standard library only.
+Zero dependencies: Python 3.9+ standard library only.
 
 Usage:
     python3 site_check.py https://example.com/
@@ -872,6 +872,9 @@ def to_markdown(a: Auditor) -> str:
 
 
 def main(argv=None) -> int:
+    # Windows consoles and pipes often default to cp1252, which can't print every character
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(description="Deterministic website checks from the Website Growth Playbook.")
     ap.add_argument("url", help="Page URL to check, e.g. https://example.com/")
     ap.add_argument("--json", action="store_true", help="Print JSON instead of Markdown")

@@ -53,7 +53,7 @@ The Website Growth Playbook: source-backed checklists, templates, six agent skil
   python3 -m unittest discover -s tests # script tests
   ```
 - Never edit files under `skills/*/references/` directly; they are generated copies.
-- The scripts must stay standard-library only and run on Python 3.10+.
+- The scripts must stay standard-library only and run on Python 3.9+.
 - Don't commit real or realistic-looking secrets, even in tests. Build fake ones at runtime.
 
 ## Agent skills

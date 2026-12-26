@@ -6,8 +6,14 @@ All notable changes to the Website Growth Playbook. Search guidance changes ofte
 
 ### Added
 - [GitHub adoption tracker](docs/adoption-tracker.md): daily archive of stars, forks, traffic and release downloads. Copy two files to use it in any repository
+- One-line website check with no clone: `uvx --from git+https://github.com/FaizanKhanani/website-growth-playbook site-check <url>`, or `pipx install` for the `site-check` and `gsc-compare` commands
+- CI now installs and runs the scripts on Windows, macOS and Linux
+
+### Changed
+- Scripts support Python 3.9+ (was documented as 3.10+)
 
 ### Fixed
+- Scripts no longer crash on Windows consoles that can't print some characters
 - Adoption tracker: runs without the traffic token and saves missing traffic data as `null` instead of failing
 - Weekly link check: skips the last false positives (template placeholders and an FTC page that blocks bots)
 

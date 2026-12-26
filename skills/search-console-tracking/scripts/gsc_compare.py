@@ -158,6 +158,9 @@ def report(rows, key, labels=("Before", "After"), top=15):
 
 
 def main(argv=None):
+    # Windows consoles and pipes often default to cp1252, which can't print every character
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(description="Compare Search Console exports before and after a change.")
     ap.add_argument("files", nargs="+", help="before.csv after.csv, or one Compare export")
     ap.add_argument("--filter", help="Only rows containing this text")
